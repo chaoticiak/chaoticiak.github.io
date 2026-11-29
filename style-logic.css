@@ -1,0 +1,27 @@
+/* Puzzle ID, monospace font
+(semantically it probably should have been <code>, but it carries extra baggage in style.css) */
+.puzzle-id {
+    font-family: "Roboto Mono", monospace;
+}
+
+/* Rules, blue box
+<strong> in rules are also in blue */
+.rules {
+    background-color: #ddf;
+    border-color: #66c;
+}
+.rules strong {
+    color: #06c;
+}
+
+/* By default, a puzzle entry has <figure class="flex-right"><img></figure> for the puzzle, this gives a default width
+Can be overridden by the individual img's */
+figure.flex-right img {
+    width: 300px;
+}
+
+/* Solely for Fillomino (Suspicious) from RED SUS */
+.redsus {
+    color: red;
+    font-weight: bold;
+}

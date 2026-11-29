@@ -1,0 +1,441 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>My logic puzzles (M) - chaoticiak.github.io</title>
+    <meta charset="utf-8">
+    <meta name="viewport" content="initial-scale=1,width=device-width">
+    <meta property="og:title" content="My logic puzzles (M) - chaoticiak.github.io">
+    <meta property="og:description" content="Logic puzzles written by chaotic_iak / Ivan Koswara">
+    <link rel="icon" type="image/png" href="icon.png">
+    <link rel="stylesheet" type="text/css" href="style.css">
+    <link rel="stylesheet" type="text/css" href="subpage.css">
+    <link rel="stylesheet" type="text/css" href="style-logic.css">
+    <script src="script.js"></script>
+</head>
+
+<body>
+<header>
+    <h1 id="title">My logic puzzles (M)</h1>
+    <nav id="menu"><ul>
+        <li><a href="index.html">chaoticiak.github.io</a></li>
+        <li class="focus-start"><a href="logic.html">Back to logic archive</a></li>
+    </ul></nav>
+</header>
+
+<div id="changelog">
+<p><b>Page created <time datetime="2026-11-30">30 November 2026</time>.</b> Splitting logic archive.</p>
+</div>
+
+<div class="notecard accented">
+    <p>This page is part of <a href="logic.html">my logic archive</a>. Refer to the main page for instructions on navigating the archive, a listing of puzzle events featuring my puzzles, copyright information regarding my works, and so on.</p>
+</div>
+
+<section class="notecard callout"><h2 id="toc">Table of contents</h2>
+    <ul>
+        <li><a href="logic-m.html#magicorder">Magic Order</a></li>
+        <li><a href="logic-m.html#masyu">Masyu</a></li>
+        <li><a href="logic-m.html#maxiloop">Maxi Loop</a></li>
+        <li><a href="logic-m.html#maximalarchipelago">Maximal Archipelago</a></li>
+        <li><a href="logic-m.html#minesweeper">Minesweeper</a></li>
+    </ul>
+</section>
+
+
+
+<!-------------------------------- MAGIC ORDER -------------------------------->
+
+<section><h2 id="magicorder">Magic Order</h2>
+    <div class="notecard rules">
+        <p>Put a digit from the given range 1&ndash;<var>N</var> in each cell. From each side of the grid, aligned with a row/column, we can read a <var>N</var>-digit number, for a total of 4<var>N</var> such numbers. All numbers read this way must be distinct. Each clue <var>X</var> means the number read from that direction is the <var>X</var>-th lowest number among all 4<var>N</var> numbers.</p>
+    </div>
+    <div class="notecard callout"><ul>
+        <li><a href="logic-m.html#magicorder-2018-03-uspc-8"><span class="puzzle-id">[2018-03-USPC-8]</span></a></li>
+    </ul></div>
+
+
+
+    <section><h3 id="magicorder-2018-03-uspc-8" class="checkable"><span class="puzzle-id">[2018-03-USPC-8]</span> Magic Order</h3>
+    <p class="subtitle">Part of <a href="logic.html#event-uspc">Unusual and Strange Puzzle Collection</a>.</p>
+    <div class="flex-area">
+    <div class="flex-main">
+        <div class="notecard rules">
+            <p>Put a digit from the given range 1&ndash;<var>N</var> in each cell. From each side of the grid, aligned with a row/column, we can read a <var>N</var>-digit number, for a total of 4<var>N</var> such numbers. All numbers read this way must be distinct. Each clue <var>X</var> means the number read from that direction is the <var>X</var>-th lowest number among all 4<var>N</var> numbers.</p>
+        </div>
+        <p>Although this is part of a hunt puzzle, the individual logic puzzles were mostly constructed independently. That said, there may be some spoilers for the hunt puzzle, so my comments are hidden in a spoiler block.</p>
+        <details class="notecard warning"><summary>Thoughts about this logic puzzle (spoilers for the hunt puzzle)</summary>
+            <p>This genre comes from <a href="https://wpc.puzzles.com/uspc2012/">US Puzzle Championship 2012</a>, and it's rather horrifying to think about. To start with, there's a theorem you have to realize right away &mdash; in this sense, it's not unlike <a href="logic-y.html#yinyang">Yin-Yang</a> or <a href="logic-r.html#rampage">Rampage</a>. Then it feels so weird to think about, although you'll likely get used to it after you realize the theorem.</p>
+            <p>Could I have chosen a different genre? Maybe. This feels so weird and unsettling, though, and I do like trying to explore new genres this way.</p>
+        </details>
+    </div>
+    <figure class="flex-right">
+        <a href="https://swaroopg92.github.io/penpa-edit/#m=solve&p=vVTrbts2FP7vpyAIDNhQOtHFdmQB/eE4cYGgcZ01WS6CYdAyZTGhxJaikkBBi73D3nBP0kPKiS3HKbABGwQeH36HPjeej8XXkipGAtInXYc4xIWvA1rXgdXp2mVw851zLViITumSx+iTWjBFBqVOpQpRnFKpeTzj9A5FnuMGbcdvX3yeDNvBlJBJqRFFC77kGvEc6ZShJb9nOVI0XzIDMRqnKGZC7KGRklm9X3DFYs1l/os3fDmk5MN+LEWZWfSBoZiCH0YXCH7H7TpIXmZzplAiFcTVUlOBZII6Y1SU4KK2FntoICwO+WQoKwuN5gyCJglTLNd76NgmJUqGrlDGaF7ASfrinBfoqq1TVGRUCAZ/ppnMl7Y4CPQcg3wajUhCRcHIyfXt4dHd4OF4cLXfvfH9i3Hy7vbo7OJ2cfmHe+bwfeWMRZCfTo4OxbsP1c1pOrhnx6w3KWScCqiQVjeXJ48iHwXLNHGHJ+kwSGjuFF+D8/794dn7963IsxfoTlsRdjHBHiwXT79X4+8W8Katp+r38KmahdH0G6ku1mqwVj+HTyDH4RP2ejiM8K8u+vvPv1DvNwy+cYCnBPt9Y/B8i0AEgnueQdzOGnHdAwMFG0jtr7+J2DMvfiCua6NfWzmy0rPyHJIjlW/lkZWOlV0rP9ozx1ZeWjm0smNlz545MOW1WlHX9mj1Hfx7HboM/cSFFLOiVAmN2Yw90ljjsL7wTUsDq4cDh1qVK0RI+UXwfJeDZ1MD5MtcKrbTZEC2WL7lyph2uJpLw+eG4QHmulmKfSsaUMxVLJqQVryxpwoo20AyqtMGMKcaXpYi5V+anoCFzQQ0baZI7+hWtGzdjm8t/Ijtiny4Lt/Mfj+sBqT6YCZ1TQ9SncHwn4bV2Mx+hGEY7UStKGPG6kW9tHajDWvQdUAfr+Yc1GtQ667MPtbIJIyqc4JNnEP7b6PiTN5DonUeZh/LbA6lRHijGbWlKBfyrlydBYc4KwW8tVJIaEadLYz44O0S/HUJRq1LMNp2Casa/+MS+rtLqK/L+UcP1P/wXDyuGC7VT0i+Nm7Dz1Rvoj+h+4Z1F/4Gszes2/grGptkXzMZ0B1kBnSbzwC9pjSAr1gN2BvENl63uW2y2qa3CfWK4SbUJsmjaesH&a=RZDbCcUwDEN36bc/4iR+zVLu/mu0PQ5cKAhb0qHOff/k/106hvglr6oYOmWjSya6RT/V4+vxdXVPtyzUTs7pmWLbxLWGWbPMQJhD9MXku6fGeFM8qHsCC2MZTiTai6QXRSQHsAwimRSyWFZfWn1I9Z9VvfK9xe8B">
+            <img src="logic/magicorder-2018-03-uspc-8.svg" alt="(Penpa link)"></a>
+    </figure>
+    </div></section>
+
+</section>
+
+
+
+<!-------------------------------- MASYU -------------------------------->
+
+<section><h2 id="masyu">Masyu</h2>
+    <div class="notecard rules">
+        <p>Draw a loop traveling orthogonally on white cells. The loop may not touch or cross itself. The loop must pass through all circles.</p>
+        <p>On a black circle, the loop must make a turn on it, but the loop must go straight on <em>both</em> the cells directly before and after it.</p>
+        <p>On a white circle, the loop must go straight through it, but the loop must turn on <em>either</em> the cell directly before or the cell directly after it (or both).</p>
+    </div>
+    <p>I never understand the rationale behind Masyu's clues. White circles seem to be much more flexible and abundant. Why does black circle demand going straight on both cells instead of just either of the cells?</p>
+    <div class="notecard callout"><ul>
+        <li><a href="logic-m.html#masyu-2015-01-polyglot-14"><span class="puzzle-id">[2015-01-Polyglot-14]</span></a></li>
+        <li><a href="logic-m.html#masyu-2015-01-polyglot-44"><span class="puzzle-id">[2015-01-Polyglot-44]</span></a></li>
+        <li><a href="logic-m.html#masyu-2015-01-polyglot-74"><span class="puzzle-id">[2015-01-Polyglot-74]</span></a></li>
+        <li><a href="logic-m.html#masyu-2020-12-ipc2-02"><span class="puzzle-id">[2020-12-IPC2-02]</span></a></li>
+        <li>Semi-Liar<ul>
+            <li><a href="logic-m.html#masyusemiliar-2013-05-deception-03"><span class="puzzle-id">[2013-05-Deception-03]</span></a></li>
+            <li><a href="logic-m.html#masyusemiliar-2013-05-deception-04"><span class="puzzle-id">[2013-05-Deception-04]</span></a></li>
+        </ul></li>
+        <li>Other variants<ul>
+            <li><a href="logic-m.html#masyumultiplesols-2019-03-sio-03"><span class="puzzle-id">[2019-03-SiO-03]</span> Multiple Solutions</a></li>
+        </ul></li>
+    </ul></div>
+
+
+
+    <section><h3 id="masyu-2015-01-polyglot-14" class="checkable"><span class="puzzle-id">[2015-01-Polyglot-14]</span> Masyu</h3>
+    <p class="subtitle">Part of <a href="logic.html#event-polyglot">Polyglot</a>.</p>
+    <div class="flex-area">
+    <div class="flex-main">
+        <div class="notecard rules">
+            <p>Standard <a href="logic-m.html#masyu">Masyu</a> rules.</p>
+        </div>
+        <p>This puzzle is part of a hunt puzzle, <a href="logic.html#event-polyglot">Polyglot</a>. It's intricately interlinked with the structure of the hunt puzzle as a whole, so I don't really have comments for individual puzzles.</p>
+    </div>
+    <figure class="flex-right">
+        <a href="https://swaroopg92.github.io/penpa-edit/#m=solve&p=vVRbb/I4EH3nV1R+ravG4dIQqQ9cK1WFhV36sTRCyARDUgxuc2lpUPvbO3b4vpDg9qHSriyPTs444xnbZ8LnmAYMWzCqBjYwgVEBJKdp1NWUvBwjP+LMPuvR8C3GjTjyRGCfuR4Vke/OfLo+c0yDVC8McjEQ/G3FRXRBKlOM8V/dLl5SHjJ8O3lstteN107j38vqQ7l831+eP7aH94+L8S8yNPzLwOhza9sbtJv8/CZ56HmNF9ZhtUEoXI8zuqDJw/h2x7dda+UtSevWa1lLujXCZ2tUf2kOr69LziHdaclBBGFkwiRo+oFcsZn76MNB3N+yHcLlaWmf/G3vk5ntTN9xcp9BK4P/2HuwfWWJshN7j0wL2Q7ByPUDl7NZD2Eyha3qOrZi6NhqVcfWylq2omX1Ea60rDazK20VljZfq6ZltRHq2gh1U8tqMyMGOaXh7LvqBkxlR3BBOCkr21bWULaq7J1a01F2rGxL2YqyNbXmSl5xqeSYNfXus1H9f7/hqcJbRKHgszAOltRlM7ajboTsVDXHnhy3jTdzFuQoLsSTfOCaCL9dyI6C+MD5q60IWOYpLGeL1VeRpCtHpqHmIlgUUnqlnOdLUU0nR6X3nKOiwM990yAQrzlmQyMvR8xpBC0q9PynfCS2LZxlRPMp0jUt7LbJjuO9hHZITacM16X6Rt1OGji5sXM9BidDaBw9O5nIvuEg9ZbhJapFJsBOBsfKL1ErJYkBuH/AACcAc6JIBraTjDCS+zTV3xKijXiBRNM85Hfa5oA4OozUE8YLsY4Pa6XKNjGH1i24gMNIswVpNFQJhzCaOspZHRKmdUikqUOWd1TH3Y/q+NOuCxXU9RWkt2X8uLf/R11mdxC4CL7ReOYs0hqlA/uN2I+8Ov4LYR95i/yJimWyp0IGVqNlYItyBupU0UCeiBq4L3QtoxalLbMqqltudSJwudWxxp1p6RM=&a=RZHRDcMwCAV36TcfsRMDniXq/mv0yKOtFIkThjMO9/22+zWOYWOcNl4GTxvHl4ljNV/km8dBnp6Hq4azh4ldP8NmfuncorTZtO3EAREubizadilHuGQnLM1C0dIti5w6INcpCe/T01wTUL6ali0Xua0QhblmQRGqQxGqQxGqczf/UehFJLwpLTUzstTMgUU+KOVD2z4UWx00br2Dxq13UL5lzrD80dakJLKJUEsDy1Y7K6zV6TeUr7dVwlpYIW3P3tj6/3t/AA==">
+            <img src="logic/masyu-2015-01-polyglot-14.svg" alt="(Penpa link)"></a>
+        <figcaption><a href="https://pzprxs.vercel.app/p?mashu/8/8/190300094a30a3a3390000">(pzprxs)</a></figcaption>
+    </figure>
+    </div></section>
+
+
+
+    <section><h3 id="masyu-2015-01-polyglot-44" class="checkable"><span class="puzzle-id">[2015-01-Polyglot-44]</span> Masyu</h3>
+    <p class="subtitle">Part of <a href="logic.html#event-polyglot">Polyglot</a>.</p>
+    <div class="flex-area">
+    <div class="flex-main">
+        <div class="notecard rules">
+            <p>Standard <a href="logic-m.html#masyu">Masyu</a> rules.</p>
+        </div>
+        <p>This puzzle is part of a hunt puzzle, <a href="logic.html#event-polyglot">Polyglot</a>. It's intricately interlinked with the structure of the hunt puzzle as a whole, so I don't really have comments for individual puzzles.</p>
+    </div>
+    <figure class="flex-right">
+        <a href="https://swaroopg92.github.io/penpa-edit/#m=solve&p=vVTdbuo4EL7nKSrf1lXjQGiI1At+K1WFA7t0WRohZEIgKQa3+WlpUPvsHTucE5K4vai0K8ujyTeT8czY34TPMQ1cbMIyNKxhAqsGmti61pBb4GKN/Yi51lmfhm8xbsaRxwPrzPEoj3xn7tPNma1rxLjQyMWQs7c149FFrTbDGP/q9fCKstDFt9PHVmfTfO02/700HqrV+8Hq/LEzun9cTv4hI82/DLQBM3f9YafFzm+Sh77XfHG7bn0YcsdjLl3S5GFyu2e7nrn2VqR967XNFd1p4bM5bry0RtfXFfuY7qxiI4Iw0mETNPtADt8ufPRhI+bv3D3C1VnlkPxlHZK5Zc/ecXKfqWam/m0dQA6kJFJOrQPSTWTZBCPHDxzmzvsIkxlGNR1QvYgamhKtqyIYVyrfelXlW2+ofK9E3DIq4pYimESJKn0byhyIpiyOaMJbARtKmCjygEb3ZLt1KcdwGzipStmRUpPSkPJO+nSlnEjZlrImZV36XIn7rFRsvS4febaM//cb3iU8PBRyNg/jYEUdd+7uqRMhK6XIqSWH7eLtwg1yEOP8SbxmRYTfJmRFQXzE/PWOB25mKbi7y/VXkYQpB6ahFjxYFlJ6pYzlS5ETJgel95yDosDPfdMg4K85ZEsjLwcsaATzKPT8p3wkd1foZUTzKdINLZy2zdrxXkF7JLddheuSQ6JhJU2c3Fi5gYKTEUyJvpVMxZCwkXzL8BKlkw5qN1Mn0i60dgoSDfTBUQd1CmqOFMnQspMxRuKclvxbqGjLXyDRNA/xnc40AE6akVrCeMk38dFXsGwbM5jTnHFoRpotUKMpSziGUdRRzeoQalqH0BR1iPJO6rj7UR1/ZnOhgoa6gvS2tB8P8v9oyuyPBOfBNxzPjEVYwXRAvyH7iVWFf0HsE2sRL7FYJFsmMqAKLgNapDNAZUYDWCI1YF/wWkQtUltkVWS3OKpEcHHUKcftWeUT&a=RZJRrsMwCATv8r75MI6N7bNEvf81OnRJnlRpR4RdsOh9f+z+89bMm5v/GYy2Xoz6KL6oP4y2KXa8Xt5UL2+q4/kxWjk9rK+Hri1a1ou29SM6NpR6dbuUAw2lUBiaT8RkA4j2qb5B30tTDgrlxTi1AcapGcjU3kioj7DQDCIiRHhfikqJJy/wai60lEKh8girFIyh9yKh9yJbu2BcmotsJa+w9dKWl8Iq2raUghylEHa0CxFHX9OYpwazKy+amIfVwEND3lP4c/H/+P99vg==">
+            <img src="logic/masyu-2015-01-polyglot-44.svg" alt="(Penpa link)"></a>
+        <figcaption><a href="https://pzprxs.vercel.app/p?mashu/8/8/1000i60530670a01226900">(pzprxs)</a></figcaption>
+    </figure>
+    </div></section>
+
+
+
+    <section><h3 id="masyu-2015-01-polyglot-74" class="checkable"><span class="puzzle-id">[2015-01-Polyglot-74]</span> Masyu</h3>
+    <p class="subtitle">Part of <a href="logic.html#event-polyglot">Polyglot</a>.</p>
+    <div class="flex-area">
+    <div class="flex-main">
+        <div class="notecard rules">
+            <p>Standard <a href="logic-m.html#masyu">Masyu</a> rules.</p>
+        </div>
+        <p>This puzzle is part of a hunt puzzle, <a href="logic.html#event-polyglot">Polyglot</a>. It's intricately interlinked with the structure of the hunt puzzle as a whole, so I don't really have comments for individual puzzles.</p>
+        <p>Although I guess I wonder why I wrote three Masyu puzzles here.</p>
+    </div>
+    <figure class="flex-right">
+        <a href="https://swaroopg92.github.io/penpa-edit/#m=solve&p=vVTbbuIwEH3nKyq/1lWdcGmI1AeulapCYZcuS6MImRBIisFtLi01ar+9Y4fdkJD2YVe7sjw6OeOMZ2yfCZ9iGrjYgFElmGANRgWQnDqpqyl5OUZ+xFzzpEfD1xg34sjjgXnieJRHvjP16erE0olWPSPa2YCz1yXj0dlFxcYY33a7eEFZ6OLryUOzvWq8dBo/z6v35fJdf3H60B7ePczHP7Qh8c8D0mfGpjdoN9nplbjveY1nt+PWBiF3PObSORX34+st23SNpbfQWtdey1jQDQmfjFH9uTm8vCxZ+3TtkoU0hJEOU0P2O3L4euajdwsxf+NuES7bpZ34Zu7E1LTsNyzuUmik8Lu5A9tXVlN2Yu5QhSDT0jFy/MBh7rSHsGZjVNEK2UoRW9MLWaOINS6KWI0UhtBIwX6Qdlclrys7gtqwKCvbVpYoW1X2Rq3pKDtWtqVsRdmaWnMhT6dUsvSaejLpqP7fb7hluEYUcjYN42BBHXfqbqkTITN5cIeeDLeJ1zM3yFCM80f5Ngoi/HIhMwriPecvNzxwU09uuTtffhZJujJkEmrGg3kupRfKWLYUpdcMldxzhooCP/NNg4C/ZJg1jbwMMaMRqDv0/MdsJHeTO8uIZlOkK5rbbZ0ex1sJbZGaVhmuS0mubooGFldmRp5YDEFzPVNMpOQspN4yvES1SAfYSeFY+SVqJaRGAPf3GOAEYEYUYmBaYoSR3Kep/pYQrfkzJJrkIb+TDgHEwWEknjCe81W8XytVto4ZdD3OOBxGki1Io6FK2IcpqKOc1iFhUodEBXXI8g7quPmjOn53ulwF9eIKktsif9cWxW3SCMXtP2o6273eefCF5FNnni4QPrBfaP/AW8R/ovMDb54/ErVM9ljXwBZIG9i8uoE6FjiQRxoH7hOZy6h5pcus8mKXWx3pXW51KHnLLn0A&a=RZFbDsMwCATv0m8+jB/YPkuU+1+jQ9ZNpUiMyO6CxXXddn28VPPSzD8GU0sXezF3f7iG1fmjtkTT6qFldYu2NVwQpclLaUxIqtY0h9KHaFmTl9LlpQw5ult/achLox8iRbtSRoiGDW1KROgvxtA0RKGdEYXmBjrlQVMOGseLcSov8L40lULj5BG29F4ilnbBuDQD+dbbVvnpoK23Id9KWThe2vLSOCkZkcdKzJtpw7TmqRLRPRfjrv/v/gI=">
+            <img src="logic/masyu-2015-01-polyglot-74.svg" alt="(Penpa link)"></a>
+        <figcaption><a href="https://pzprxs.vercel.app/p?mashu/8/8/00082000i0i0020006i000">(pzprxs)</a></figcaption>
+    </figure>
+    </div></section>
+
+
+
+    <section><h3 id="masyu-2020-12-ipc2-02" class="checkable"><span class="puzzle-id">[2020-12-IPC2-02]</span> Masyu</h3>
+    <p class="subtitle">Part of <a href="logic.html#event-2020-ipc">Indian Puzzle Championship 2020</a>.</p>
+    <div class="flex-area">
+    <div class="flex-main">
+        <div class="notecard rules">
+            <p>Standard <a href="logic-m.html#masyu">Masyu</a> rules.</p>
+        </div>
+        <p>Masyu puzzles have a particular aesthetic theme that, if it can be pulled off, look mind-blowing: anti-symmetric clues. The clues are rotationally symmetric, and each black is opposite a white.</p>
+        <p>Unfortunately that doesn't work here. You know I very much attempted to do it, but failed and decided I couldn't care enough to try to make it work.</p>
+    </div>
+    <figure class="flex-right">
+        <a href="https://swaroopg92.github.io/penpa-edit/#m=solve&p=1ZVhT+o8FMff8ylM31pz2zIQltwXiOKjjyB6IVxYFlJwwHSjPmNDHNHP7mmHQkc1T0zui5vRw+HX7rSn7f+w+C/hkYcpkR+LYPiGxwJPNlYpqya5fDp+HHj2QZMvnhNcS+KZiOyD8YyL2B8Pff5w4DDCyBFlRxftOjsizMUYXzcaeMKDhYcv+7Oruqg9ndZ+LyvxYEDPSXJBeveN+8Pb8N8LvxjRRqvSbrabPpvW/qmf3JTPDsvtZNGNveVNSE/uu4POpN2bVtnzWWtgpYNrUrocTH4sa92fBWezSrfgIIowYtAocl/RWIQjH706KPDn3grholtYp7f2Oh3ajvuC0+7WrWzdX/YabEtZqmzfXqNiEdkOw2jsR+PAGzYRpi5GVhUozdMSM9KKiZbl2L245WMTPS6ZaMUYt0pNlBLLFIIS43yUETM2zkjVFhmwObZl3FBqlY1YbVMuNpxMQ50PU7YDx4fTorKnyhJlS8peqTFnyvaUrStrKVtWY47lBSgUnGImBv0p/X0MBAE3Hi1EMFwk0YSPvaG34uMY2Zksd3s0Nk/CkRdpKBDiUcrIEOG9C9lxlGyYP52LyNv25IZ7d9PPIskuDWahRiK6yy3piQeBnoqqaRrK7ouG4sjXfvMoEk8aCXk808CIx1D/FjP/UY/kzXN7GXN9ifyB52YLt9vxUkArpJpTxEwe1zqt2mkNp+e2VslwegPlqWmnfVmdHJRpIkwCqL4iEDDlhsEtVy9C+YWr/uH2VL/06hmkBPzWxge3D64muLRtO2kHIzn3iXpbuigUS1h8tjb5OyuwAHY2CKosZJrciYdkM1QptaYy2LzxP9OASO9pSDdLQ3qGNGR2O2lcfSuNj/+JXAZV9yU7LPLtP5A/VKxWG32L6AuJbzvz2CB0oF9ofafXxD/R9U5vnu+JWC52X8dADVIGmlczoH1BA9zTNLBPZC2j5pUtV5UXt5xqT99yql2JO27hDQ==&a=RZNbigUxEEL3Mt/1kfdjLZfZ/zbmeMsw0KBUV9QI+Xx+4/NTS4laatSfgIOlmYOlm4NlmIP1mE/4NV9RG1pfvtl/O2B5O2CzZpUO5x9v3teseV8+3Xnk031WPs2Zhc07wqcvvfHmnB2eS2+Q9cuZDbJ+ORm684gP59Gsv32wv31wOoN8pnfkM9yVcFhT+Hzl+fQH2aZ7E1/OqdmyjnyWdeQznUE4rSOc7k24rClczilc7kT4vORj/V7DjcOcnYGbB9wXFbktmO/CwE0B7gno/nuiZz5gph4F2QPmm2DgvMiqETFO5H0At0IpM5PCnJ6BlRHb+RexnX+5sm8M25mUgfWQWJ6tWJkeOJkFsZN/d4+dJ2An9xjYA9mbSfeOnTeCXaucuJlq3zjeu3EzFYObypje1JOpnqgoYVIQOFkMYDs56D2K6ulmWCnrNYqO1OTV/3+/fw==">
+            <img src="logic/masyu-2020-12-ipc2-02.svg" alt="(Penpa link)"></a>
+        <figcaption><a href="https://pzprxs.vercel.app/p?mashu/10/10/0i0009a0i20i009900ii00i3096ii00090">(pzprxs)</a></figcaption>
+    </figure>
+    </div></section>
+
+
+
+    <section><h3 id="masyusemiliar-2013-05-deception-03" class="checkable"><span class="puzzle-id">[2013-05-Deception-03]</span> Masyu (Semi-Liar)</h3>
+    <p class="subtitle">Part of <a href="logic.html#event-deception">Deception</a>.</p>
+    <div class="flex-area">
+    <div class="flex-main">
+        <div class="notecard rules">
+            <p><strong>Variant rules:</strong> <a href="logic-m.html#masyu">Masyu</a> rules. However, traveling along the loop, every other circle is lying and should be colored the opposite of what it is.</p>
+        </div>
+        <p>Deception is divided into three sections. This puzzle is in the first section, "Falsehood", with clues that lie in a way or another.</p>
+        <p>This kind of ruleset is fascinating for its use of "polarity". Even though two ends of strands are near each other, if both of them have just passed a truthful clue, they cannot link up, since then the liar clues aren't "every other" clue. In general, I think a ruleset that is "stateful" like this is worth exploring further.</p>
+        <p>The aesthetic theme of this puzzle is funny. The positions of the circles are symmetric along the main diagonal, but you probably don't really recognize this, because the top-left half has such a striking pattern that you might expect the bottom-right half to have something similar. Sadly that's not the case.</p>
+    </div>
+    <figure class="flex-right">
+        <a href="https://swaroopg92.github.io/penpa-edit/#m=solve&p=1ZXfb6M4EMff81dYlk6607q7/EgoRdqHNGn3VDW99rbdXouiyCFOoXVw1kCSpdr929dj0ksAtw8r3cOJMBk+Y4YZw9fOvhZUMmJb8OtaRP2ro6s8OB3f0ydwOK6TnLMAjWj2rUC/f2aL5OA8ofIP0i/yWMgARTEVeRJNEvqEQsey3QOrdzBkEVvmiUgPLHdMSHW3LDjL3qM/xZqtmPzNGaBc0hXjSfqAKBfK5jFDXIglxGDMNyQUkihKZMQZSjK0ljCOpjOUxaLgMzRlSMz1jWK5FFmSMxQJLuR78tfpKZlTnjFydvd4PHzqr0/6/3zo3bvuzcX83ePw6uZxdvvFvrKSD9K64H46uhwe83efyvtR3F+xE+ZdZiKKOaMzWt7fnm14euo/xHN7cBYP/DlNreyrf320Or76+LETbudr3AmxjQl21Gnj8Q8cicU0wT9CrNpkG0zccee5/Dt4LidBOP5Oypud6+/cz8Gzshfa2treBc/YtXAQOgRX0zEZYWKPCXYdRe0W7RqpZ6I9yNDK2/NN1DPW4Blr8HomemjM60NlbQpjWxmOoIYWtS1jYtuGmTDgQ2MSx9iJrae+jbuuGZtzd43d2KZpUm/8VL93R9tr9VmQ0tV2qK2lbU/bcz3mRNtbbQfadrX19JhD+LA6ndCt5F4/ev8/poSmlIQzwSdZIec0YhO2oVGOg0rz+5EaS4vFlMkagiUH5GnI8BLCQS6LLUseUiHZLtIYzmYPr2WCUA1WqaZCzholrSnn9Vb0ql1D1fdSQ7lMatdUSrGukQXN4xqY0lyt8FmcLOuZWNqYy5zWS6RPtPG0xW46vnfwBuszdNXr0qveUVD2SfkpqK2QpLxSy94oKO9g1Qux1oT6ovUgR7knO/dWx8EbVNC2lH+x9ZV7p9yauMrLICyvCYbnHOu7wcULsVKFVnXAdbVIK7A3GVUkK2biqdiOBbUuCq52O9hhAG6l2tctbNO89OHt+lB74Esf4FZ9gGfoA9rb6+P8l/r4d7NpdHBk7qB6W9Yv70z/0Wq12QpcyDc0vgs2sUHpir4h9r2oib8i7L1ok7dUDMW2hayoQcuKNuWsUFvRCrZErdgruoasTWlDVU11w6NaAodH7Ws8HHd+Ag==&a=RZNbCgMxDAPv0u985P04y9L7X6OjtUKhIJGNx7JLnuebnk/JOZXSU/kkfMVP+4Zf9nzPw57v+Z7jK/Wv5yzv8OLV67nTfEe8Vuz5Xs7fN3q/nrNGb3mxm7NV6qrvyDfn0Vm999HmbOpfzZd231GWbqay3L7q2V2rnt351ad5J9LhWdRneBaxh2vF7s4m7a6VXr7Y3dmklynedK14wxmkw/el0/el0xmk07NIp+eVTs8rNZ81+J/AeR8ceBuIc7MW/wM45+fA20e8G8RTtJ1aZMUN804akYdWnooGngOst414L4gnAOv8wGZ0AzYjC7AVPYB5F4g3gayoALaiAph3gJgHbEctsBV9kRV9kRUVyI58YE+kB7siPbL89aQTlJ0vGXeCt/WEohi7IxayAyPRS5QFp4eIVTe9Q1mAfo7YE1cRt1SX9yXyvv+/7w8=">
+            <img src="logic/masyusemiliar-2013-05-deception-03.svg" alt="(Penpa link)"></a>
+    </figure>
+    </div></section>
+
+
+
+    <section><h3 id="masyusemiliar-2013-05-deception-04" class="checkable"><span class="puzzle-id">[2013-05-Deception-04]</span> Masyu (Semi-Liar)</h3>
+    <p class="subtitle">Part of <a href="logic.html#event-deception">Deception</a>.</p>
+    <div class="flex-area">
+    <div class="flex-main">
+        <div class="notecard rules">
+            <p><strong>Variant rules:</strong> <a href="logic-m.html#masyu">Masyu</a> rules. However, traveling along the loop, every other circle is lying and should be colored the opposite of what it is.</p>
+        </div>
+        <p>Deception is divided into three sections. This puzzle is in the first section, "Falsehood", with clues that lie in a way or another.</p>
+        <p>There are a number of genres where it's so tempting to use only one kind of clues. There are a few Masyu puzzles out there with all clues being white. (There are also some with all black, but white is generally more flexible since it gives less information.)</p>
+        <p>Applying it to this variant makes it look pretty weird, though. It might look all white, but you know exactly half of them are black. (I could have presented this with all black circles and the puzzle wouldn't change a bit.) I also did my best to avoid straightforward deductions, like a circle on a corner being definitely black.</p>
+        <p>The result is a puzzle that might feel a bit unsettling. Overall it's still not too difficult, just gotta get used to the method of thinking with the Semi-Liar variant.</p>
+    </div>
+    <figure class="flex-right">
+        <a href="https://swaroopg92.github.io/penpa-edit/#m=solve&p=1ZVRj9o4EMff+RSWpZPuVG8bJ4GFSH1gYben1cItV/Y4NkLIBLPJrompkwANaj97bYc2JHj7UOkeTiHD8BtnMmP8t5NPGREUYUt9XAvJb3m50lO33W7pW3F1jaOUUQ8MSPI5A79/pOvo4i4i4g/UzdKQCw8EIeFpFMwj8gJ828LOhdW86NOAbtKIxxeWO0OoeFpkjCZvwZ98R7dU/Gb3QCrIlrIofgKEcWnTkALG+UbF1JjPgEskQBCJgFEQJWAn1DgSL0ES8owtwYICvtIP8s2GJ1FKQcAZF2/RXzc3aEVYQtHt9Pmq/9LdXXf/fdd8dJyH4erNc3/08Lyc/INHVvROWEPWjgf3/Sv25kP+OAi7W3pNW/cJD0JGyZLkj5PbPYtv2k/hCvduw157RWIr+dQed7ZXo/fvG/5xvmYNH2KIoC1vDGdfYcDXiwh+9aFsk+4hcmaNQ/63d8jnnj/7gvKH0m2X7kfvIO1QW6zt1DtAtwk9HyNYTMd8ABGeIei2jLRtpB0TbWIjtY3UmKFlGamxsstLIzXW2zFW1jFW1jHODraMKbBlzIGxsTiMjdVh2zgZ2DHndswFOsZZwo65EtcxY9eMDXXLxXSjl5St7ViuOJQ72va1tbRtanunx1xrO9G2p62rbUuPuVRrttHwnWInqV7N/x+TGpYihQln8yQTKxLQOd2TIIVesZ2cRiosztYLKipI7WZK+YYM30PQS0V2ZNFTzAUtI7XhdPn0WiYVqsAi1YKLZa2kHWGs2oo+ECqoWC8VlIqo8psIwXcVsiZpWAELksrDIwmjTTUTjWtzmZJqieSF1N62LqfjSwPuob59R/5dekPteHkX5R+8yuaL8pHcUQdePlUbqg+1JuSK1oNs6V6X7kTHldcrILakPzz60p1KtyKu/N7z8zGC6j1X+mnlwjXfykKLOtTvYv+X4GQyikiSLflLdhyr1LrOmDxI1eGl4FGqXd3CMc33PlplH07Zh3KLPpRn6EO1d9LH3S/18eMcq3XQMXdQ/FvWLx96/9FutT8KnIufaLwM1rFB6ZL+ROwnURN/Rdgn0To/U7Eq9lzIkhq0LGldzhKdK1rCM1FL9oquVda6tFVVdXWrV50JXL3qVOP+rPEN&a=RZNdigQhEIPvMs8+tL9tn2XY+19jv3QiA0JCWZVUBL/fv/L91OsqtY5SPwVeS73aj9cZTu3q4Qt+h2/48+PtzFJr6Zd24+7l6LX0VzTqqcM7fi+nVk+PdNhPXNjSIzxe8unZRz7j1Jkd2UHaI1k69/3U4YM8L5dO3kE4sltnrp8e+Mhuqh1fec70yHNER3h85bOSRdore0pvZR9pzGgKZ3YQzvgKj440MtuvkheExZ+CEoq1kszAsAMhlccsaSkkK5B0QM/tLt1bANN6WGVLguYtYdmWQtwwSGICT+8Py/YUprcHpvuAZT2sllWwunP7lNuzPMbyLOx2cgpxw+D2LGLbvohtTyC27YHYdh8S24kYfNKHrxPBHitTiB5ij19SYvpQophYZjOZ3wN9fA1EW3L6VKJ05W9BH2cBXnV+6+/8/QM=">
+            <img src="logic/masyusemiliar-2013-05-deception-04.svg" alt="(Penpa link)"></a>
+    </figure>
+    </div></section>
+
+
+
+    <section><h3 id="masyumultiplesols-2019-03-sio-03" class="checkable"><span class="puzzle-id">[2019-03-SiO-03]</span> Masyu (Multiple Solutions)</h3>
+    <p class="subtitle">Part of <a href="logic.html#event-sio">Something is Off</a>.</p>
+    <div class="flex-area">
+    <div class="flex-main">
+        <div class="notecard rules">
+            <p><strong>Variant rules:</strong> <a href="logic-m.html#masyu">Masyu</a> rules. However, there are multiple solutions, specifically <strong>two solutions</strong>.</p>
+            <p><strong>Penpa note:</strong> Since Penpa can only check for one solution, the Penpa link from the image also can only check for one of the solutions. Pray and be lucky. There is an alternate link below the image that accepts the other solution.</p>
+        </div>
+        <details class="notecard callout"><summary>Thoughts about the puzzle</summary>
+            <p>The construction of this Masyu is fascinating. The wall of white circles is meant to immediately catch your attention; it can be resolved uniquely, but then the top strand has two ways to go, along the left edge or the right edge. That's where you split into two cases, and they basically resolve in the most different ways possible: none of the circles in the bottom half resolves in exactly the same way.</p>
+        </details>
+    </div>
+    <figure class="flex-right">
+        <a href="https://swaroopg92.github.io/penpa-edit/#m=solve&p=zZVvb+I4EIff8yksv7rTertJKBAiVSf6byW0dNsrPa6NImSCaVJMzDpJoUHdz75jhx4kuKvTSiedQobJM854Js7PSb/lVDLShaNlEYvYcLQsS5/usfopqo5hnHHmoQFNX3L02yDnWbzkDN0KnmexSNLfSS/PIiE9FEZUZHE4jukc+Y5ldz9azY+38Vf4CwgpE8ics/QIDSMmGYIKULYSKH3LdYRGURxGSCQMTQVLURbBqCRdMQnZWThHNAzZMvsD9fM0Q0tJXyA8RROGeB7OX47I18tLMqM8ZaR//3R6Pu+tLnp/f2o9NJt3V7MPT+c3d0/T0V/2jRV/ktYVd5PB9fkp//C5eBhEvWd2wdrXqQgjzuiUFg+j/ponl+5jNLPP+tGZO6OJlX5zh93n05uTk4a/fUZBw8c2JtiB08bBdxyKxSTG333M44StMWkGjU3xp7cpxp4fvJLibue6O/fW24C90tbW9t7b4GMHe75NcBjLkLPxABM7ILjVNtKOkbpG2jXRtmWktpEa87aNeTvGvB1j3o6x407TRF1jx1011jmgxnpty1iwbR8bsWMs2XaMNdtNNWWtEFjXS726jrZDWHxSNLU919bStqXtFz3mQtuRtmfaHmvb1mM66vVpNHzH1TLeP1r/LwJCASVg0Ps4zeWMhmzM1jTMsFdqdj9SYUm+mDBZQVyIpZKXIcNbCHuZzLcsfkyEZLtIbTibPr6XSYUqsEw1EXJaK2lFOa+2onfZCirfhArKZFy5plKKVYUsaBZVwIRmsCunUbysZmJJ7VlmtFoindPabIvd43ht4DXWp98kjlquTdH1ih4pPnuVHY4UN7BtDbziXu1aPi7f9oX6NoSCC5hyy+D91Tc64F7s3JGOK++shLYF/tXWB/ce3IqUimvPL4YEq7lP9d3KxQvxDMWXtanrcuMFsPeAYPeFTvOpmOfboVqDPd3B9o5/2QZkemtDuWUbyjO0obrba+PLL7Xxz/ej1kE3eC0Xy/rlD8t/tA2tt/oW8icS3wXr2CB0oD/R+l7UxN/R9V60zg9ErIo91DFQg5SB1tUM6FDQAA80DewdWausdWWrquriVlMd6FtNtS9xP2j8AA==&a=RZJdCsQgDITv0uc8VI0az1L2/tfol50sC4UM4/xE7PN87LnafVu7m7XLwMzmhcNa//EH3IUbs8/CaPsWTu0ob2pHaVI7yPpitE5f4tT+NHk+6PhiZml6WBcLcu0C4doEYqoPYirJh3lxw+YScpva0ad5cdOmdoKY6vBtXty2pQ0glnqpWkqhaklHwZKXgi0Hsbscx7Y2JWwPoWZb+xEWchAWchAWchAWchAWchAWuiVhoXsQFtqKsCMHYZVCRHkxliPl+eRA9EfHjKPoHPnyCTHkwwse1TBOHYedOmXkX3HxP/2/zws=">
+            <img src="logic/masyumultiplesols-2019-03-sio-03.svg" alt="(Penpa link)"></a>
+        <figcaption><a href="https://swaroopg92.github.io/penpa-edit/#m=solve&p=zZVvb+I4EIff8yksv7rTertJKBAiVSf6byW0dNsrPa6NImSCaVJMzDpJoUHdz75jhx4kuKvTSiedQobJM854Js7PSb/lVDLShaNlEYvYcLQsS5/usfopqo5hnHHmoQFNX3L02yDnWbzkDN0KnmexSNLfSS/PIiE9FEZUZHE4jukc+Y5ldz9azY+38Vf4CwgpE8ics/QIDSMmGYIKULYSKH3LdYRGURxGSCQMTQVLURbBqCRdMQnZWThHNAzZMvsD9fM0Q0tJXyA8RROGeB7OX47I18tLMqM8ZaR//3R6Pu+tLnp/f2o9NJt3V7MPT+c3d0/T0V/2jRV/ktYVd5PB9fkp//C5eBhEvWd2wdrXqQgjzuiUFg+j/ponl+5jNLPP+tGZO6OJlX5zh93n05uTk4a/fUZBw8c2JtiB08bBdxyKxSTG333M44StMWkGjU3xp7cpxp4fvJLibue6O/fW24C90tbW9t7b4GMHe75NcBjLkLPxABM7ILjVNtKOkbpG2jXRtmWktpEa87aNeTvGvB1j3o6x407TRF1jx1011jmgxnpty1iwbR8bsWMs2XaMNdtNNWWtEFjXS726jrZDWHxSNLU919bStqXtFz3mQtuRtmfaHmvb1mM66vVpNHzH1TLeP1r/LwJCASVg0Ps4zeWMhmzM1jTMsFdqdj9SYUm+mDBZQVyIpZKXIcNbCHuZzLcsfkyEZLtIbTibPr6XSYUqsEw1EXJaK2lFOa+2onfZCirfhArKZFy5plKKVYUsaBZVwIRmsCunUbysZmJJ7VlmtFoindPabIvd43ht4DXWp98kjlquTdH1ih4pPnuVHY4UN7BtDbziXu1aPi7f9oX6NoSCC5hyy+D91Tc64F7s3JGOK++shLYF/tXWB/ce3IqUimvPL4YEq7lP9d3KxQvxDMWXtanrcuMFsPeAYPeFTvOpmOfboVqDPd3B9o5/2QZkemtDuWUbyjO0obrba+PLL7Xxz/ej1kE3eC0Xy/rlD8t/tA2tt/oW8icS3wXr2CB0oD/R+l7UxN/R9V60zg9ErIo91DFQg5SB1tUM6FDQAA80DewdWausdWWrquriVlMd6FtNtS9xP2j8AA==&a=RZJbCkMxCET30m8/bmIeZi2l+99Gjx1DoeBgnePk4vv9sferPc1aG9Zehl7oUzqsPVdT2yPdOtr/us/S9Dr+n4bXd2m8zlzqDqOz72ovTvb6nUnm7VO9mLnHyfTT9C4/2ZeTs3771Jrvx1zpUUN7aLiSUCofpUgU1zehuF5IqSyUoS8DbOrf4TbkQE3N0ZhKM6aN6k2bSkVjFmXbqN62paQ0lvKxaikfq5bmWLDkZcGWA+yWA+yWA9jWi4Bt5QO2lRlYyAEs5AAWcgALOYCFHMBC7wAWehuwUCpgRQFRXozlyPFHUXM+7w55WJZnJ3lkohwtzJKXmBJ/HSHyVDPs6ENk+eG56v/v8wU=">(alternate solution)</a></figcaption>
+    </figure>
+    </div></section>
+
+</section>
+
+
+
+<!-------------------------------- MAXI LOOP -------------------------------->
+
+<section><h2 id="maxiloop">Maxi Loop</h2>
+    <div class="notecard rules">
+        <p>Draw a loop traveling orthogonally on cells. The loop must visit all cells. Each clue indicates the <em>longest</em> visit of that region is that many cells. (That is, every time the loop visits the region, it visits at most that many cells before leaving the region, and it must reach this number at least once.)</p>
+    </div>
+    <p>I believe this genre was invented by Bram de Laat. A close cousin is "Liar Loop", where for each clued region, the loop may not visit exactly that many cells each time it enters the region.</p>
+    <div class="notecard callout"><ul>
+        <li><a href="logic-m.html#maxiloop-2024-04-24hpc13-14"><span class="puzzle-id">[2024-04-24HPC13-14]</span></a></li>
+    </ul></div>
+
+
+
+    <section><h3 id="maxiloop-2024-04-24hpc13-14" class="checkable"><span class="puzzle-id">[2024-04-24HPC13-14]</span> Maxi Loop</h3>
+    <p class="subtitle">Part of <a href="logic.html#event-2024-24hpc">21st 24-Hour Puzzle Championship</a>.</p>
+    <div class="flex-area">
+    <div class="flex-main">
+        <div class="notecard rules">
+            <p>Standard <a href="logic-m.html#maxiloop">Maxi Loop</a> rules.</p>
+        </div>
+        <p>This puzzle was originally not mine. Zimodo wrote a Maxi Loop to serve as xi. (Had I written the puzzle, I would have looked into using X, I as Roman numerals, probably a puzzle heavily featuring the number 11.)</p>
+        <p>But the puzzle was very hard. IHNN, one of the top puzzlers in the world, was having serious trouble with it. I tested the puzzle and I had to do quite some bifurcation to break into the puzzle. We asked Zimodo, and that's also what he said: he got his feet dirty, dutifully checking all the cases to make sure there was no other possibility in the opening. Well, that's pretty bad. I like a hard puzzle when there's an actual logical path through it, but a lot of bifurcation feels quite awful.</p>
+        <p>In the end, I made the call to replace the puzzle. I kept the main ideas, including the theme, but made it easier and actually doable without too much bifurcation.</p>
+        <p>If you want to try the original version by Zimodo, look at <a href="https://zirnodo.blogspot.com/2024/05/puzzle-11-maxi-loop.html">the blog post</a>.</p>
+    </div>
+    <figure class="flex-right">
+        <a href="https://swaroopg92.github.io/penpa-edit/#m=solve&p=1VZdT9tKE77Pr0C+7aJ6d+34Q+pF+OoRKrxwDhwORBEywZCAiVsngcio/e19Zu1Zxyb01VGvjpJs5hnvzswzuzPe+bdlUqRCuvT1XIF/fDxI9FNh3/xIT5+z6SJL462jZDXd+pLnX8VguZjkRbw1niT5Yjq+niaPW0PlKm/b9baV98fJrtTb0hsJIf53cCDukmyeisPLh529x8HL/uCfj/6V1ufHdx8e9k7PH24v/pan7vRj4R5n4ezoZG8n+/C5vDqaDJ7T/bR/Ms/HkyxNbpPy6uJwlc0OwvvJndw9nOyGd8nMnX8Lz6LnndNPn3rDOuJRb+hIRzgKP+mMfjjj/Olm6vwYOtl0lq4coUe91/LP+LW8joej76I8b8SwEf+KXzEex6+Odp146HgOkkQGheMFpIAPq4hIAYesCENS6EYRqc4MqWXHqtS6tQjepYnh0owHZlRmPEOIotRm3DOja0bfjF/MnH1ErhT20kP4CiYhCOV7NfA9AJ+BD9BngDU+GFYgAACZCoQAoFqBSKg+m+7DdB+EKiABwLdyijUWaDj12JrWAgoGCgD8KwAD2q6BacqVAQpOaTsqANOKw1EIVLFpoq2YAk3zbDjwY5mSaY8j8CghNjZM83iaB2uWaYBpAectAIWADQRYEzCFABQCdhrAT2CzAwqBzRtAyGtCWIs46gh8Ig4nAoWImUaR0G5tAAJAbRoCQO0UAoA1TWtsbNjtkK0RhZCdhkFjzVAImWmINRyBRtvQqqYNQWhdBwoBgKdpOOXDBwGAA/UQKG8JBIA6NggAbBpbor06AggA9ZZo7E8DJDllaxIUJIcj+wA1OS1hQNo1MC3ZtIRTyU4lTEsORyJQaU2DgmQKNE2xNZy3himZ5pMIYY0phcOnF0LDVMGPUpxrhVxzEiHgWPLO+disPm9WHyck5M0KYSBiAxGYurwLLnZBMR8FppoTopEqn/n4YOpzoD7IsVMIAJwdtA3NbQMCAOcAbUNz24AAwDlA29DcNiAIzcUEAcAeCqyxAM0BCs4b1nBz0C5to60FOvG2GqlkbJlRaXKqPOpVtrsgvdSwq1xTq7GJR50qNgCnUDBAAVqnOGJQMEBz4COmcMSgYIBOwUdM4YhBwQCdgo+Y2frqiKFpX5jWvWtGz4x909IDeif1ekMcGnpXtz/+f0+HdzRews48z67ny+IuGafX6SoZL5y4ui6sP2npZsunm7RoqTJcSujNvsECP3LiRbGsddP7WV6kzZPO9PT2/j1L9KilrEzd5MVtJ6SXJMvaVMyVq6UaT4tx1lYtimkLJ0WRv7Q0T8li0lLcJAtcz+aT6de2pXTWyeUiaYeYPCYdb09NOr73nJVjfkON7TIXpiguB6L8XF18+HIlylPcmI7icp8uTEMHdxdzATGTFMT9WiT1hZlA2t36+uRCPq5liJcQq7Rcf6k0J/GwPBMOOdoxq0l0nvJnRFoFQri64EGxlo3qyXx5mz8u+bZGS5cZ7qx5liMbVbiosYHhUJvZQEQ3REiseJC0gQfR+20e9qLaYRBtZlBtl/uvbrW/f7v8v+1qVVd4XvyiyJuHXfWGUof2F9W+9nST/p3KXnva1b8pYwr2bSVDu6GYoe3WM1RvSxrKN1UN3TuFTVa7tU1RdcubXL2pcHK1XuTDUe8n&a=RZRZqsNQDEP30u/7kTsOawnd/zZ69CzzoCDh2JKtkrzvt7yf+jylPrXUT4GDTzMH6zLv8G0+4Md80p89PH+yDm+pSe25watmmUne3K9aeskn9Stzjf2Sd/YQV60z/8fxad5Z2LIH7N5ZPs07CId7unS8p/iwpmrdmsLh3eQ/rCn/7luEw/qd3vQVn95/SMe+4tOa8py+d0gn6/BpTXmO7AGXd5PnsqZ8pm8RLu8mn+l9hOkl7eXdhMuzwtSX9nImQmsSlVODOTMKTgzwDcTlfwnm3Cj4EkJTPsGcHgXnRYTdfbv4LgrdfbfMuBt7JSU2i/PC3m5YWRlZX4KY75gtVWArdiEeq8B2XEQ8Tge2Q4XCDhXC8n8A26FCYccGmNoNg+XaLif0MNgxC1gZWasgsSMD4MYu+5YTCcFuzFKw3mFQL3TQE3bACRngxHECvdXQqw9AWENvCAn0doti7Jccv+vOUa4f6xsgUb4m/7/vDw==">
+            <img src="logic/maxiloop-2024-04-24hpc13-14.svg" alt="(Penpa link)"></a>
+        <figcaption><a href="https://pzprxs.vercel.app/p?maxi/10/10/01aml805aak02ldag0fu00fu7s007sfu00fu4g12g3g2g43g">(pzprxs)</a></figcaption>
+    </figure>
+    </div></section>
+
+</section>
+
+
+
+<!-------------------------------- MAXIMAL ARCHIPELAGO -------------------------------->
+
+<section><h2 id="maximalarchipelago">Maximal Archipelago</h2>
+    <div class="notecard rules">
+        <p>Shade some cells black. Black cells form a "dynasty": black cells may not be orthogonally adjacent, and the remaining white cells must form an orthogonally contiguous area. In addition, the dynasty is <b>maximal</b>: that is, it is impossible to shade any more black cells (without erasing others) without causing two black cells to be orthogonally adjacent or the white cells to be separated into multiple areas.</p>
+        <p>Cells marked X may not be shaded black. Each number outside the grid tells how many black cells are in the row/column. However, note that the maximality condition must hold regardless of these clues.</p>
+    </div>
+    <p>This genre was invented by me, originally for World Puzzle Championships 2017 in India.</p>
+    <p>But wait, I'm not Indian? Well, that WPC had <a href="https://wspc2017.logicmastersindia.com/forum/forums/thread-view.asp?tid=1390">Puzzle Innovation Contest</a>, which asked authors to submit original genres. Some selected genres would later show up in a round of WPC (with puzzles written by Indian authors). I submitted Maximal Archipelago there, and it got chosen. I believe it also got third prize as a genre the WPC author team particularly liked.</p>
+    <p>(Some other fun tidbits about it: Maximal Archipelago was the only submission I made there. Dan Adams submitted 10 genres and Anurag Sahay submitted 35; three other authors (including me) submitted 1&ndash;2 each. Lobbing tons of ideas to hope some of them stick certainly can help, but I personally prefer fleshing out a single submission.)</p>
+    <p>The funny thing is, while I did invent the genre, I've never written a single puzzle for this genre at all until <a href="logic.html#event-25y">25 Years</a>. I just needed an example that illustrated the rules, and that example was a bit weird. Only in 25 Years that I properly wrote stuff.</p>
+    <p>So, how did I arrive at this genre? I think I was just curious about it. I might have been taking some mathematics courses at the time, so the concept of maximality came to mind, and I tried to put it in a dynasty ruleset.</p>
+    <p>Nowadays, I would probably adjust the rules slightly. The maximality condition can be re-phrased as, it's impossible to add a black cell not adjacent to any other black cell such that the white area remains connected. This is a pretty weird condition. I would either change it to, there is no 2&times;2 white area (<a href="https://pzprxs.vercel.app/rules.html?aquapelago">Aquapelago</a>), or there is no white cycle anywhere (<a href="https://pzprxs.vercel.app/rules.html?guidearrow">Guide Arrow</a>). Both of them sound simpler to state, since I don't have to say "it's impossible to add a black cell..." anywhere.</p>
+    <div class="notecard callout"><ul>
+        <li><a href="logic-m.html#maximalarchipelago-2020-11-25y-11"><span class="puzzle-id">[2020-11-25Y-11]</span></a></li>
+        <li><a href="logic-m.html#maximalarchipelago-2020-11-25y-12"><span class="puzzle-id">[2020-11-25Y-12]</span></a></li>
+    </ul></div>
+
+
+
+    <section><h3 id="maximalarchipelago-2020-11-25y-11" class="checkable"><span class="puzzle-id">[2020-11-25Y-11]</span> Maximal Archipelago</h3>
+    <p class="subtitle">Part of <a href="logic.html#event-25y">25 Years</a>.</p>
+    <div class="flex-area">
+    <div class="flex-main">
+        <div class="notecard rules">
+            <p>Standard <a href="logic-m.html#maximalarchipelago">Maximal Archipelago</a> rules.</p>
+        </div>
+        <p>Maximal Archipelago puzzles have an unsettling feeling. Sure, it only has shaded and unshaded cells, but in practice, I always mark whether an unshaded cell is "safe" or not. An unsafe one might still be turned shaded without breaking things, so I have to force it to become safe somehow. That definitely comes through in this puzzle, starting with a cycle of white cells already; you have to force all of them to become unsafe.</p>
+        <p>I also remember the first iteration of this puzzle was "disambiguate later". That is, I left open two potential paths that were symmetric, and only disambiguated which one it was at the very end of the solve. As explained in <a href="logic-s.html#starrynight-2020-07-typed-18"><span class="puzzle-id">[2020-07-Typed-18]</span> Starry Night</a>, this is generally not a good idea. Maybe in theory it's fine &mdash; it's easy to just flip/rotate the grid, unlike other sorts of long bifurcations &mdash; but in practice, on paper you would need to erase the whole grid anyway (or work on a separate grid before copying the correct symmetry), and on digital you would need to clone the grid. I later changed the puzzle so the disambiguation came early.</p>
+    </div>
+    <figure class="flex-right">
+        <a href="https://swaroopg92.github.io/penpa-edit/#m=solve&p=vVVbb/I4EH3nVyC/1lXtBGiI1AeularCli1dlkYImRBIisFfc2lRUPvbO3ZgITGtdqXdlWGYnPHcHJ8hek1Y6OE6rCrBBFNYVULU16rIj0TlGgYx9+xyj22DNePlRuj6wS+Ps6XAjST2RWiXXZ+JOHCnAVuVHYMY5JLSS6M6hp8Jxvi3bhcvGI88fDd+abZXjfdO48+r6rNpPvUXFy/twdPLfPQHHZDgKiR9bm16D+0mv7hNn3t+483reLWHSLg+99icpc+juy3fdK2lv6CtO79lLdiGRK/WsP7WHNzclByquiGTkoMowsiAL0WTz/Tx00EI00lpl/5u79Kp7Uw+cPp0VK2j+mjvQPbtHTIpslUgqsJgZFYLgEVyAPhR5T0G74rcXMFIbKdNmRujSq2IXEv/PCJz5hFDQ8wiYmlelr5Hy25ZRaRe0RDNq14vIpRo6SnRd1GtWUp1R6q1S02tBmpe5yE48646eUPJIbxKnJpKtpUkSlaVvFd7OkqOlGwpWVGypvZcy8tQKjkVQ9HjuGr/7zNcZbi1KBJ8GiXhgrne1NsyN0Z2xqpTC7LjMNlDm2Q988LcLi7ELx5szgU4mHJgsNyI0DtrkqA3X34XSprOhJqJcF6o6Z1xnm9FzaYc5Aahy/NQHAa5ZxaG4j2HrFns54AZi2GWRTC/8pG8TeEsY5Yvka1YIdv6eBwfJbRF6uuYGK6KnDB1Ox3g9DYbDIcZhNMBjJienY7lhMmmEUbrhMPsFFxAyj0Gt1M5GqB2jupI2aXW2k8cAnp/r4M6BvUvgqQPtpMOMZJ5m8pTqmgt3qDwrC757Ir1DFpz0MnhYBMMUTIXq+Qw2yS7Gln1j3+zeghyqF6qWfVSO1O9bEpWn73n6f2/30F98pG9KPKP/gBOx/l/NGC2e26L8Ad6H41F+AzLAf2B6CfWc/g3nD6xFnGNwLJYncOAnqExoEUmA6STGUCNz4B9Q2kZtchqWVWR2DKVxm2Z6pTezqT0BQ==&a=VcrBDQAhCAXRXjh7EBdFaiH234YOt03Ii5lvpmjv0p6Oaji0rPe30fhjBIvHnMCyGBbNaRuicDktf3cu">
+            <img src="logic/maximalarchipelago-2020-11-25y-11.svg" alt="(Penpa link)"></a>
+    </figure>
+    </div></section>
+
+
+
+    <section><h3 id="maximalarchipelago-2020-11-25y-12" class="checkable"><span class="puzzle-id">[2020-11-25Y-12]</span> Maximal Archipelago</h3>
+    <p class="subtitle">Part of <a href="logic.html#event-25y">25 Years</a>.</p>
+    <div class="flex-area">
+    <div class="flex-main">
+        <div class="notecard rules">
+            <p>Standard <a href="logic-m.html#maximalarchipelago">Maximal Archipelago</a> rules.</p>
+        </div>
+        <p>This puzzle requires quite a tough global argument, one that I'm not even 100% confident on. I think this kind of argument also exists in Aquapelago and Guide Arrow, two genres I mentioned in <a href="logic-m.html#maximalarchipelago">my opening text</a>. But I really like this puzzle, especially how it surprises you with absolutely no X whatsoever inside the grid.</p>
+    </div>
+    <figure class="flex-right">
+        <a href="https://swaroopg92.github.io/penpa-edit/#m=solve&p=1ZThT/I6FMa/81eQfrXGdoCOJX4YICZGeOUVLxcXQsoYbFKodpuSEf3bPe1AtoHmvsnNTW5gJ2fP6U6frvs1fImZ9DCl6l8lmGDIcNUk+qLU0JfS1a8fRNyzyh22DpaMl23p+sGzx9lcYDuOfCGtsuszEQXuOGCLsmMQg5xSemrUhqfUGGGMf7XbeMZ46OGb4VOjtbDfruy/z2qPlcpDd3by1Oo9PE0Hf9EeCc4k6XJz1blrNfjJdfLY8e1X78o7vwuF63OPTVnyOLhZ81XbnPsz2rzxm+aMrUj4Yvbrr43e5WXJoXo9ZFRyEEUYGXBRNPpI7j8chDAdlTbJb2uTjC1n9I6Th31q7tN7awOxa21QpYIsBxF4ULfBqGooATp/CRdKgGl2Ql2PyAiU6CGZJrR2MMbUytcYmJ5qE0Md2zoaOvbBI04qOrZ0JDrWdLzVY650HOjY1LGq47kec6FWWSo5VVPvfP53/v/TYK9hW1Eo+DiM5Yy53thbMzdCVvrZZSvIimS8lVbxcuLJ3CguxDMPVsca7Eo5MZivhPSOlpToTefftVKlI60mQk4Lnt4Y5/mlaIBzkhtIl+elSAa5eyaleMspSxb5OWHCIoA9BMDznbxV4V1GLG+RLVhhtuX+dbyX0Brpy6lgOFwUgnUrsXFynaK0gxQnPWCwYyVdhWCKK0bLmMPhIriAKbcafOX6QThe4FP/Sge6rrLmllECeXebQzqEVKzHjfTuznKSPkZq3oZ+UqVoKV7BeOpL3btiOYGlOSjzcnAFCmE8FYt4dxooYu3U/f0/dA9Ndu5VmrpX2RH3alHKfbrP49t/fwX10Xu6UeSPTsj/4KBab9kW8ge898WifIRyUH8APVM9pn/DdKZa1A8AVmYPGQb1CMagFkkG6RBmEA94Bu0bpFXXItXKVRFsNdUB22qqLN7OqPQJ&a=VczNCUAhDAPgXXr28Pxpo7MU91/DJrcH8hGaYKb1AWvlobNL5aW8pnTqMnQPbaAMbaAW/M159ihikV3gK7YYhMXm5DCdsNvy9+4D">
+            <img src="logic/maximalarchipelago-2020-11-25y-12.svg" alt="(Penpa link)"></a>
+    </figure>
+    </div></section>
+
+</section>
+
+
+
+<!-------------------------------- MINESWEEPER -------------------------------->
+
+<section><h2 id="minesweeper">Minesweeper</h2>
+    <div class="notecard rules">
+        <p>Place some mines on the grid. Mines cannot be placed on numbers. Each number indicates how many mines are among cells touching that number.</p>
+    </div>
+    <div class="notecard callout"><ul>
+        <li>Sudoku<ul>
+            <li><a href="logic-m.html#minesweepersudoku-2011-03-bmpc1-8"><span class="puzzle-id">[2011-03-BMPC1-8]</span></a></li>
+            <li><a href="logic-m.html#minesweepersudoku-2011-04-26"><span class="puzzle-id">[2011-04-26]</span></a></li>
+            <li><a href="logic-m.html#minesweepersudoku-2011-04-27"><span class="puzzle-id">[2011-04-27]</span></a></li>
+            <li><a href="logic-m.html#minesweepersudoku-2011-04-28"><span class="puzzle-id">[2011-04-28]</span></a></li>
+            <li><a href="logic-m.html#minesweepersudoku-2011-05-bmpc2-8"><span class="puzzle-id">[2011-05-BMPC2-8]</span></a></li>
+        </ul></li>
+    </ul></div>
+
+
+
+    <section><h3 id="minesweepersudoku-2011-03-bmpc1-8" class="checkable"><span class="puzzle-id">[2011-03-BMPC1-8]</span> Minesweeper (Sudoku)</h3>
+    <p class="subtitle">Part of <a href="logic.html#event-bmpc">BM Puzzle Competitions</a>.</p>
+    <div class="flex-area">
+    <div class="flex-main">
+        <div class="notecard rules">
+            <p><strong>Variant rules:</strong> <a href="logic-m.html#minesweeper">Minesweeper</a> rules. Also, each row, column, and region contains the indicated number of mines.</p>
+        </div>
+        <p>I'm not sure how I came up with the idea of this variant. Back on my old blog, the rules page for this variant suggested I was trying to marry Minesweeper and Star Battle.</p>
+        <p>So why is it called "Sudoku" now? I feel the fact that the mines can be adjacent means it's closer to Sudoku than Star Battle. It does illuminate how similar Sudoku and Star Battle are, though. Sudoku (No Touch) is just nine 1-star Star Battle puzzles overlaid on each other.</p>
+    </div>
+    <figure class="flex-right">
+        <a href="https://swaroopg92.github.io/penpa-edit/#m=solve&p=pZZtT9s6FMff91NEfrVpZiR1nog0XZWnSdPgwh1cLquqKoSUBtKY5QFQEPvs+x+7bpvS7eruKqrl39/28TlOznGrb01cptznAfdtbnMHj9u3uRvaXISu+pFOz1lW52lkHWVFWj2m6X1aWm++NNfyrnnLB009lWVkJdNY1lkyzuI7a9i3HWfLFlu7Ryd7zlY44nx1bdnkafXeOoiTqVXKx+1E5s2s2C7Tm0wWViKLOs6KyqqnqXWTPaSFVTSzK6yTE2tGZt7zPw8P+STOq5R/urzd3b8bPB4M/tn2vgpxfjx5d7t/en57ffG3c2pn26V9nIfF0cn+bv7uY/v1aDp4SA9S/6SSyTRP4+u4/Xrx6SkvDsOb6cTZ+zTdCydxYVffwrOdh93TDx96Q0cfw6g3ZA7jrI+fw0bfWSJnVxn7PmTKK6hs1Htu/4qe23E0HL3w9nzZDZfdL9Ez2uPomfX7LBqyN30d1luGV8BCNuLMd2kAG0HAVpwFggSxIvgk/LEiBJ0Z2MFR+1yq9lC1fdWewQ3eCtXuq9ZWrafaz2rOAbxzBL4J12FRn0y6AM+AB/AN+IDAQAAIDYSAHQM7BAhYQx+AmDQIACLW4AI8Ax4AkWrwAYhSmw5WIACEBnwAHYZ2FOAbcAGeAQFwFwDTYgHYVJhNBdwRxh0BR4VxVCAEYUKgoxImOJrmmhEX0zrgmWkegRnxsMYzpj1sSp+AjgcjS8Aa36yhg/eNNRoJDASA0EBIYNYEsNaBwJgOsGloAMm/fCUuYOEbgWsOxMVReQY8AnNuLk50AXS8rgGa5ps1PiAwQB4sASOhgZDAGAhgbQE+gHJhAfpt4xO+UB/ynmpd1frqAw8oC3u9Ib2/xQP7v9tHWUDas0rm46opJ3GSjtOnOKlZpCvU6khH01WtI+VS3ueoBRssmKGOmN0Uskw3DpGYXt/8zBQNbTB1JcvrNZ8e4zzvxqJujo6UZGWSd6W6zDoclyj1HWUW19OOcBXXuGeqaXbftZQWa4dZx10X47t4bTcqqCyqyyZ96bEnpn5DgSruU4neidoBbz+iXq7Uc96eokYfRe0xleghQyVV5VBN6qN7MO+SfKEmkLqnVcdG/xj9UK+7RFefyvizVk6iYXtGdwRvd9Vq6rKZfICj2hFifadAWDkMPVKpC3c+FwbZrMlx4cpc4jC0u/jGByqGuRkTiFgGQt15INTVcVBvPY550BRH1RTjmZTFb8WxvBvXQtjZHIJ+X/Z/ukj//2X3r/XiaZ7isvxFli8H1+UNuQ71F+m+MrpJ/0lmr4yu66/SmJx9nclQNyQz1PV8hvQ6pSG+ympoP0lssrqe2+TVenrTVq8ynLZaHs4L/ptVeYa/jCWO7I6Nej8A&a=Vcu7CQAwCATQXayt4neFzCDuv4YQrwkIj9OzqvkbEmG9xCS2qkJkOzBWR999DdwDf4l9vn73AA==">
+            <img src="logic/minesweepersudoku-2011-03-bmpc1-8.svg" alt="(Penpa link)"></a>
+    </figure>
+    </div></section>
+
+
+
+    <section><h3 id="minesweepersudoku-2011-04-26" class="checkable"><span class="puzzle-id">[2011-04-26]</span> Minesweeper (Sudoku)</h3>
+    <div class="flex-area">
+    <div class="flex-main">
+        <div class="notecard rules">
+            <p><strong>Variant rules:</strong> <a href="logic-m.html#minesweeper">Minesweeper</a> rules. Also, each row, column, and region contains the indicated number of mines.</p>
+        </div>
+        <p>This and the following two puzzles were actually posted on the same day, <time datetime="2011-04-26">26 April 2011</time>. Given that most of my puzzle IDs are simply the posting date of the puzzle, that's a problem for this triplet. I could add something to differentiate them, like "a" to "c", but I decided I would just alter history and pretend these were posted on three consecutive days.</p>
+        <p>Also, it is a Sudoku if the regions don't all have the same size? Whatever, it's just a variant name.</p>
+    </div>
+    <figure class="flex-right">
+        <a href="https://swaroopg92.github.io/penpa-edit/#m=solve&p=pZVtT9tIEMff51NY+6pVt8X2+imW+iJAqISOHFzhOGpFkXE2scHxUj8AMqKfvTPrrBM7oae7KvJqf/+xZ2c2O7PF9yrMOXWoSx2d6tSAn2Xq1PJ0yjxLPqjj7zIpU+5rZ0nGiyfOH3iuvftazcV99Z6OqjIWua9FcSjKJJol4b0WmLphfNStj6YzpVsGuu0hr1JefNLGYRRruXg6iERarbKDnC8TkWmRyMowyQqtjLm2TB55pmXV6ha+EwtthW4+0T9PTugiTAtOT2/uDo/vR0/j0T8H9jfGriaLD3fHF1d38+u/jQs9Ocj1SeplZ+fHh+mHL/W3s3j0yMfcOS9EFKc8nIf1t+vT5zQ78Zbxwjg6jY+8RZjpxXfvcvh4ePH58yAwms2YDgJiEEpMeAwy/UEisbpNyI+AyKhAJdPBS/2X/1LP/GD6SuurzdTbTL/6LzBO/BdimsQPyDuzSes9gT+CeGRKiWWjARYDAZaixLZQgJWV4MhP2zfAoSHd3sjxRI6mHC9hVVozOR7LUZejLcc/5DtjCMZgcBAsg/gmurQAbAU2gKPAAXAVuACeAg9gqGCIAEE2YAIwBQwA8mnAAoBsG7ABHAUOgKtcu1vgAngKHABXgQ3gKLAAbAUMwGoBXLMWYFGmFmUQDlPhMAiUqUAZpMBUCrhVTCVngcVWYAPgf9PEBuAqcAE8BR6C8ubhhihwAVoLgqsicCE2V8Xm4VYpcAG8bYun8nEh0xYcAFeBDeAosADsFsCB1QIsiqexAQjHUuFg2la7IfiasuBx2WwIupZ7DefsWp62IzlacnTkKXSxMgaDADe5/UEY/3cOpQqlSAqRzooqX4QRn/HnMCqJ33SNbUtHazpNR0qFeEihPvd4UKaOmCwzkfO9JhT5fPmWKzTtcXUr8nkvpqcwTbu5yJ7ekaIkj9KuVOZJh8Mc2m9HWYVl3BFuwxJugCJOHrqeeNbbzDLshhjeh73VsMkRv8wr/jogz0Q+AYPOamHbHPr1iNZfmqameiytL6Bvnvn1BNtmQKDdyZ4lXzJhOl5PUb6WL6B6tG6NOswnMPea725gWlTZbCVE1ijnflBfYt+m9aH8GqdkJR4h0CYQ5KbPg7C1GY2lkFeh6sT4aZXCjSdSAZvRhAtnfCRzWLvZkwjbJILTJg+c9fNYJ/3beWzuq14Kw/0pNP+X/p8ut9+/kf61XzyvS1zkv6jyjbEv76l1UH9R7lvWffoblb1l7es7ZYzB7lYyqHuKGdR+PYO0W9Ig7lQ1aG8UNnrt1zZG1S9vXGqnwnGpzea8YhP+CQ==&a=Vcy9CQAwCITRXayt4u8KmUHcfw0hXhM4eHzNVTV/IxHWS0ziqx4Yq6EN7QptDXSgE3/5/roH">
+            <img src="logic/minesweepersudoku-2011-04-26.svg" alt="(Penpa link)"></a>
+    </figure>
+    </div></section>
+
+
+
+    <section><h3 id="minesweepersudoku-2011-04-27" class="checkable"><span class="puzzle-id">[2011-04-27]</span> Minesweeper (Sudoku)</h3>
+    <div class="flex-area">
+    <div class="flex-main">
+        <div class="notecard rules">
+            <p><strong>Variant rules:</strong> <a href="logic-m.html#minesweeper">Minesweeper</a> rules. Also, each row, column, and region contains the indicated number of mines.</p>
+        </div>
+        <p>Strictly speaking, the posting order on my old blog is not what you see here. The order was this <span class="puzzle-id">27</span> first, <a href="logic-m.html#minesweepersudoku-2011-04-28"><span class="puzzle-id">28</span></a> second, <a href="logic-m.html#minesweepersudoku-2011-04-26"><span class="puzzle-id">26</span></a> third. But I decided to sort them roughly by difficulty. I think <span class="puzzle-id">26</span> is the easiest, then this <span class="puzzle-id">27</span>, then <span class="puzzle-id">28</span> is the hardest.</p>
+    </div>
+    <figure class="flex-right">
+        <a href="https://swaroopg92.github.io/penpa-edit/#m=solve&p=pZVtT+M4EMff91NEfrWr9S55fpL2RYGyEjp69BaOg6iqQuo2gTSGPAAKYj/7zjh12qRlT3erqpZ/f9vjmWlnXDxWYc6oTR1qq1SlGnxMXaWmq1LDNcUXdfxcJGXKfOUsyVjxzNgDy5UP36s5v68+0mFVxjz3lSgOeZlEsyS8VwJd1bTPqvlZd6aUbh/Lq5QVX5RRGMVKzp8PIp5Wq+wgZ8uEZ0rEszJMskIpY6YskyeWKVm1uoVzfKGs0MwX+ufJCV2EacHo6fXd4fH98Hk0/OfAujGMy/Hi093x5PJufvW3NlGTg1wdp252dn58mH76Vt+cxcMnNmL2ecGjOGXhPKxvrk5f0uzEXcYL7eg0PnIXYaYWj+6F93Q4+fp1EGhNBqaDgGiEEh2+Gpn+IBFf3SbkR0CEV6CS6eC1/st/rWd+MH2j9eVm6m6m3/1XGMf+K9F14gfkg96E9ZFA9olLppRYJi6YQoCrKLFtFOBmKThWRwCDmjB7LcYTMepivIBbaW2I8ViMqhgtMf4h9ozAGc3UqWaBRzqatABsCTaAI8EBcCW4CIbcZsA2CRaALcEBaLfhCgbYgAkAsTRgwRkJNgBG2RgAcCW4CJCQZsXeAhvAkWABYN4EmABWC2DAbAE8MKVpE3wzpW+YELMNDmqjTYiBZ+Q2vNR2tiJ15IoD2zYhALhyBepK8yQYYNrU5KUAlgQLL5WAHjgSHABXggvgSfAQpKMehODJEDzwrb3UQw+kbx4kxJMJ8SAeT8bjOlvgALgSbABHggXQ5sAEsCQYAGYLYNpoAS415KWYUUO6Y4CjRpsdCMGQIWCqDBEc/GuvxH/3SIymGG3xn3awzgaDAE+2H7js/86h8KGwScHTWVHlizBiM/YSRiXxmx60vdLRmr7VkVLOH1Ko9j0W5FJHTJYZz9neJRTZfPmeKVzaY+qW5/OeT89hmnZjEc9CR4qSPEq7UpknHQ5zaOYdZRWWcUe4DUt4RIo4eehaYlkvmWXYdTG8D3u3YcskfplX7G1AXoj4Bgb0aRObsOfXE1p/gxa51bFpPYEufObXY2zCAYHmKTqg2KTDdLSeonwlNqB61KiaCvMxzN3m3DVMiyqbrTjPGuXcD+oLfAVofShO45Ss+BM42jiC3LwaIGwlo1kpxGu63gsGyapK4TXlKYdkNO7Cf3woYlib2ROIsQkEp00cOOvHsQ76t+PYvH69ELz9ITS/l/qfnsrff9/+tV+8rEuc57+o8s1iX95T66D+oty3Vvfp71T21mpf3yljdHa3kkHdU8yg9usZpN2SBnGnqkF7p7DRar+20at+eeNVOxWOV22S84ZN+Cc=&a=VczBCcBACETRXjx7iu5qC6lB7L8NIf5LQHjgOFa1/kbM1V9Rsbv6wVjPg+yvIb0gD+6TPL9/3QM=">
+            <img src="logic/minesweepersudoku-2011-04-27.svg" alt="(Penpa link)"></a>
+    </figure>
+    </div></section>
+
+
+
+    <section><h3 id="minesweepersudoku-2011-04-28" class="checkable"><span class="puzzle-id">[2011-04-28]</span> Minesweeper (Sudoku)</h3>
+    <div class="flex-area">
+    <div class="flex-main">
+        <div class="notecard rules">
+            <p><strong>Variant rules:</strong> <a href="logic-m.html#minesweeper">Minesweeper</a> rules. Also, each row, column, and region contains the indicated number of mines.</p>
+        </div>
+        <p>Want more Minesweeper variants? One of my favorite games is called <a href="https://store.steampowered.com/app/1865060/14_Minesweeper_Variants/"><cite>14 Minesweeper Variants</cite></a>. (It has <a href="https://store.steampowered.com/app/2631960/14_Minesweeper_Variants_2/">a sequel</a> too.)</p>
+    </div>
+    <figure class="flex-right">
+        <a href="https://swaroopg92.github.io/penpa-edit/#m=solve&p=pZXbbts4EIbv/RQCr1qUbSRRB0ZAL5xTgWDjTbbJZhPBCBSFtpTIYqpDEihIn70zlClbstvFbmGY4PdTHM6MNMPyWx0VgnrUp55JTWrBz7FN6nCTMu6oP+r4O0+rTATGSZqL8lmIR1EY777Wd/Khfk/HdZXIIjDiJJJVGt+k0YMR2qZlfTSdjzafUrq+ragzUX4yDqM4MQr5vBPLrF7kO4WYpzI3YplXUZqXRpUIY54+idzI68Ut7JMzY4FmPtE/j47oLMpKQY+v7vcOHsbPh+N/dtxrxi4msw/3B2cX93eXf1tnZrpTmJOM5yenB3vZhy/N9UkyfhKHwjstZZxkIrqLmuvL45csP+LzZGbtHyf7fBblZvmNn+8+7Z19/jwKrTYD01FILEKJDX+LTL+TWC5uU/I9JMorUMl09Nr8Fbw2N0E4faPNxWrKV9OvwSuMk+CV2DYJQvLObsN6TyD7hJMpJczHBTgMBDiKEpehwFaC5w0EXz3RbYETLHXOlRqP1Gir8RzcoA1T44EaTTW6avxDPXMI3lkMPgfHIoGNJh0AV4ML4GnwAHwNPgDXwAF2NewiQMAt2ADgcQsMwNHgALgaXACItAUPABLTmvbXwAfgGjwAX4ML4GlwAFwNDMDpAExjzluAQ5k+lIE7TLvDwFGmHWUQAtMhYKqYDg4fc/SKg6D3OGDN1eDCSg88vccD0x24CNo0Jt7V4OEebcAD074GH1ZWAAbw6+iAawMc30JnGn3TkTqQgx44OiEOpMrV4CJ0iQfocu3BHvxGO/C1NR8d7QAc5do3jqC9hs5jcf0YBwNcW+NwTvu24UO9VJ/rvhodNXrqM/ax1kajEN9S9wMr/3cOxQ/FTUqZ3ZR1MYticSNeorgiQduH1ld6Wtu7elIm5WMGFb/Fgl7qiek8l4XYuoSiuJv/zBQubTF1K4u7gU/PUZb1Y1FXQ0+K0yLO+lJVpD2OCmjoPWURVUlPuI0quEjKJH3sWxL5IJlV1HcxeogGp2HbJEFV1OJtRF6I+ocMerWDjXg3aMa0+dJ2Rd21aXMGnfgkaCbYiEMC/VI1PfWQDdPD5RTlS/UAqvvL3mrCfAJz3u67gmlZ5zcLKfNWOQ3C5hxvAtrsqd04JQv5BI62jiC3NwcIa8loV0p1o+pWjlvrDG5UmUlIRusufONjFcPSzJZA2CoQnLZx4GwYxzLo345jdQMOQtjdHkL7vsz/dF3+/pX2r/3iZVnisvhFla8Wh/KWWgf1F+W+trpN/0llr60O9Y0yRmc3KxnULcUM6rCeQdosaRA3qhq0nxQ2Wh3WNno1LG88aqPC8ahVct6wCf8A&a=VcnLCcAACIPhXTx7qvGxQmcQ919DqLkUAh/h7x79TcwUr6gYTvAjT38oezhlT/aMs9jr+zML">
+            <img src="logic/minesweepersudoku-2011-04-28.svg" alt="(Penpa link)"></a>
+    </figure>
+    </div></section>
+
+
+
+    <section><h3 id="minesweepersudoku-2011-05-bmpc2-8" class="checkable"><span class="puzzle-id">[2011-05-BMPC2-8]</span> Minesweeper (Sudoku)</h3>
+    <p class="subtitle">Part of <a href="logic.html#event-bmpc">BM Puzzle Competitions</a>.</p>
+    <div class="flex-area">
+    <div class="flex-main">
+        <div class="notecard rules">
+            <p><strong>Variant rules:</strong> <a href="logic-m.html#minesweeper">Minesweeper</a> rules. Also, each row, column, and region contains the indicated number of mines.</p>
+        </div>
+        <p>Feels like there might have been some attempt of a symmetrical set of givens, before I gave up on it.</p>
+    </div>
+    <figure class="flex-right">
+        <a href="https://swaroopg92.github.io/penpa-edit/#m=solve&p=vVdtb9s4E/zuX2EQOKBF2Uak3igBxcF5KxA0ueRp+uRawzAUR46VyFIq2UmgIP3tnaVE2XLcHu5wOBgSOENyuLvkauny2zIqYq54wF2LW1zg56DlWngcVz/E0+88WaRx2D9Osrh8iOO7uOi/+rS8ym+Xr/lguZjlRdifzKJ8kUzGSXTbH0pLiLeW+3b3+HRPvlUjvtbL12WKZRqX7/oH0WTWL/KHnUmeLufZThFfJ3nWn+TZIkqysr+Yxf3r5D7O+tlyfol5+bQ/J5l3v8l9/sfhIZ9GaRnzoy83u/u3g4eDwZ877lfb/nwyfXOzf/b55uri/+LMSnYK6yRV2fHp/m765kP19Xg2uI8PYu+0zCezNI6uourrxdFjmh2q69lU7B3N9tQ0yqzymzoP7nfP3r/vDUUdlFFvyATjTOIRbPSdTfL5ZcK+D5k2DCwb9Z6q/4VP1Tgcjp559XnVVKvmp/AJ75PwiUmPhUP2StaevWbYEKbYiDPPpg4sBAJLgQiIwOqG8DXx+4pQamOKsJyNOUJo2XVGapl2FuwS2rovsM6l+Q5n5TIbz/M8Y1zSgEM9QOr3OTzila3f+/pt6ber3x/1mANICYXDFmB1SesENpeWWwM0uBR+A4TPJZmkgQy4dEQDHMGl2wigwaVnBDwI+EbAh4CPSNRAARg1H2rKaoCyAIw0bJNKGiABzDoK6yhEoQYOgFnUp57WAgj4Zo6DdTwjbcMcp/UHhtqtpxCQbQwgQHujo6MgYDUCQikOwgAfoHFOKA+gURPKBcBhqoED0EgLuADCAAnQroMtMW7TlojADAsgEBiBAFZbxmoL/gjjj4Ch0kTUQqw7wDJWB5izDkSw7oIB0vPWds5FrL3GHw1cEyoX5rimx6GeFiCijtksGxF1zJbY2G3bbImAbbYxlM6baI8Ltr7dRp/21BwKF5767UnEHNfEwIHVjokOAbd1gYatA0rh2lNY0AHmWNJuS6sNIqwWxgJBJ6QF1NP6AyBNj4QL0rggERDbxM2mw2dCZZPVxjYHi67OKIXKqNlQs9sgklobXgTeMWp4dYc5ZlHanxbQsNpQfBQu9KdhT78d/fb0J8OnT2SvN7Rx7js/HPD/EuNbj285K/N0XC6LaTSJx/FjNFmwsC476z0drq5WHSrN87sUH/gtCqarQybXWV7EW7uIjK+ufyZFXVukLvPiasOmhyhNu77oy0GHmiTFJO1SiyLp4KhACe8w82gx6xCX0QJXiXKW3HWV4mwjmIuoa2J0G22sRlWShYtiGT/32CPTz9BGafao7gZhNeDVh7rAmSLNqzMU3uOwOqG6O2QodLow6UESzYOmSfSFHkDsXlMmLbRP0Fb1vC9o1lEZf6yZ03BYnVPh59Wunk1NNs/vYWhtCOH6ogBidVGgskrXKVOQadYyxYUpT3PEobYUaTHQ5jcKW3ywVz5Qs3aBWpsuNP6SC6uC/m+6EGx3od4q629djNavIf/sxvGXn5jHJrvz4hcJvurcpLekOdhfZPpa7zb+J0m91rvJv8hgMvZlEoPdksdgN1MZ1MtsBvkiocH9JKdJdTOtyarNzKalXiQ3LbUKzjPu2mWa4F9AgZDdslHvBw==&a=VYvRCQAxCEN38duP5vCsHeFmKO6/hnCGQkF4L8TsnXqdYEDtExXgyKQ8R6LFBmnNlxNndg4m/4N9OLma6+8zCw==">
+            <img src="logic/minesweepersudoku-2011-05-bmpc2-8.svg" alt="(Penpa link)"></a>
+    </figure>
+    </div></section>
+
+</section>
+
+
+
+</body>
+
+</html>

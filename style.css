@@ -151,7 +151,7 @@ h2:target, h3:target, h4:target {
     background-color: var(--light);
     border-right: var(--dark) 8px double;
 }
-a.anchor {
+a.anchor, .header-check { /* .header-check is a checkbox added to header the same way as anchors */
     font-size: 0.9em; /* Emoji size feels bigger than usual text */
     margin-right: 0.2em; /* Add a little separation from header */
 }
@@ -291,7 +291,7 @@ th.align-center, td.align-center {
 /*** <ul> collapsible styling ***/
 /* Includes gallery, which has a more specific structure */
 
-ul.collapse li {
+ul.collapse > li {
     display: inline list-item flow-root;
     margin-right: 2em;
 }
@@ -302,7 +302,7 @@ ul.gallery {
     padding: 0;
 }
 
-ul.gallery li {
+ul.gallery > li {
     display: inline flow-root;
     margin-left: 1em;
     margin-right: 1em;

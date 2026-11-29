@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>My logic puzzles (D) - chaoticiak.github.io</title>
+    <meta charset="utf-8">
+    <meta name="viewport" content="initial-scale=1,width=device-width">
+    <meta property="og:title" content="My logic puzzles (D) - chaoticiak.github.io">
+    <meta property="og:description" content="Logic puzzles written by chaotic_iak / Ivan Koswara">
+    <link rel="icon" type="image/png" href="icon.png">
+    <link rel="stylesheet" type="text/css" href="style.css">
+    <link rel="stylesheet" type="text/css" href="subpage.css">
+    <link rel="stylesheet" type="text/css" href="style-logic.css">
+    <script src="script.js"></script>
+</head>
+
+<body>
+<header>
+    <h1 id="title">My logic puzzles (D)</h1>
+    <nav id="menu"><ul>
+        <li><a href="index.html">chaoticiak.github.io</a></li>
+        <li class="focus-start"><a href="logic.html">Back to logic archive</a></li>
+    </ul></nav>
+</header>
+
+<div id="changelog">
+<p><b>Page created <time datetime="2026-11-30">30 November 2026</time>.</b> Splitting logic archive.</p>
+</div>
+
+<div class="notecard accented">
+    <p>This page is part of <a href="logic.html">my logic archive</a>. Refer to the main page for instructions on navigating the archive, a listing of puzzle events featuring my puzzles, copyright information regarding my works, and so on.</p>
+</div>
+
+<section class="notecard callout"><h2 id="toc">Table of contents</h2>
+    <ul>
+        <li><a href="logic-d.html#doppelblock">Doppelblock</a></li>
+        <li><a href="logic-d.html#doubleornothing">Double or Nothing</a></li>
+    </ul>
+</section>
+
+
+
+<!-------------------------------- DOPPELBLOCK -------------------------------->
+
+<section><h2 id="doppelblock">Doppelblock</h2>
+    <div class="notecard rules">
+        <p>Shade some cells black, and put a number from the list into each cell. Each row/column must contain exactly two black cells, and must contain each number in the list exactly once. Each number outside the grid indicates the sum of the numbers between the two black cells in the row/column.</p>
+        <p><strong>Note:</strong> If the number bank is not specified, the default number bank is 1 to <var>N</var>&minus;2, where <var>N</var> is the length of the grid. The pzprxs implementation, if exists, assumes this standard number bank.</p>
+        <p><strong>Penpa note:</strong> You only need to put the numbers; you don't need to shade the cells. (The black cells are implied; they are the cells without numbers.)</p>
+    </div>
+    <div class="notecard callout"><ul>
+        <li><a href="logic-d.html#doppelblock-2019-04-24hpc-05"><span class="puzzle-id">[2019-04-24HPC-05]</span></a></li>
+        <li><a href="logic-d.html#doppelblock-2020-12-ipc3-05"><span class="puzzle-id">[2020-12-IPC3-05]</span></a></li>
+    </ul></div>
+
+
+
+    <section><h3 id="doppelblock-2019-04-24hpc-05" class="checkable"><span class="puzzle-id">[2019-04-24HPC-05]</span> Doppelblock</h3>
+    <p class="subtitle">Part of <a href="logic.html#event-2019-24hpc">19th 24-Hour Puzzle Championship</a>.</p>
+    <div class="flex-area">
+    <div class="flex-main">
+        <div class="notecard rules">
+            <p>Standard <a href="logic-d.html#doppelblock">Doppelblock</a> rules.</p>
+        </div>
+        <p>In the contest, which was themed after the seven sins, this was named "Sum Sandwich" for the Greed sin. It followed a genre named Ham Sandwich, which was basically Doppelblock with number set {0,0,1,1,1,1}.</p>
+    </div>
+    <figure class="flex-right">
+        <a href="https://swaroopg92.github.io/penpa-edit/#m=solve&p=vZRbb+o4EMff+RSRX+vqODeaROoDl3JWVcvCLl22jRAyITQpBtNcWhTUfvaOHdpcgEr7sFWU0fg3ZsZj5p/4OaWRj22sEmwSTLAKj0lgASvDsOQruHhGYcJ8R+nyzcZnM8a9JW6lScAjR/ECypPQm4Z0qbgaUe1zYpxrxh+DzjkxJxjjP3s9vKAs9vH1/VO7u2y9XrX+/WU+6Ppdf3H21B3ePc3H/6hDEv6KSJ9Z69tBt83OfmcPt0Hrxb/ym4OYewHz6ZxmD+PrLVv3rMdgoXaug461oGsSP1sj+6U9vLxsuKrshEwaLlIRRhq8Kpq8Z/13CbRJY5f95eyyqeNO3nB2V7hW4f7t7MD2nR3SLOS4aKdiRcOKjhUDKyZWmm8IiiALTTAyDLHDlgAqATAFMEqgKYAK1b/IhSDNEpBlykls+Ru9IKaso14UxCKSlNLYei2vSvLaVgnpmkSlYmp+ZI18ImhelVdwL21PWk3aEdwQznRpu9ISaU1pb+SeK2nH0nakNaRtyj0X4o4bDdc05cgVT/Nn1zAiMAwo5mwap9GCev7U31IvQU4+reVIha3T1cyPkJNE6Z4wzjcsXB9L8BmqwPBxzSP/aEhAf/54KpUIHUk149FcHKkUeKWMVVuRgq8gL4w8VkVJFFbWNIr4a4WsaBJUwIwm8HWIg3BTzeSva3eZ0OoR6ZLWqq2K63hroC2Sr6vD36UL4dpO1sLZbzG+hbZxNgTl3jpZXwjXRTDEchL3ehfj+OWOZVx4nRyqBPw++EIh4N6Dm9/K9CYnA8fNRhiJOm35a+GiFX+Bg+bnEGuPr2bQiotKl5FH4nTOl+l+LyREq5TB95IzDpeRnxak0Trdgl60INy8BeHVW9j3+D+3YB9vIf+7yH/6uv7AZ2a7VziPvhF5EazjT6lX6TdyL0WP8RPKLkXr/EDG4rCHSgZ6RMxA63oGdChpgAeqBnZC2CJrXdviVHV5i1IHChelyiJ3J40P&a=RZDbicZACIV7ybMPUcfL1PKT/tvIxm9gIXDw3Bzz+z3y/11632KX/KFKDJbo4Jb8UG94VVmDJj64yNnRTeHNyVscPclZ0ecO74HP8/BF3hu/b3pXMa8+88YX592h5IO9QV2Qih5T0JU6luSC7HEmWlFXtNQaS8W0NKe1jaUXJO/vnHhz3UbbaDsnt79F3+9+Xg==">
+            <img src="logic/doppelblock-2019-04-24hpc-05.svg" alt="(Penpa link)"></a>
+        <figcaption><a href="https://pzprxs.vercel.app/p?doppelblock/8/8/h94b69d-11g-106-12g-13-14">(pzprxs)</a></figcaption>
+    </figure>
+    </div></section>
+
+
+
+    <section><h3 id="doppelblock-2020-12-ipc3-05" class="checkable"><span class="puzzle-id">[2020-12-IPC3-05]</span> Doppelblock</h3>
+    <p class="subtitle">Part of <a href="logic.html#event-2020-ipc">Indian Puzzle Championship 2020</a>.</p>
+    <div class="flex-area">
+    <div class="flex-main">
+        <div class="notecard rules">
+            <p>Standard <a href="logic-d.html#doppelblock">Doppelblock</a> rules.</p>
+        </div>
+        <p>I don't think this has any aesthetic theme whatsoever, it's likely driven by logical steps I tried to put in.</p>
+    </div>
+    <figure class="flex-right">
+        <a href="https://swaroopg92.github.io/penpa-edit/#m=solve&p=vZRvT+JOEMef91U0+9Q1t1vaWprcA0Txp6eIHoSTpiGlFqi0LNc/6JXga3d2C7YFNPHBzzSdTD+zzOws8934b+pEHq5jSrBGMMEUHo3AB3ypqiFezvnT9ZPAM+Uztlh4wShg7gw30mTKIlN2pw5LfHfoOzPZUohCjqlyfNlp1o6JZmOMb1stPHaC2MNXD9PrJms8nzX+LI1kMKAXJL0k/afW09F9+OvSr0W01TY6N50bX5k0/mue3unnR3onjXuJt7wL6elTb9Add/qTuvLvvD1Qs8Et0a4G4x/LRu+nZCmiB2JLFqIIIwVeiuzXrP0qgGJLq+zeXGVD07LXOOsVrlG4v80V2La5QoqBTAutKJYVLNewrGJZw7K+RlAEGcjGSFX4CnoiCJQCUhMESr8TdW+NvkdOONFKQJSmeonUOSkBTeQtJdFFEgqNbolBOFELUM93ZxSEErGZUmlKRSVKSkjVql3BAVFxTA/CtoRVhO3CKeKsJuyZsERYTdhrseZc2L6wTWFVYXWx5oT/D5JkaZoYyOLRv/cbxggGBsUsGMZpNHZcb+i9OG6CzHyYy5EKm6fhyIuQmUTphgSMLQJ/fijBNlSB/mTOIu9giEPvcfJRKh46kGrEoke+pVLg2QmCaiviOqgg14/coIqSyK98O1HEniskdJJpBYycBO6OeOovqpm8+c5ZJk51i87M2akWFsexltALEq9Vwwr/u1ZZ3cwaOLvgs1roH2d3oO4bM2tzcVsIhhhmOkwDuLNYwKDkhsF0bu4JPqLvbl/EudfMISXgtzc+uA/g5ic1vM5Jx7SyLka89qn4NXdRyJaw+Xxv/Ntl4Qjas1DpgHANAnH6yGbpZinlamt8rQNIsu2Au3kH3DvQAW/s/+2gbq/zP4t86f79hkvmZaNvFn0i8SK4i7dCr9JPxF6KHuIf6LoU3eV7Iuab3dcx0ANSBrqrZkD7gga4p2lgH8iaZ91VNt/Vrrh5qT1981JliVu29AY=&a=RZBbCsUwCET30m8/Eo2vtZTufxvtnREuFIbEc9T0vh/5f9deS84lX6YosmQjm/d7iyNNDHkkfqmLnE5dlb4Op05fg7yNZ0HekpzNPGv6Z/Y5MVnkTtP3meubvBv6eeDoiaoX5FhwgiuGolMUT3xfsk0qyOTy6ehSG5dFrzio+K7ioCrofYA039qs9dT6835/+3kB">
+            <img src="logic/doppelblock-2020-12-ipc3-05.svg" alt="(Penpa link)"></a>
+        <figcaption><a href="https://pzprxs.vercel.app/p?doppelblock/8/8/-11c-11g-115-1067b4-125agc">(pzprxs)</a></figcaption>
+    </figure>
+    </div></section>
+
+</section>
+
+
+
+<!-------------------------------- DOUBLE OR NOTHING -------------------------------->
+
+<section><h2 id="doubleornothing">Double or Nothing</h2>
+    <div class="notecard rules">
+        <p>Draw two loops, each traveling orthogonally on cells. Each loop may not touch or cross itself. The two loops may only cross each other under the condition described below; they may not touch or cross otherwise.</p>
+        <p>Every cell without a circle is visited by exactly one of the loops. Each circle is either visited by both loops &mdash; in which case they go straight through the circle, crossing each other &mdash; or visited by neither loop.</p>
+    </div>
+    <div class="notecard callout"><ul>
+        <li><a href="logic-d.html#doubleornothing-2023-04-24hpc11-17"><span class="puzzle-id">[2023-04-24HPC11-17]</span></a></li>
+    </ul></div>
+
+
+
+    <section><h3 id="doubleornothing-2023-04-24hpc11-17" class="checkable"><span class="puzzle-id">[2023-04-24HPC11-17]</span> Double or Nothing</h3>
+    <p class="subtitle">Part of <a href="logic.html#event-2023-24hpc">20th 24-Hour Puzzle Championship</a>.</p>
+    <div class="flex-area">
+    <div class="flex-main">
+        <div class="notecard rules">
+            <p>Standard <a href="logic-d.html#doubleornothing">Double or Nothing</a> rules.</p>
+        </div>
+        <p>As part of the "20/20" round themed after 20s and doubles, this genre has "double" in its name and so is suitable for our theme. (Well, that, and the genre itself does have two of something.)</p>
+        <p>When you get really used to the usual norm in logic puzzles, it feels really foreign to have it broken. For example, if a loop can cross itself, you no longer trust basic deductions you would otherwise make by instinct. This feels similar, given that you're drawing two loops and not one, although it finds solace in that "normal" cells still behave mostly normal. It's a genre that messes with the brain, but it's pretty fun.</p>
+    </div>
+    <figure class="flex-right">
+        <a href="https://swaroopg92.github.io/penpa-edit/#m=solve&p=1VXfc+I2EH7nr9Bopk+npLYhhLjTB0LgfjQh5EomDR6GEUZgJca6yjIkzlz+9lvJzoCNcg/t9KFjtKy/XVa7K31L+ndGJSOuoz8th8A3PC3Q9PI6bbM0rp8xVzHz0YXI5jFDQqKhUBFPVqSbqUhIH4URFYqHM04fUeA5XvPIaR15rU+jnuseuadTQi4k3SK1FSgW4lv6i9dDjIYRSoRCKYuXRzxRTKYsVBD2GI0jtnNGIU2QSOJnFEqRpoimaMHSUPI5W6A5i8X2GPU3TIKdxTHacsgpU4iikMsQ8uUp2vCUK+39jNgTDRXEEgkz4Y9Rd8+RwY+Z3PefQ6m7pHmCthGHxMHtGUV0A3kKtBIoVZLyVQTbJosyT5ForzL4b7pte2GTcieTArkeDMiSxikjX+6jy57obi+6f206ajJxPzrZZ+fuYfDw4ev6j8+8Kd3BsDO6Gl1xb9X91Du/afc/tEdZeqvY5mbtnj/cTsbL0d3qzHvuDyetfHLtnHyZLH/ddG9/bwTliU4bAXYxwR4sF09fcSjWc45fAxzzhIknTJrTxkv+1X/JZ34w/U7y253a2al/+i8gh0a6Rt77L7h1gv3AJbiofHaFiTsluHVqQ9uOFW1aUWvcdtuGnlp9O9Yczqy7ua41hOt2rHCzZYXb78CW2NC9gemhZ+QYWkzyppEXRjpGnhh5aXz6Rt4Z2TOyZWTb+JzqQ2o0gmbB7upz8v/D4NbCrcSpiGdpJpc0ZDPDZuwX3Nm3VLAkW8+ZrECad/quWyK8mbCvZFZifJUICaPmzVJzZ4vVe5G0qQIWoeZCLmopbWkcV0sxQ7oCFfelAinJK+9USrGtIGuqogowpwoGehrxb9VILKn1UtFqivSR1nZb79rxvYGfsFlBE47LTJAzP78h+Ue/Mm5IfgMj5MrP7/UECbDhBNxo4+SB2i9VDd8ZB432CtR1QB+WOqj3oFbYlY/8IB8TrDc6N7/WKl6LDWRaJKLfi5EHwF43CkuaLcRjVvpquq6zGP7dRCygG0W6wLGuqaEM81ZIe1dIc1eIVos6tGapQ5e3V8flP6pjN7prJZzZSyjOy/l3cz6/Lia7/tazPL/+j8bYU8l8IX9C/p2xDltGAKA/mQJ7Vhv+DuP3rHX8gN462UOGA2ohOaB1ngN0SHUAD9gO2DuE11HrnNdZ1Wmvtzpgvt5qn/zBtPED&a=RZRbbsMwEAPv0m9/2NbLPkvQ+1+jw+wIBQKQYFYktYHy+fwen5/rPI/rvI7r54CD15Df6E0OXkve4Y+c2XP+8+uVo517ntkbry/n+1vPKz5mhd96Rrv0DL/1jNbo+uV47w7BnRvezLqZvb1XeCPjy9F2n3Rp9kx+3zp+3Z7JbPoEt3/LWT3Duz7RmvcK7/aM1rxXcHiX5A/9kz+cSX7XP9j1DPY9A+7c5HT3EJz2T872j/dwPjjsFhyeDU67Badng9O7B/VnPW4HZl8EtwTYlRW5LZidEdwUYHdW4y8Cc0cIrZoCzbn3GNWAUO9BlM6Ae4d5AwT7E6UzixmlwWZ1QZjVmYBZfgS4H2BVLrarTmC76sTs2wW2qgGCfrBVLgg6w57qsnApZ9hTJxYu5Qd7yg/BNNhTfmvtNNhb9yXqLT8CntKAt/wSkKcfysm89lDOlBjIUw/lUH0NaBnwhUNfB4E899D8M6Qb/zH/n98/">
+            <img src="logic/doubleornothing-2023-04-24hpc11-17.svg" alt="(Penpa link)"></a>
+    </figure>
+    </div></section>
+
+</section>
+
+
+
+
+
+</body>
+
+</html>

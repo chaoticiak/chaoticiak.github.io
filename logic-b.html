@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>My logic puzzles (B) - chaoticiak.github.io</title>
+    <meta charset="utf-8">
+    <meta name="viewport" content="initial-scale=1,width=device-width">
+    <meta property="og:title" content="My logic puzzles (B) - chaoticiak.github.io">
+    <meta property="og:description" content="Logic puzzles written by chaotic_iak / Ivan Koswara">
+    <link rel="icon" type="image/png" href="icon.png">
+    <link rel="stylesheet" type="text/css" href="style.css">
+    <link rel="stylesheet" type="text/css" href="subpage.css">
+    <link rel="stylesheet" type="text/css" href="style-logic.css">
+    <script src="script.js"></script>
+</head>
+
+<body>
+<header>
+    <h1 id="title">My logic puzzles (B)</h1>
+    <nav id="menu"><ul>
+        <li><a href="index.html">chaoticiak.github.io</a></li>
+        <li class="focus-start"><a href="logic.html">Back to logic archive</a></li>
+    </ul></nav>
+</header>
+
+<div id="changelog">
+<p><b>Page created <time datetime="2026-11-30">30 November 2026</time>.</b> Splitting logic archive.</p>
+</div>
+
+<div class="notecard accented">
+    <p>This page is part of <a href="logic.html">my logic archive</a>. Refer to the main page for instructions on navigating the archive, a listing of puzzle events featuring my puzzles, copyright information regarding my works, and so on.</p>
+</div>
+
+<section class="notecard callout"><h2 id="toc">Table of contents</h2>
+    <ul>
+        <li><a href="logic-b.html#battleships">Battleships</a></li>
+        <li><a href="logic-b.html#bunnyhop">Bunnyhop</a></li>
+    </ul>
+</section>
+
+
+
+<!-------------------------------- BATTLESHIPS -------------------------------->
+
+<section><h2 id="battleships">Battleships</h2>
+    <div class="notecard rules">
+        <p>Place the listed fleet of ships in the grid. Each ship is made of ship segments, each occupying one cell. Ships may be rotated as a whole, and the orientations of ship segments also rotate to match. Ships may not touch, not even diagonally. Ship segments may not be on sea squares (&#x224B;).</p>
+        <p>Each number outside the grid indicates how many ship segments are in that row/column. Some ship segments may have been given in the grid.</p>
+        <p><strong>Penpa note:</strong> You may either place the ship segments properly, or simply shade black the cells containing ship segments. Either will be accepted.</p>
+    </div>
+    <div class="notecard callout"><ul>
+        <li>Other variants<ul>
+            <li><a href="logic-b.html#battleshipsmultiplesols-2019-03-sio-09"><span class="puzzle-id">[2019-03-SiO-09]</span> Multiple Solutions</a></li>
+            <li><a href="logic-b.html#battleshipshidden-2023-04-24hpc10-15"><span class="puzzle-id">[2023-04-24HPC10-15]</span> Hidden</a></li>
+        </ul></li>
+    </ul></div>
+
+
+
+    <section><h3 id="battleshipsmultiplesols-2019-03-sio-09" class="checkable"><span class="puzzle-id">[2019-03-SiO-09]</span> Battleships (Multiple Solutions)</h3>
+    <p class="subtitle">Part of <a href="logic.html#event-sio">Something is Off</a>.</p>
+    <div class="flex-area">
+    <div class="flex-main">
+        <div class="notecard rules">
+            <p><strong>Variant rules:</strong> <a href="logic-b.html#battleships">Battleships</a> rules. However, there are multiple solutions, specifically <strong>two solutions</strong>.</p>
+            <p><strong>Penpa note:</strong> Since Penpa can only check for one solution, the Penpa link from the image also can only check for one of the solutions. Pray and be lucky. There is an alternate link below the image that accepts the other solution.</p>
+        </div>
+        <details class="notecard callout"><summary>Hint</summary>
+            <figure class="bg-white">
+                <img src="logic/battleshipsmultiplesols-2019-03-sio-09-hint1.svg" alt="Hint 1" style="width: 300px;">
+            </figure>
+            <p>A basic result in Battleships (with regular fleet, at least) is that each 2&times;2 area has at most 2 ship segments. Now, columns 1&ndash;2 can be divided into four such 2&times;2 areas (marked in circles), and they have 7 ship segments in total. So each 2&times;2 area has at least one. The same can be said for columns 7&ndash;8. However, according to the row clues, there are only 2 missing ship segments in rows 5&ndash;6. Therefore, R5-6C1-2 and R5-6C7-8 (gray circles) both have exactly 1 ship segment each, and the other 2&times;2 squares mentioned above (white circles) have exactly 2 ship segments each. As a bonus, the remaining cells in rows 5&ndash;6 (green) are empty.</p>
+            <figure class="bg-white">
+                <img src="logic/battleshipsmultiplesols-2019-03-sio-09-hint2.svg" alt="Hint 2" style="width: 300px;">
+            </figure>
+            <p>Now, the 4-ship cannot be along row 1, so it must be in either column 1 or column 8. Break symmetry arbitrarily; for this purpose, I will place it in column 1. Due to the requirements on the 2&times;2 areas mentioned earlier, the only possible place for the 4-ship is along rows 1&ndash;4, which also places one of the 3-ships in rows 6&ndash;8, as indicated.</p>
+            <p>The other 3-ship must be in columns 7 or 8. If it were column 7, the only place to do so would be in rows 6&ndash;8 too, forcing another 4-ship, so that cannot happen. So the other 3-ship must be in column 8. More specifically, testing the possibilities, there are only two locations: rows 3&ndash;5 (marked red) or rows 6&ndash;8 (blue).</p>
+            <p>Unfortunately, at this point I didn't have any other good logical step, and I bifurcated on these two possibilities. At the very least, both of them lead to very constrained ship arrangements in columns 7&ndash;8, which spread to the middle of the puzzle.</p>
+        </details>
+        <details class="notecard callout"><summary>Thoughts about the puzzle</summary>
+            <p>The two solutions are obtained by symmetry (in particular, reflecting through the vertical axis), because the columns are symmetric but there are row clues that are odd.</p>
+            <p>I actually like the break-in. But I'm not sure how much I like the rest of the puzzle, due to the bifurcation. Who knew an 8&times;8 puzzle could be this tough? Maybe if I can find a cleaner logical step, I'd like the puzzle more. That said, ultimately this is part of a hunt puzzle, and it more or less served its purpose.</p>
+        </details>
+    </div>
+    <figure class="flex-right">
+        <a href="https://swaroopg92.github.io/penpa-edit/#m=solve&p=vVZtb+I4F/3Or4j8aVfjdvIGDZFGj6AvI1Vbpt3SZWmEkAmmSQkxk5fSSdX57XOvKSUJTqXnw6xQzOUcfO89xscm/Z6zhNMuNWxq61SnBrxsXacdeNonjnwQx9cwzCLuan2WwXsahOtU++Mqj7JwHXHtVkR5Foo4/ZP28iwQiav5ARNZ6E9DttQ8Uze6R7p1dBt+O9K7E0rLaZIcomNtGPCEa9CQlm2Elu4yHmujIPQDTcRcmwuealkA34rTDU+gBveXGvN9vs7+p13maaatE/YD6Lk241qU+8sfx/TbxQXNkpzTy/Fj/2zZ25z3/v3cvresu8Hi0+PZzd3jfPSPcaOHnxN9EDnx1fVZP/r0tbi/CnpP/Jx3rlPhBxFnc1bcjy6fo/jCeQgWxullcOosWKyn351h96l/8+VLyzNoGxZRn7Q8YhBKTHgMMvlZjH96ZPYueton1Ji0Xoq/3Zdi6nqTV1rc7UNnH966LzAO3BdidonrERsmypSUWDoCVgkwEICy74CJAPTwDlh1wK5PadeTdmplbVmlBLRljlLSzkkth1Pv1DCkmDKy7fUdAdGGlD4G6TZWOKEHCwjNYCklY0glDZTTRFkOqrPUFHZoqilc1wYKe28re9exQ2UtW8dVb5iFzTfMwlVVzzIaddkG6lLO6pi4vMpZHRPbUEruyJ2qTii3qDqh3ADqhHLbqhO2kYIto6JweRso1NVAYfMKCrbihdyQphyHYE9aWHI8k6Mux7Yc/5LfOZfjSI6ncrTl2JHfOUGDt1qebcpzd//q/Lef4aiCk4jAgTtN82TBfD7lz8zPiLtgUcppmalgcb6a8aQCRUKsozBWZdhRFTB8iEXClRSCfP7QlAopRaqZSOa1njYsiqpa5LVXgfww8aMqlCVh5TNLErGpICuWBRVgv2WqmXhcW8yMVVtkS1arttovx2uLPBP5gHFgr+C10XWLHi2+bo/u3SVDixu4N67cYoDXhke2G3qFd7QvIgEl3zDYnnKiCeH5PhxJHqPTtztBh3jwFkM4hvDAMcW16xVDSrB+X2bAkKzEEwjY9oeffbGagcRyAkItINJ8Lpb57hZCm/W2KsY7Fc7HKiDJTgWGWxUYKVSguN+vojt53f5o+v91w5evvN902jy/GV0kH3h9TxJX/m/aoQrDA/qB50usCm+wd4mt4wdexl4P7QyowtGA1k0N0KGvATywNmBld1eW5cDf2FTd4ljpwOVYqWx0b9L6BQ==&a=vc2xDQAhDEPRXVJTEDAhuyD2X4P7GeKaJ8Wy4RzzntbMXTi8XOXGWfkMVP/UABoiFOvFGWyDc9Pb9JIseSjTbvv1t/sA">
+            <img src="logic/battleshipsmultiplesols-2019-03-sio-09.svg" alt="(Penpa link)"></a>
+        <figcaption><a href="https://swaroopg92.github.io/penpa-edit/#m=solve&p=vVZtb+I4F/3Or4j8aVfjdvIGDZFGj6AvI1Vbpt3SZWmEkAmmSQkxk5fSSdX57XOvKSUJTqXnw6xQzOUcfO89xscm/Z6zhNMuNWxq61SnBrxsXacdeNonjnwQx9cwzCLuan2WwXsahOtU++Mqj7JwHXHtVkR5Foo4/ZP28iwQiav5ARNZ6E9DttQ8Uze6R7p1dBt+O9K7E0rLaZIcomNtGPCEa9CQlm2Elu4yHmujIPQDTcRcmwuealkA34rTDU+gBveXGvN9vs7+p13maaatE/YD6Lk241qU+8sfx/TbxQXNkpzTy/Fj/2zZ25z3/v3cvresu8Hi0+PZzd3jfPSPcaOHnxN9EDnx1fVZP/r0tbi/CnpP/Jx3rlPhBxFnc1bcjy6fo/jCeQgWxullcOosWKyn351h96l/8+VLyzNoGxZRn7Q8YhBKTHgMMvlZjH96ZPYueton1Ji0Xoq/3Zdi6nqTV1rc7UNnH966LzAO3BdidonrERsmypSUWDoCVgkwEICy74CJAPTwDlh1wK5PadeTdmplbVmlBLRljlLSzkkth1Pv1DCkmDKy7fUdAdGGlD4G6TZWOKEHCwjNYCklY0glDZTTRFkOqrPUFHZoqilc1wYKe28re9exQ2UtW8dVb5iFzTfMwlVVzzIaddkG6lLO6pi4vMpZHRPbUEruyJ2qTii3qDqh3ADqhHLbqhO2kYIto6JweRso1NVAYfMKCrbihdyQphyHYE9aWHI8k6Mux7Yc/5LfOZfjSI6ncrTl2JHfOUGDt1qebcpzd//q/Lef4aiCk4jAgTtN82TBfD7lz8zPiLtgUcppmalgcb6a8aQCRUKsozBWZdhRFTB8iEXClRSCfP7QlAopRaqZSOa1njYsiqpa5LVXgfww8aMqlCVh5TNLErGpICuWBRVgv2WqmXhcW8yMVVtkS1arttovx2uLPBP5gHFgr+C10XWLHi2+bo/u3SVDixu4N67cYoDXhke2G3qFd7QvIgEl3zDYnnKiCeH5PhxJHqPTtztBh3jwFkM4hvDAMcW16xVDSrB+X2bAkKzEEwjY9oeffbGagcRyAkItINJ8Lpb57hZCm/W2KsY7Fc7HKiDJTgWGWxUYKVSguN+vojt53f5o+v91w5evvN902jy/GV0kH3h9TxJX/m/aoQrDA/qB50usCm+wd4mt4wdexl4P7QyowtGA1k0N0KGvATywNmBld1eW5cDf2FTd4ljpwOVYqWx0b9L6BQ==&a=vc3BDQAhCETRXjh7EEFhazH234Z+itjLCwxj3Fu0hzRRNRy9HOVCq9yqY9/TCXwCBSebTItXoUAlqCRrcsiU03797Vw=">(alternate solution)</a></figcaption>
+    </figure>
+    </div></section>
+
+
+
+    <section><h3 id="battleshipshidden-2023-04-24hpc10-15" class="checkable"><span class="puzzle-id">[2023-04-24HPC10-15]</span> Battleships (Hidden)</h3>
+    <p class="subtitle">Part of <a href="logic.html#event-2023-24hpc">20th 24-Hour Puzzle Championship</a>.</p>
+    <div class="flex-area">
+    <div class="flex-main">
+        <div class="notecard rules">
+            <p><strong>Variant rules:</strong> <a href="logic-b.html#battleships">Battleships</a> rules. However, each clue outside the grid indicates that ship segment, in that orientation, appears somewhere in the row/column.</p>
+        </div>
+        <p>Since part of the "hindsight" round is revisiting past genres, this is one of them. The genre originally appeared in 18th 24HPC Round 5, written by Nikola Živanović.</p>
+        <p>Battleships with a standard fleet normally take place on a 10&times;10 grid to give some room. But some variants, such as Retrograde Battleships and this, don't have particularly strong clues, and putting them on a packed grid is the main way to make good logic.</p>
+        <p>I don't know if this variant has too much potential, but I think of this as more a gimmick variant that is fun and novel for several puzzles.</p>
+    </div>
+    <figure class="flex-right">
+        <a href="https://swaroopg92.github.io/penpa-edit/#m=solve&p=vVZbb9s4E333rxAEFNhFmUTULbKAPviWFsEmm3ybbNYRDIOR6UiJJKa6xKmC9rd3hk7Xlk324QO2kDUezRHnRh5S1eeGlZz0CXWJaxGLULhcyyI+3N5xIG+043WV1hkPjSGr4b9K0qfK+O1Tuljw4ncyaOpElKERJ0zUaTxP2aMR2ZbtHFjuge1+uhhR64B6M0K2h5cNaIfGhMWJEWcNNyr2pTLqhNVGxe9zXtTv7JGxSsF3UxulqFmdigJtaWVUIuerhJfcSAsYwwFfHcUia/Li8J09ht+gqFa8hJx4/Bga45Kt5Hvr2KI0qjR/yr7AM1twicQ8y6pD8ufJCanLhpPT6cNw/DhYTQb/HHm3jnN9vnz/ML68fljc/E0vrfSotM6zoDi7GA+z9x/b27Nk8Mwn3L+oRJxknC1Ye3tz+pIVJ8F9sqSj02QULFlhVZ+Dq/7z8PLDh15EiQc9t2a9yKQmMW24qTn71k6/Rebdv72aD01CZ73X9n/hazsPo9lX0l5v1GCj/hW+gjyXkko5DV9Nu2+GkUv2PBLTsQChSoRqx9iAeErE0SKu1punzcDXIa42NxdzO1Yi2AMl4mFuyjj+MSCOCgm0fetjD5RjqIUFqSGK2Sn9UdluXw1hLGVN1MUElZATYPeUaTgBxrLVEMbSQNhA5bS7Fs6uMpYru6EZFehHYaPUo6i2Lpdql6xva+fYtzENZcm+ZJTaoSSO2qGcSrVDPXV8DyH1+vS05PE9rEsDaRYb7BYncs+wpbyCLYW0jpRjKS0pPSn/kO9MpLyRciSlK6Uv3znGTanXi1xbHi2by/+1z7C9wu5pViKbV025ZDGf8xcW12a4ZFnFyTbSsRVNfsfLjikT4ilLC5WHH1DHmN4XouRKCI18ca9zhZDC1Z0oFzs5rViWdWuRJ3vHFKdlnHVNdZl2nlkJh2jHkrM66Rg2S6brCQ7rbgI166bIHtlOtHzTjq8988WUNxCHEgePun7YDkj7MewcjKS9hLPuLGyneNRFplzQsBTlSzaok416I3HURmsjtUA/f9NBnYK6x472IozaK2JirKH0gKqZi2dIdp0LPsciv4Nyth28IVWzEI/N27tIt7zJ4JtIZAIass4Y+DHQl+FsykB1XQZqijKwul9QRl9dxnrarP/7u+Q/2m9e3qguyp+wfQOaofza+2FVUB6sP2H9Fqqyawi+he7a99iMue4TGqwKToN1l9Zg2mc2GPfIDbZtfnfassdwTGqX5Bhpj+cYaZvq0az3HQ==&a=vc27DQAhDIPhXVJTEMjlMQti/zWIPcQ1n4T5EeeIzpAhqpsaXJMuymV/rSEx1I7Ace8JqglsoU0iKbwrBzym3PHnZ/cB">
+            <img src="logic/battleshipshidden-2023-04-24hpc10-15.svg" alt="(Penpa link)"></a>
+    </figure>
+    </div></section>
+
+</section>
+
+
+
+<!-------------------------------- BUNNYHOP -------------------------------->
+
+<section><h2 id="bunnyhop">Bunnyhop</h2>
+    <div class="notecard rules">
+        <p>Draw a loop traveling orthogonally along the gridlines. The loop may not touch or cross itself.</p>
+        <p>In addition, for each unit segment of the loop, assign a "support" of it, which is one of the cells adjacent to that segment. (In the example below, the support of each unit segment is marked with an arrow tip pointing to it.) Each white cell is the support of exactly one segment. Each black cell is not the support of any segment.</p>
+        <p><strong>Penpa note:</strong> You only need to draw the loop. The supports don't need to be indicated.</p>
+        <p><strong>Example:</strong> Below is an example puzzle and its unique solution.</p>
+        <figure class="bg-white">
+            <img style="width: min(500px, 100%);" src="logic/example-bunnyhop.svg" alt="Bunnyhop example puzzle and solution">
+        </figure>
+    </div>
+    <p>This genre was invented by <a href="https://www.hempuli.com">Hempuli</a>, of the famed <a href="https://www.hempuli.com/baba/"><cite>Baba Is You</cite></a>. Hempuli went into paper puzzles from around <time>2020</time>, and has since invented tens of original genres. (<a href="https://www.hempuli.com/gamelist/index.php?rule=id&ruleid=44">A collection of them</a>; Bunnyhop is in Part III, number 34.)</p>
+    <p>Hempuli has made some banger genres; I think <a href="https://pzprxs.vercel.app/rules.html?lohkous">Lohkous</a> has become popular in logic puzzle circles. Bunnyhop is definitely less known, and I have some concerns about how deep the genre can be, but I think it's promising enough to make several of. And I don't think the "support" concept exists anywhere else yet.</p>
+    <div class="notecard callout"><ul>
+        <li><a href="logic-b.html#bunnyhop-2025-05-serbia-01"><span class="puzzle-id">[2025-05-Serbia-01]</span></a></li>
+        <li><a href="logic-b.html#bunnyhop-2025-05-serbia-02"><span class="puzzle-id">[2025-05-Serbia-02]</span></a></li>
+    </ul></div>
+
+
+
+    <section><h3 id="bunnyhop-2025-05-serbia-01" class="checkable"><span class="puzzle-id">[2025-05-Serbia-01]</span> Bunnyhop</h3>
+    <p class="subtitle">Part of <a href="logic.html#event-2025-serbia">Serbian Puzzle Championship 2024</a>.</p>
+    <div class="flex-area">
+    <div class="flex-main">
+        <div class="notecard rules">
+            <p>Standard <a href="logic-b.html#bunnyhop">Bunnyhop</a> rules.</p>
+        </div>
+        <p>Bunnyhop is an inherently confusing genre. I tried to construct a puzzle that's relatively tame, but it ended up being difficult anyway. It's not easy to figure out where to break into the puzzle. (Tip: Three of the corners all have the same local deduction. The break-in is in the last one.)</p>
+        <p>With only two kinds of clues (white cell and black cell) that are total (the absence of a "clue", here a black cell, is also meaningful), it is pretty hard to force in any particular aesthetic design. Here I went with some Y patterns, although one was upside down and two had an extra cell each. But overall, I'm still pleased with this puzzle.</p>
+    </div>
+    <figure class="flex-right">
+        <a href="https://swaroopg92.github.io/penpa-edit/#m=solve&p=vZTfT6NAEMff+1eYfXWNCy2VkvjQnybm2rNnvZ6SptlSKljK6gLao9G/3Z2lpl26+mByF8Jk+AzMzuzyneQpo9zHtrgsggk2xFUTHtwmacgbOFyjMI1856iVxfHfgD3iZpYGjDtHXkBZGnrTkC6PXJOY1gmxTq59PgvpCTEmGOOfvR5e0Cjx8eXtQ6uzbL50m39Orbtq9WawOH7oDG8e5uPfxpCEp5wMIjvuX3Va0fFFftcPms9+169fJcwLIp/OaX43vlxHcc++DxZG+zJo2wsak+TJHjWeW8Pz84q7rXdScZGJ8PaevCGPrWYhenORP7/31yxEuDqpbPJfziafOu7kFec3O9feudfORtiBtIa0t84GVW3kuCZGxQ5O+wiLVlGNaKmhpVUttXTU0maw6jpa1+ata+s9O9NRW08bOtrQVmYQ7UYYRFubYZh6XNNjTdviVHrybExpR+LocF6VtiMtkdaS9od8pyvtWNq2tDVp6/KdMzj8SsU161IUu8v6v8/iNxZ/KUpYNE0yvqCeP/XX1EuRUyhqP6KwOFvNfK6giLHHKIx1GT5CCgzvY8Z9bQgg6OiTVBBCTsozJdOM8XmppBcaRWor8lAV5IXci1SU8lB5ppyzF4WsaBooYEZTMb+SIHxUM/lxaS9TqpZIl7S02mq3G68VtEbydqswO2GiNJy8ifMLR5k/OB+KkdJ38muYKC6C6QN/oosMhE3hdnfuWMbBaxfQIMIfbH3h3gpXEUV+5bj5CCNYpyW/Bhet2LMoVH4mn4sRKMDeZhSRJJuzZbZ9F1S2yiIx1FnExGZAPimxpmxhm+ajD1h+2we0BH3UCrfoAzxNH9Ae9CGPbrpgGU+hmm80szfPS4009I0Uh0a+Pfz/0bBZb3XO+BdS3wXLWCN4Qb/Q/F5Uxz+R9160zA/EDMUe6llQjaQFLataoENhC3igbcE+kTdkLSscqiqLHJY60DkstS91d1J5Bw==&a=RZJRjsQgDEPv0m8+iEkpnGXU+19j7I3ZkSr5KbIdQP183qbvinu1uHeLqxU/3czZNEtnmKkTZuocZupMM/WZxepb9mu2uEOs2bZ/3ZzbL96PmbN9/Kuh+zzModu/5f8xurOanR52ICqrDkSdRx2I6lcO/bB21ZtIgbq7OhCH49cTzJ4eMZxlDrCHCtRbSYG6uxTgHf6Y5x91ZnUgvWuwZ7hHnO7hDOke5pDeyxzSfuq/n16kd1GR9W5SpPdSkb4LtTrrZ9H3fgE=">
+            <img src="logic/bunnyhop-2025-05-serbia-01.svg" alt="(Penpa link)"></a>
+    </figure>
+    </div></section>
+
+
+
+    <section><h3 id="bunnyhop-2025-05-serbia-02" class="checkable"><span class="puzzle-id">[2025-05-Serbia-02]</span> Bunnyhop</h3>
+    <p class="subtitle">Part of <a href="logic.html#event-2025-serbia">Serbian Puzzle Championship 2024</a>.</p>
+    <div class="flex-area">
+    <div class="flex-main">
+        <div class="notecard rules">
+            <p>Standard <a href="logic-b.html#bunnyhop">Bunnyhop</a> rules.</p>
+        </div>
+        <p>If you missed it, this puzzle was chosen as a puzzle in the finals of the championship, because it's one of the most beautiful puzzles the testers have seen. Yay!</p>
+        <p>I tried to put in a global deduction in the puzzle. The puzzle unfortunately had to be big to fit in the deduction, but I do think it's gorgeous.</p>
+        <details class="notecard callout"><summary>Hint</summary>
+            <figure class="bg-white">
+                <img src="logic/bunnyhop-2025-05-serbia-02-hint.svg" alt="Hint" style="width: 400px;">
+            </figure>
+            <p>Broadly speaking, the puzzle can be divided into four areas: central (red), top-left (yellow), bottom-left (green), and right (blue). There is only 1 entrance between each pair of areas, which means each area only has 3 entrances in total. So the loop must visit each area in turn and clean up everything in there before going to the next area.</p>
+            <p>The central area is the one we're interested in. Color its vertices in a checkerboard pattern (here using small circles). All entrances to the area are "diagonal", so they must visit a vertex of a particular parity: the exits to yellow and to green have the white parity, while the exit to blue has the black parity.</p>
+            <p>Finally, the central area has 20 cells to be visited, so the loop has length exactly 20 in the central area. That means the loop must enter and exit the central area on the same parity. Therefore, the loop uses the exits to yellow and green, and not the one to blue. More importantly, the yellow-green exit is not used, and that allows drawing a big chunk of the loop in the yellow and green areas.</p>
+        </details>
+        <details class="notecard callout"><summary>Thoughts about the puzzle</summary>
+            <p>Gosh, I love this deduction. I don't recall how it came to mind, though. It must have started with trying to incorporate a global deduction into a Bunnyhop puzzle, but the idea of "four areas to visit" might have just come to mind in a lucky insight. Then I formalized the argument and put it in.</p>
+            <p>I tried to design the puzzle so the break-in was necessary. (Obviously, why would I want people to sidestep it?) I'm not entirely sure on this point. I obviously know my own break-in, so I can't really test it myself. I asked Yosh (a PC member that really loves Bunnyhop) to testsolve this puzzle. He did follow some of the logic with areas and parity, although I think it wasn't as formalized and there might have been some differences from my intent above. But it seemed good enough. Bunnyhop puzzles are ridiculously hard to set anyway, due to the total nature of the genre. So, this seemed like it worked, just send it. I still don't know for sure whether the deduction can be sidestepped, but I'm still incredibly proud of this design.</p>
+        </details>
+    </div>
+    <figure class="flex-right">
+        <a href="https://swaroopg92.github.io/penpa-edit/#m=solve&p=7VbfT+JAEH7nrzD76prb3f6gNLkHQPH0BFEhHDSEFCxQbVmvtIgl+re7u8VAy+iDyb1dSifTb5bZb6b77Xb5N3EjD1MmfzrBBFNxGYyoWysb6pa4vDp+HHj2US1ZLF7m/AlXk3jOI/toMnd57E9Gvvt45DDCjBNinNx50dh3TwgbYoyvGw08dYOlhy/786s6rz6fVv+srHgwoOckuSC9h8bD8W34+8LXItpoWe1mu+mzWfVXvXZjnh2b7WTZjb3VTUhrD91BZ9ruzSrs5aw10NPBNTEuB9Mfq2r3Z8nZUh2WHMQQ3t7DNzTh4dhHbw7y7mfemvsIa8PSJr21N+nIdoavOO3uXGvn3tkbYVvKUmX79gZpOrIdhlHWvlETYTrESGcgakCoSUG0AqFlAqJghjLIoQzytTQQhceCVVgg3wrIt2JBKCXgYEpAFpSUQZiaMAxPSUHWlIENpQzsEtXARlMNzq3DTHR4tAHnNuCeGOCroSbcExPuoAkThBckhVckteAOwuuMWjDBClglI2CVjIJMGAWZMAoWz6B1IpTeUHpnynbEdoBTTdlTZYmyhrJXasyZsj1l68rqyppqTFluKKWSo+lqjz28jP+4vMTWLXZmtOTBaJlEU3fijby1O4mRnR0g+5EctkjCsRfloIDzp8BfQBk+QjnQny145IEhCcqz45NUMoTsOEpymcY8ui9QenaDIF+KWnQ5aOJHkyAPxZGfe3ajiD/nkNCN5zlg7MbiuF7O/ad8Jm9R6GXs5im6j25htnDXjdcSWiN1O5p4Xbo8RSt2WsXpuZ07c3F6I47Rpp325SnqIHniSqU4iCIsPgqEXNR4S7g9FZdgPYtTIvzW1hduX7g50aZt20k7GMl5aurf0kUhXwmi6m/qOTv2BbDXjCyyTO75Y7IdK3eBMAnENwwPuGiGzKe2gKoqYZvmow45/bYOWZKsQ8/crA7pAXXI8mQd6tWNpjyJYsnmG8XsfcMUCqnAhWQvjXz7g+cfbYbrrc559IXUd8EiDAheoF9ofi8K4Z/Iey9axA/ELMke6lmggKQFWlS1gA6FLcADbQvsE3nLrEWFS1ZFkcupDnQup9qXujMsvQM=&a=TVRRbsUwDLrLvvuRBNL0nWXa/a8xqEk2qZKRZQNJUL+/fy5/X+PTrvHpV/+6Xox2B3f1R/AQRjCEGUzhGTyF9+4tvILXhb53H/U/B6Nvno9024td0YsHbR4/Lx7lE02c7fnDo/jdQyt+V/RwqqJnVxW9zuWKER553H7QpbU9GCO70sfIrurRFQeYXc2CdXZAM8iMMaOlHhif9Hw4jWd21QOzq4q556l+3bkr7niT5uEXN+7MTM3Pf3jlTtTDyu68/3SNV/xIEyu70sHKzC2ezW/8hFPceHJv4saTefFh5SyqWLkrVShzhe1n78pDsmdNJHvWQTJmHbbMSIctM+Ljzow4zq72kEy6Mpk0B3vdmznY657ZKJ4644tH+XRv81NZYrL04lH87jG5sg5HOKVD1Nmtczi1x7y19868Zol4UOWs9yJ0dkTLeMaDekR0Van3LiwtRss4eXCPylxh+U8G7IXJsyvv7Er/aE3NbH7jO57FzeTKfJzxo8pk2JXJlbmZdzcHk0/Xw6PZmqmflr+fXw==">
+            <img src="logic/bunnyhop-2025-05-serbia-02.svg" alt="(Penpa link)"></a>
+    </figure>
+    </div></section>
+
+</section>
+
+
+
+</body>
+
+</html>

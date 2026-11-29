@@ -1,0 +1,407 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>My logic puzzles (T) - chaoticiak.github.io</title>
+    <meta charset="utf-8">
+    <meta name="viewport" content="initial-scale=1,width=device-width">
+    <meta property="og:title" content="My logic puzzles (T) - chaoticiak.github.io">
+    <meta property="og:description" content="Logic puzzles written by chaotic_iak / Ivan Koswara">
+    <link rel="icon" type="image/png" href="icon.png">
+    <link rel="stylesheet" type="text/css" href="style.css">
+    <link rel="stylesheet" type="text/css" href="subpage.css">
+    <link rel="stylesheet" type="text/css" href="style-logic.css">
+    <script src="script.js"></script>
+</head>
+
+<body>
+<header>
+    <h1 id="title">My logic puzzles (T)</h1>
+    <nav id="menu"><ul>
+        <li><a href="index.html">chaoticiak.github.io</a></li>
+        <li class="focus-start"><a href="logic.html">Back to logic archive</a></li>
+    </ul></nav>
+</header>
+
+<div id="changelog">
+<p><b>Page created <time datetime="2026-11-30">30 November 2026</time>.</b> Splitting logic archive.</p>
+</div>
+
+<div class="notecard accented">
+    <p>This page is part of <a href="logic.html">my logic archive</a>. Refer to the main page for instructions on navigating the archive, a listing of puzzle events featuring my puzzles, copyright information regarding my works, and so on.</p>
+</div>
+
+<section class="notecard callout"><h2 id="toc">Table of contents</h2>
+    <ul>
+        <li><a href="logic-t.html#tapa">Tapa</a></li>
+        <li><a href="logic-t.html#tetropia">Tetropia</a></li>
+        <li><a href="logic-t.html#tilepaint">Tile Paint</a></li>
+        <li><a href="logic-t.html#triocut">Trio Cut</a></li>
+        <li><a href="logic-t.html#triplets">Triplets</a></li>
+        <li><a href="logic-t.html#turnaround">Turnaround</a></li>
+    </ul>
+</section>
+
+
+
+<!-------------------------------- TAPA -------------------------------->
+
+<section><h2 id="tapa">Tapa</h2>
+    <div class="notecard rules">
+        <p>Shade some cells black. Black cells form a "wall": black cells must form an orthogonally contiguous area, and no 2&times;2 square is entirely black. Cells with numbers may not be shaded black. Each cell with numbers indicates the lengths of black segments among cells touching the clue. As a special case, the empty set symbol (&empty;) indicates there is no such black segment.</p>
+    </div>
+    <p>Some people use the digit 0 to represent the empty set. I think that doesn't line up with how the clues are supposed to work.</p>
+    <p>Tapa is notably very flexible, with a lot of variants used in the <a href="https://logicmastersindia.com/TVC/">Tapa Variations Contests</a>. For me, some of the variations are... honestly pretty dumb. But there are still an impressive number of interesting ones.</p>
+    <p>It is often useful to solve Tapa puzzles by marking borders in which not both cells can be black; it helps to visualize connectivity. But most Tapa interfaces don't allow that. Well then.</p>
+    <div class="notecard callout"><ul>
+        <li>Elimination<ul>
+            <li><a href="logic-t.html#tapaelimination-2013-05-deception-09"><span class="puzzle-id">[2013-05-Deception-09]</span></a></li>
+            <li><a href="logic-t.html#tapaelimination-2013-05-deception-10"><span class="puzzle-id">[2013-05-Deception-10]</span></a></li>
+        </ul></li>
+        <li>Mastermind<ul>
+            <li><a href="logic-t.html#tapamastermind-2018-05-24hpc-21"><span class="puzzle-id">[2018-05-24HPC-21]</span></a></li>
+        </ul></li>
+    </ul></div>
+
+
+
+    <section><h3 id="tapaelimination-2013-05-deception-09" class="checkable"><span class="puzzle-id">[2013-05-Deception-09]</span> Tapa (Elimination)</h3>
+    <p class="subtitle">Part of <a href="logic.html#event-deception">Deception</a>.</p>
+    <div class="flex-area">
+    <div class="flex-main">
+        <div class="notecard rules">
+            <p><strong>Variant rules:</strong> <a href="logic-t.html#tapa">Tapa</a> rules. However, one digit in each clue is superfluous and should be removed; the clue describes the black segments around it using the remaining digits.</p>
+            <p><strong>Penpa notes:</strong> I don't think it's possible to mark the removed digit; you have to remember it yourself.</p>
+        </div>
+        <p>Deception is divided into three sections. This puzzle is in the second section, "Ambiguity", with clues that don't tell much.</p>
+        <p>Elimination is a pretty common variation of Tapa. It's not common to have a puzzle genre that fits this style: digits in a clue represent different segments, so that it makes sense to add digits and ask you to remove one.</p>
+        <p>Likewise, Elimination allows for an interesting theme of making many clues look similar, as I did on this puzzle. I think I went with it a tad too far, though; the puzzle became pretty easy logically, possibly way too easy.</p>
+        <p>This is a lesson I would learn over and over again: aesthetic themes are nice, but they shouldn't get in the way of logical themes.</p>
+    </div>
+    <figure class="flex-right">
+        <a href="https://swaroopg92.github.io/penpa-edit/#m=solve&p=1VVRb+I4EH7nV0SWTrrTurtxAjRE2gcKdE/VlitXer02QsgNpklrYtZJAAXt/vYdO6wgcbrSPdxJp+Bh+GY8npn4G9IvOZUME1t92jaGb3jaoKnleF29FK6eaZxx5ltTuqbWryMer+KEZrFIfsP9PIuE9K0woiKLw3lMX63AsYl7ZnfOhixka+V3ZvdmGOvtMucsfW/9LrZsw+QvzsCSbCU2zBIJs5J89cSktZRiZTEaRlbIc/Ye/3F5iZeUpwxfPbxcDF/721H/7w+dR9e9Gy/fvQwndy+L+7/IxI4/SHvMveT6ZnjB330qHq+j/oaNWPcmFWHEGV3Q4vH+aseTS+85WpLBVTTwljSx0y/etLe5mHz82AoORc9aASIIIwcWQbNvxe23ACFMZq198ae/L+Z+MPuKi7uj6h3VW38PcuzvkesgHwI5LmzFqI1mILom1DOgDjEh0+u8Y0CebULnBkRsMzFim9GI3bTXa8DM5AgxKyVuwxnthlyMLkFDiW7rg5aXWjpaTqHruHC1HGppa9nR8rP2GWl5r+VAy7aWXe1zrt5bqxW4JRGqT+f/h8HthYuKUsHnaS6XNGRztqNhhvySSKcW5GcyP0AlAyteXIg1j5OmAD9MFTB+ToRkjSYFssXzW6GUqSHUk5CLWk5bynm1FD3PKlAYy5BXoUzGld9USrGtICuaRRXgiWYw+9IoXlcjsaTWy4xWU6SvtHYaTM0f6XxtoR3SK3DhdblqqPT8oo+LT+rSH8cOLiYwVa79YqyGSjmA1I3WTg6oo6N6r+1KG5QgsUEfg94utz2AWnZl/rlEbvygmGKkzrnQu5WK1DzW5Dv8DsXqCUoJ0EkzSkuaL8RrfvCFgGiVc/gbEFxAM8psgWL9soTbhhLcYwlKLUtQWr2EQ43/cgnwN9VUQvm67H80+f+DcbU7MFzIn5D8aKzDDVwH9Cd0P7E24W8w+8Raxw0aq2RNJgPaQGZA63wGyKQ0gAarAXuD2Cpqndsqqzq91VEGw9VRpyQPZq3v&a=VY5BjsQgEMT+wjmHQNMNvCXK/7+Rtee00sgiReGa52n9vtv1x5BTFuyee8oNh80xpP1xYJiHeZiHb2PB6XlqyC71p7f5y/WUnrJT2kpbaSj+iVNBwyF3wgucDgbGQOjyJEvKTmlXrltpUVlkixfLT8oLy+bFRr/JNtmhfLK91/Pv934=">
+            <img src="logic/tapaelimination-2013-05-deception-09.svg" alt="(Penpa link)"></a>
+    </figure>
+    </div></section>
+
+
+
+    <section><h3 id="tapaelimination-2013-05-deception-10" class="checkable"><span class="puzzle-id">[2013-05-Deception-10]</span> Tapa (Elimination)</h3>
+    <p class="subtitle">Part of <a href="logic.html#event-deception">Deception</a>.</p>
+    <div class="flex-area">
+    <div class="flex-main">
+        <div class="notecard rules">
+            <p><strong>Variant rules:</strong> <a href="logic-t.html#tapa">Tapa</a> rules. However, one digit in each clue is superfluous and should be removed; the clue describes the black segments around it using the remaining digits. A question mark (?) indicates an unknown digit.</p>
+            <p><strong>Penpa notes:</strong> I don't think it's possible to mark the removed digit; you have to remember it yourself.</p>
+        </div>
+        <p>Deception is divided into three sections. This puzzle is in the second section, "Ambiguity", with clues that don't tell much.</p>
+        <p>One aesthetic theme that often catches my attention is "almost symmetric". The whole puzzle is almost fully symmetric, givens and all, except for a difference. This puzzle shows one: only the clues on R2C3 and R9C8 are different, everything else are equal with its rotationally symmetric pair. Of course, such puzzles are the best if the solution is as non-symmetric as possible.</p>
+        <p>Overall, I think I like the theme and the logic of this puzzle; also note how all digits are 1's and 2's. There's only one blemish, though: the two "? ?" clues. I think I just needed those cells to be empty. I should have tweaked the puzzle better to not have those cells, but I think I'm still pretty happy with the puzzle, especially for something I wrote in 2013.</p>
+    </div>
+    <figure class="flex-right">
+        <a href="https://swaroopg92.github.io/penpa-edit/#m=solve&p=1VT7b9owEP6dvyKyNGlT3TYPoBCpqnh2qlpWVjrWRgiZYJoUE1MnARTU/u21HRB5tdJ+2KQp+Lh897Dv4u/8lxAxDDVV/Moq5P/8KXNNLL1WlUvg4hm4AcGmMkBLpHztEHfheihwqfcNNsLAocxUbAfRwLXHLporlq5qxrFaOW5jGy+F37GmjiCU4Swk2D9RvtM1XmH2RW8pDC/oCivUw4oXLiaYKTNGFwpGtqPYJMQn8Ee3C2eI+BhePTw32/PGutP4fVp5NIz73uzoud2/f54Of2l91T1lao/UvJvbdpMcXUaPN05jhTu4eutT2yEYTVH0OLzaEK9be3JmWuvKadVmyFP9l9qgvmr2z89L1q7oUckCGoBA50sDo7fo7s0CAGqj0jb6aW6jsWmNXmF0f1BrB/XO3HLZM7fAMIDJE2k8jQZBGYy4qO6gBFbRBXZxcUCq+8CEV/Usl+xMBqa86gWRmhr7pUE99kxjtdwemlEUXJbBySNr5Xo+trqP3WO8MZpsz4OUXSl1KQe8ezAypGxLqUpZkfJa+nSkHErZkrIsZVX6nIn+l0qWEV/o9FP5/zB+C/mFAz4lYz9kM2TjMd4gOwBmTIikBZgBC3dQzKSUF6F0SVyvKMHelALdJ48yXGgSIJ4+fZRKmApSTSibZs60RoSkS5FzKQXZLrNJGgqYm3pHjNF1ClmgwEkBExTwGeY77jKdCXuZXgYofUQ0R5nd+PTbH+e1BDZALsvgn8sQw6FuRg0YXYpLfxgfMOrz6XBjRj0xHOJBIm60dNK52jmoQ2kXWisGxfTkw8Ti7JFhD1yNuzK+jpFb04oGEIh9mjJaqEDMVUm+3btNFxNeigUSzYgtfjil83DnyxOCRUj4OKeE8mbEp+UUa8Ql3BWUYBxKEGpcgtCyJexq/Msl1ItLiD+X+kcT/B+Mq82O4ZR9QvKDMQsXcJ2jn9A9YS3CP2B2wprFczQWh80zmaMFZOZols8cylOagzlWc+wDYousWW6LU2XpLbbKMVxslSS5NSq9Aw==&a=VY9BDoUgDAXvwtqFWFrgLMb7X8M/4+onZmIffSPed+vn2Y4fQw455YbdpKcsuaSnl92rywuGSZiE3bA1PB0m40v0pO/pF/NLNJeewqNSYyAJ7qI0aAWloKN8kKkeZEkt+TflulUXy4WqUE3GyTgdWV7sLcaFdJFtso10c5dNbWd7jvvveV4=">
+            <img src="logic/tapaelimination-2013-05-deception-10.svg" alt="(Penpa link)"></a>
+    </figure>
+    </div></section>
+
+
+
+    <section><h3 id="tapamastermind-2018-05-24hpc-21" class="checkable"><span class="puzzle-id">[2018-05-24HPC-21]</span> Tapa (Mastermind)</h3>
+    <p class="subtitle">Part of <a href="logic.html#event-2018-24hpc">18th 24-Hour Puzzle Championship</a>.</p>
+    <div> <!-- Puzzle is wide, don't use flex -->
+    <div>
+        <div class="notecard rules">
+            <p><strong>Variant rules:</strong> There are multiple grids. Solve each one as a <a href="logic-t.html#tapa">Tapa</a> puzzle. In addition, there are numbers between grids. A number between two grids indicates that, when the corresponding row/column of the two grids are laid on each other (without rotation/reflection), there are that many cells that are shaded in <em>both</em> grids. (Cells that are only shaded in one grid, or not shaded in either grid, are not counted.)</p>
+        </div>
+        <p>As part of the set planning, we thought of some variant involving three interconnected grids. One of the most common variants for interconnected grids is Mastermind, and it's commonly applied to Tapa, so this was natural. We made sure to keep the grids small, because a "puzzle" would count the sizes of all grids &mdash; making this a respectable 147-cell puzzle, somewhat larger than a usual 100-cell one &mdash; and also because there wasn't that much space on the page.</p>
+        <p>Obviously you see all the 3's lined up between the grids, but did you also notice the 1-2-3 theme across the grids (top-left and bottom-right clues)? On the other hand, the shared 4 among all grids is likely a coincidence; a lot of the clues were fixed due to the Mastermind clues restricting quite a lot of it.</p>
+    </div>
+    <figure>
+        <a href="https://swaroopg92.github.io/penpa-edit/#m=solve&p=5VVLb9s4EL77Vwg87aJMK1J+yAJ6cByni6DxJhtns4lgGLRMW4plMdUjDhS0v73kSIYp2gmwWGAvhaDB6JvhPCh+w+xbwVKOqYN7uG1jGxP59Ls2dqjU2y68ClfPJMpj7lkT9sSs3y5ZlvN0EyWL3/GgyEORelYQMpFHwSxia8unNnFP7M4Jbf9xNTyhZIoxrEyLmGcfrRELQispNnOeWnOebzlPrHwrrFUaLTJrFT3zzMpDvnMRSyvgcawwlluyZmses2BtRYk1F3lYL5NfYE/F9iP+8/wcL1mccXxx/3h6th5sR4N/PnUeHOd2vPzweHZ9+7i4+5tc29Gn1B7HbnJ5dXYaf/hSPlyGg2c+4t2rTARhzNmClQ93Fy9xcu6uwiUZXoRDd8kSO/vmTvrPp9efP7f8epOmLR8RhBGVL0HTH+XNDx8hTKat1/Iv77Wcef70Oy5v96q7V2+8VynH3ivq9JAHgQhGbTTFqOsowAFAxpVARwEyzc6jRwyPnrYEPNwqqLambxtr+hCVUN3HNXyIDYFJe+9DiBaoRiCZvoxAIC0yoZBN96Fds0TSbptOHWoiPUivF3SwG6QH6Rs+fdPHhfS6Tx967eiIuR/yoENj2jJqQ6CGEyTTGqO02kYdMfeDOlVozccxDwJ1tDakjzxBBM7RPchzkBTkRB4zXDogz0DaIDsgv4LPCOQdyCHINsgu+PTUQW21/E4XJsXuoe98dX5dTzkMJO9RJuJZVqRLFvAZf2FBjrxqLukW5OVpUUPVzGt4xUI8xVFyLMDO1ACjVSJSftSkQL5YvRVKmY6Emot0YdS0ZXHcbAVukwYURGkQN6E8jRrfLJXjuoFsWB42gDnL5dWThdFTMxJPjL3MWbNEtmZGNnlj7cr53kIvCF7fkb/LUTO675UDXH6piLmb4ri8lkP60ivHakaree4AX8CJSnW0V+/ArrRhzW5b6uN6rEj1XqrVrsy+VsiV55cTjFSeU1itVLQRz7LQqg71HYjNXLbiI20zKktWLMS62A0TtbSI5TUsYiE3o7p9JIEHVQs3uxZU5roF1U3dglKrFpRmtlD3+J9bgP90pPj+8eKrH2X/qyv0fxiDLzW3RfoOvfdGEz7Ccom+Q3TNegx/g9Oa1cQPCKyKPeSwRI/QWKImkyV0SGYJHvBZYm9QWkU1Wa2qMomtUh1wW6XS6e1PWz8B&a=VZCxDcQwDAN3SZ3ComzJniXI/mvked0DAQuROjN6nivGuO6fBip0WYNJMIlCj1XkxVyJThQ3cZPdJJONbuvEnbgTd0KY8CeZRWYxX5AXfRaZRaaYF+Ti3YbWbDVus9VsNckNeeNu3EOTw+SQPKaJO2h4Lq6hYYK4hsKvKNxE3ETcRDJNMkciLzIJJ+EkLncoxDtlbNkpL/BHbZc/oXzboPR2bjty3IPyp6/3fv6+9wM=">
+            <img src="logic/tapamastermind-2018-05-24hpc-21.svg" alt="(Penpa link)" style="width: min(600px, 100%);">
+        </a>
+    </figure>
+    </div></section>
+
+</section>
+
+
+
+<!-------------------------------- TETROPIA -------------------------------->
+
+<section><h2 id="tetropia">Tetropia</h2>
+    <div class="notecard rules">
+        <p>Place the given bank of shapes on the grid. Shapes may be rotated and reflected. Shapes may not overlap. Shapes may not touch, even diagonally. There are clue cells (containing arrows). Shapes may not cover any clue cell. Each clue cell points to all orthogonal directions for which a shape is the closest.</p>
+    </div>
+    <p>Technically the more popular genre for this is called "Pentopia", which has identical ruleset except that the bank is the set of pentominoes. (And "Tetropia" is for when the bank is the set of tetrominoes.) But I have written one Tetropia and zero Pentopia, so it's called Tetropia for now.</p>
+    <div class="notecard callout"><ul>
+        <li>Other variants<ul>
+            <li><a href="logic-t.html#tetropiamultiplesols-2019-03-sio-11"><span class="puzzle-id">[2019-03-SiO-11]</span> Multiple Solutions</a></li>
+        </ul></li>
+    </ul></div>
+
+
+
+    <section><h3 id="tetropiamultiplesols-2019-03-sio-11" class="checkable"><span class="puzzle-id">[2019-03-SiO-11]</span> Tetropia (Multiple Solutions)</h3>
+    <p class="subtitle">Part of <a href="logic.html#event-sio">Something is Off</a>.</p>
+    <div class="flex-area">
+    <div class="flex-main">
+        <div class="notecard rules">
+            <p><strong>Variant rules:</strong> <a href="logic-t.html#tetropia">Tetropia</a> rules. However, there are multiple solutions, specifically <strong>two solutions</strong>.</p>
+            <p><strong>Penpa note:</strong> Since Penpa can only check for one solution, the Penpa link from the image also can only check for one of the solutions. Pray and be lucky. There is an alternate link below the image that accepts the other solution.</p>
+        </div>
+        <details class="notecard callout"><summary>Thoughts about the puzzle</summary>
+            <p>The two solutions are extremely different, and I think each one is a very nice solve.</p>
+            <p>The problem is that it's not very motivated. It's not just a symmetric solve. There are many clues here that can be bifurcated; for example, R1C3 and R5C7 both can see either at distance 1 or 2, and it's reasonable to assume either one might break into the two solutions. Which one works? When constructing this, I used R1C3 as the break-in, but this was not inspired at all. (I think R5C7 also works, but by sheer coincidence because the two solutions are different.)</p>
+        </details>
+    </div>
+    <figure class="flex-right">
+        <a href="https://swaroopg92.github.io/penpa-edit/#m=solve&p=tVX/b9o6EP+dv8KyNGnTXJoEwpdI0xP9Nqlau/ZBH6+NEDKJaVJCzByntKm6v31npwgCppqe9hRyOn/ucr47+3NkP3IqGGkT2yKuRSxiw9O0YAGrRrurX4WrZxDLhHlowKTgi5iijxd5IuNFwlCfJ7mMeZp9Ir1cRlx4KIgol3EwjukM+Y5ldw+sxkE//n5g2yNCrhIaMCQjhu7jR5aiCU1niKclIuIQfRRcUh3yULBpwgKtI5okfMnCT3XUj+iCZSjkKOUSSZ4H0QfnGDEVLYzpPU/B97mOekLwZYYWPE6Vm4qAuIActQe4ilXsKRdoGcVBhLIyNnRGJxQkPGOZrH9wTuA3iBjg2rbkKFtVXkdD/S1PGSQFX6svaZotmYBesGCGaBCwhfwLneeZRAtBn8EcoglDSR7Mnuvk+9kZmdIkY+T89uHoZNZbnvb+PXTvGo2by+nnh5Prm4dw+I99bcWHwrpMOunF1clR8vlrcXcR9R7ZKWtdZTyIEkZDWtwNz5+S9KxzH03t4/PouDOlqZX96Ay6j0fXX77UfDhedaijmo9tTLADr41HP4v+Tx9jYo9qL8Xf3ksx9vzRKylu1mpnrfa9F5CXWtpa3nov2Glhz/dtfWVKqfYhmKqTGAeCZ5nagOBG9zcdWx3luOG0z7HdXDu+G9F2lKdDcEmAcX8Fu2a4bYZVATuw4xpjOy1jbKel2mWAVc27cNsyw7YZdkxw09kDG/Nu6vPcgd12wwwbg7idPbCxJ27H2G+3Y+gJXLozffUcLQdwM0nR0PJES0tLV8tv2udUy6GWx1o2tWxpn7a627Wa7zT1MFw97p9fAfeAZhhGyDjLxRQm4pg90UBirxwDmxbsSZG/QWk+nzBR8Uo4XyRxagqwMlXA+D7lghlNCmTh/b5QymQINeEi3MppCaO2Woo+tgoUxCJIqpAUcWWtuVtB5lRGFWBCJfwzZVG8qEZi6VYvJa2mSGd0a7f5uh2vNfyE9es3iFOOxK5X9Ejx1asMTVJcw0y88IpbNRLL8UnwXP05BjzhsOUbBvdPf+iAerpWh9qutOMStGFmwVgtdVBvQd0eYcWV5xcDgtX2RzqAUvGcP0L+ZXpqHfD5BCr08UaPSAMMWR7yWf7mqmnUK4vo/2YREGRVhFLLIpRmKELVpoooj3v87c9X0B29ludl/ec/rv9pkjy9UZyLd1i+Nm7DBrID+g7fN6wmfA+1N6zb+A6PVbK7VAbUwGZAtwkN0C6nAdyhNWB7mK2ibpNbZbXNb7XVDsXVVpss90e1Xw==&a=VcvBDQAhCETRXjh72MUVmVqM/bch39sm5EVhZi3zz5r5KHrALMYL95WgItiFQy/mUyTdpCu+IiIiIqJ7CNtt/WYf">
+            <img src="logic/tetropiamultiplesols-2019-03-sio-11.svg" alt="(Penpa link)"></a>
+        <figcaption><a href="https://swaroopg92.github.io/penpa-edit/#m=solve&p=tVX/b9o6EP+dv8KyNGnTXJoEwpdI0xP9Nqlau/ZBH6+NEDKJaVJCzByntKm6v31npwgCppqe9hRyOn/ucr47+3NkP3IqGGkT2yKuRSxiw9O0YAGrRrurX4WrZxDLhHlowKTgi5iijxd5IuNFwlCfJ7mMeZp9Ir1cRlx4KIgol3EwjukM+Y5ldw+sxkE//n5g2yNCrhIaMCQjhu7jR5aiCU1niKclIuIQfRRcUh3yULBpwgKtI5okfMnCT3XUj+iCZSjkKOUSSZ4H0QfnGDEVLYzpPU/B97mOekLwZYYWPE6Vm4qAuIActQe4ilXsKRdoGcVBhLIyNnRGJxQkPGOZrH9wTuA3iBjg2rbkKFtVXkdD/S1PGSQFX6svaZotmYBesGCGaBCwhfwLneeZRAtBn8EcoglDSR7Mnuvk+9kZmdIkY+T89uHoZNZbnvb+PXTvGo2by+nnh5Prm4dw+I99bcWHwrpMOunF1clR8vlrcXcR9R7ZKWtdZTyIEkZDWtwNz5+S9KxzH03t4/PouDOlqZX96Ay6j0fXX77UfDhedaijmo9tTLADr41HP4v+Tx9jYo9qL8Xf3ksx9vzRKylu1mpnrfa9F5CXWtpa3nov2Glhz/dtfWVKqfYhmKqTGAeCZ5nagOBG9zcdWx3luOG0z7HdXDu+G9F2lKdDcEmAcX8Fu2a4bYZVATuw4xpjOy1jbKel2mWAVc27cNsyw7YZdkxw09kDG/Nu6vPcgd12wwwbg7idPbCxJ27H2G+3Y+gJXLozffUcLQdwM0nR0PJES0tLV8tv2udUy6GWx1o2tWxpn7a627Wa7zT1MFw97p9fAfeAZhhGyDjLxRQm4pg90UBirxwDmxbsSZG/QWk+nzBR8Uo4XyRxagqwMlXA+D7lghlNCmTh/b5QymQINeEi3MppCaO2Woo+tgoUxCJIqpAUcWWtuVtB5lRGFWBCJfwzZVG8qEZi6VYvJa2mSGd0a7f5uh2vNfyE9es3iFOOxK5X9Ejx1asMTVJcw0y88IpbNRLL8UnwXP05BjzhsOUbBvdPf+iAerpWh9qutOMStGFmwVgtdVBvQd0eYcWV5xcDgtX2RzqAUvGcP0L+ZXpqHfD5BCr08UaPSAMMWR7yWf7mqmnUK4vo/2YREGRVhFLLIpRmKELVpoooj3v87c9X0B29ludl/ec/rv9pkjy9UZyLd1i+Nm7DBrID+g7fN6wmfA+1N6zb+A6PVbK7VAbUwGZAtwkN0C6nAdyhNWB7mK2ibpNbZbXNb7XVDsXVVpss90e1Xw==&a=VczBCQUxCEXRXlxnMd/EjK8WSf9txPt3A3LgwcUq82XDXM18ICCb9YMN/0kSJOHwNslMupzAKzFFIl5p2xn1uXMB">(alternate solution)</a></figcaption>
+    </figure>
+    </div></section>
+
+</section>
+
+
+
+<!-------------------------------- TILE PAINT -------------------------------->
+
+<section><h2 id="tilepaint">Tile Paint</h2>
+    <div class="notecard rules">
+        <p>Shade some cells black. Each region (outlined by thick borders) must have its cells either all black or all white. Each number indicates how many cells in the row/column are black.</p>
+    </div>
+    <div class="notecard callout"><ul>
+        <li>Other variants<ul>
+            <li><a href="logic-t.html#tilepaintabacus-2017-12-tga-1"><span class="puzzle-id">[2017-12-TGA-1]</span> Abacus (Prototype)</a></li>
+            <li><a href="logic-t.html#tilepaintabacuswall-2017-12-tga-2"><span class="puzzle-id">[2017-12-TGA-2]</span> Abacus (Prototype), Wall</a></li>
+        </ul></li>
+    </ul></div>
+
+
+
+    <section><h3 id="tilepaintabacus-2017-12-tga-1" class="checkable"><span class="puzzle-id">[2017-12-TGA-1]</span> Tile Paint (Abacus (Prototype))</h3>
+    <p class="subtitle">Part of <a href="logic.html#event-tga">The Great Abacus</a>.</p>
+    <div class="flex-area">
+    <div class="flex-main">
+        <div class="notecard rules">
+            <p><a href="logic-t.html#tilepaint">Tile Paint</a> rules. In addition...</p>
+            <p><strong>Abacus rules:</strong> There are <b>abacus lines</b> on the grid. For each abacus line, look at the lengths of segments of black cells encountered along the line. (Any positive amount of white cells separate consecutive black segments. This is reminiscent of <a href="https://en.wikipedia.org/wiki/Nonogram">Nonogram</a> clues.) All abacus lines on the puzzle must read exactly the same way. It's up to you to decide where to start reading each abacus line. See more information under <a href="logic.html#event-tga">the section for The Great Abacus</a>.</p>
+            <p><strong>&#x26A0; Prototype warning:</strong> The abacus rules were made when I was still trying out how abacus variant would work. As such, the rules are different from how I'm currently using abacus variants. Make sure to read these rules carefully instead of using what you know about abacus variants.</p>
+        </div>
+        <p style="font-size: 80%;">(The image is still PNG because Penpa has some bugs when exporting arcs into SVG.)</p>
+        <p>Abacus variant is particularly strong for Tile Paint, as it appears. That said, I'm not sure the puzzle is very fun; it's kind of bifurcation-heavy. But maybe I missed some more logical way!</p>
+        <p>I mostly chose the genres to have the TGE initials. I'm not sure why I didn't chose Tapa, though.</p>
+    </div>
+    <figure class="flex-right">
+        <a href="https://swaroopg92.github.io/penpa-edit/#m=solve&p=zVdtb5vKEv7uX4H4dI5KW9jl1VI/OG+VqjYnOU1vb2pFEXFITINNC7iNiNrf3mcWZg0Y9+oe6UpXfttnZnfmmdmZ9VJ+3cRFYjk2vV3bwi9eLkb0EaGvPiSn10VaZcnUuEizxDiL03Vl/DG7iReb8k9rtqmWeTE1Fss4r9LFdRo/GHNhO8FzRzy/eD177lxZWK8XFpssKV8YsywzYmXCyNJ1UhqrTQllEt8a1TIxyniVGKf5Or8v4pUSp+t7I10bZQ5FXqTJuoqrNF+/sP46ObHu4qxMrDeXnw+OHmbfj2f/ful9kvLD6d2zz0fnHz7ffvyXc26nLwv7NAvX786ODrJnr+tP75azb8lx4p+V+WKZwUdcf/r45jFbn4T3yzvn8M3yMLyL13b5NbyIvh2cv3o1mTsqU/bVZG46pmUKfBzz6mf9/ufcNK3wavJU/z19qq+n86sfVv1hOwy3w/fTJ3yfTp9M1zWnc9M1YZLM4Mu2SeJ3JJ7fm4OVjlp/yevn7S5h8qLIyxIzMXQ9UhHdXRVZ1JH0VQEb3FH5xAwqZbKvCloayuRApQyO0gjCvb7CVjViMNpPw7HFNh2DZY69n6Nj78+VY6tkNe2xo1M096yL9kbnODryXS6ijW9M56sYxv35KoZRf8KlvLiWGReLVhIMJdKWQ4lD3mRPQj5ET0Lb25sjnaEdVYnbOSjdE1XAQn1foCesWqrvI/Vtq29Pfb9Vc45R6qBsiQAkBfpAgRA7o0DoDUCE3CsQRZakjiKAgaViUsBxAUCs0TgDQIXUWAu7IIAfbF3DQAIg+gY44MbTPEwLkIUG4CD1eBqBoKUj/GgAQg4uJNMtUQwQDzuNwk5wHiKlw0EBFwy8NgRBJ7jLDEJKFZt2AbZrAFzWCDDQQJIBZuCCAe1hA8ipZgA6PaBzQNPomGkAwqbTo4kUpn3m5lPe2HQAPz2gc03TfDbtUx2w6YAyyumNYDpi0wCSer7ZU7kFIqSi0LkG67ANATWAOmhNY2BJybWDhKjKbjTBAFA/N36oqhhIFBLnTSKJfeDxNBfcuEIktgSCFggUH7WuBqJLlIEqcofXODDQA4LjEYhHsB8B1lwhGHT9kGmdA2gEs8ZFAQJ2isRHnHgqWAbKj6vzBm494DE3ipQrUaVKMgNJOWANakfSn5JOL53VTVWhzXQhEXC5XCQVrAaoHV29pJEagLXkooBTCDprmI7qBd5t1SVcFAJbAgEDMBDsFDmAoAM4B6o1PXbqgY6vi5wqUR81oBNxkSPXSH5nFwTXtUBCpK43VIjHSfQovZxrj0qM18Cp5JMCg84u4HjaViJOsW2NorclNzoGluR2xgBAFxLWaID0bnfOwRpOL7YQ8ejqpeNWdz2SqDvYx/7o3naReF/vD50uygD+HD6qv4hD9e2qb1/9dQR02ZpM5jiK6L+7+/L/vyS4TOLeaJZ5dl1uirt4kVwnj/GiMqfNvbarMadVsWlF683qJil6s7I8/0L36REDrOoJ0/t1XiSjKhImt/f7TJFqxNRNXtwOOH2Ps6wfinr26IkWabHI+qKqSHs4Lor8e0+yiqtlT3ATV3hOKZfpl74lPCz0CVRxn2L8EA+8rbbp+DExH031wS0G1Up3/Ghaz6z6NS7mnacAqz7HJf/dtL6kO37zPEBXGDVJYHjcDnEtQtnSBJIeNlIHtzY8FDRjDC8x3F7i6rPpvL6wTPJyoJbS0Fzl30CzYUF4ka9uEMjc7KSi0ZSb2/xh086le9lqk+F5Lc9ypILsqZvZrAng/UgAchsADRv+NBrhT2Ep/mpbr9/+D0KIxkNoNsv+rx7Duo9U/+x2+h+Poce2v/PiNy2+VQ7FI50O6W+avaMdk+/p6452KN9pYiK728eQjrQypMNuhmi3oSHc6WnI9rQ1WR12NrEaNje52ulvctVt8fnV5Bc=&a=VY7LDcUwCAR78TmH2HwMtVjpv428nZyeFI0ILIPPGfOe4/pxQYMbFmxxBkzIdDJdN8SwMBgdo2NfB6c5xOMfsTk2x+bcCuqgTmwpD0vssMIG49QtIqlLW7mtXGlaypVkrd9WpPWWjvFc5+97Xg==">
+            <img src="logic/tilepaintabacus-2017-12-tga-1.png" alt="(Penpa link)"></a>
+    </figure>
+    </div></section>
+
+
+
+    <section><h3 id="tilepaintabacuswall-2017-12-tga-2" class="checkable"><span class="puzzle-id">[2017-12-TGA-2]</span> Tile Paint (Abacus (Prototype), Wall)</h3>
+    <p class="subtitle">Part of <a href="logic.html#event-tga">The Great Abacus</a>.</p>
+    <div class="flex-area">
+    <div class="flex-main">
+        <div class="notecard rules">
+            <p><a href="logic-t.html#tilepaint">Tile Paint</a> rules. In addition...</p>
+            <p><strong>Wall variant rules:</strong> Black cells form a "wall": black cells must form an orthogonally contiguous area, and no 2&times;2 square is entirely black.</p>
+            <p><strong>Abacus rules:</strong> There are <b>abacus lines</b> on the grid. For each abacus line, look at the lengths of segments of black cells encountered along the line. (Any positive amount of white cells separate consecutive black segments. This is reminiscent of <a href="https://en.wikipedia.org/wiki/Nonogram">Nonogram</a> clues.) All abacus lines on the puzzle must read exactly the same way. It's up to you to decide where to start reading each abacus line. See more information under <a href="logic.html#event-tga">the section for The Great Abacus</a>.</p>
+            <p><strong>&#x26A0; Prototype warning:</strong> The abacus rules were made when I was still trying out how abacus variant would work. As such, the rules are different from how I'm currently using abacus variants. Make sure to read these rules carefully instead of using what you know about abacus variants.</p>
+        </div>
+        <p style="font-size: 80%;">(The image is still PNG because Penpa has some bugs when exporting arcs into SVG.)</p>
+        <p>More Tile Paint, more... bifurcation? Well, the Wall variant helps, but the pattern of the regions is exceptionally awful for walls.</p>
+    </div>
+    <figure class="flex-right">
+        <a href="https://swaroopg92.github.io/penpa-edit/#m=solve&p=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&a=VY1BDgQhCAT/4tmDKCC+xcz/vzHbNadNTIXY1XBvs2Gt/zjhgg4DJtzwiMaPlTjpTlprQExng7PB8Z1u4AStZM5v5npqDyU6aKEEFTMVbClbUykoBaW7pSNHjRPt6ffvPS8=">
+            <img src="logic/tilepaintabacuswall-2017-12-tga-2.png" alt="(Penpa link)"></a>
+    </figure>
+    </div></section>
+
+</section>
+
+
+
+<!-------------------------------- TRIO CUT -------------------------------->
+
+<section><h2 id="triocut">Trio Cut</h2>
+    <div class="notecard rules">
+        <p>Shade some cells black, forming islands of orthogonally contiguous black cells. Each black island must have exactly three cells. If two black cells are orthogonally adjacent, there must be a thick border between them. (In other words, each trimino is cut into three separate cells.) Each region (outlined by thick borders) must have exactly three black cells.</p>
+    </div>
+    <div class="notecard callout"><ul>
+        <li><a href="logic-t.html#triocut-2018-05-24hpc-12"><span class="puzzle-id">[2018-05-24HPC-12]</span></a></li>
+    </ul></div>
+
+
+
+    <section><h3 id="triocut-2018-05-24hpc-12" class="checkable"><span class="puzzle-id">[2018-05-24HPC-12]</span> Trio Cut</h3>
+    <p class="subtitle">Part of <a href="logic.html#event-2018-24hpc">18th 24-Hour Puzzle Championship</a>.</p>
+    <div class="flex-area">
+    <div class="flex-main">
+        <div class="notecard rules">
+            <p>Standard <a href="logic-t.html#triocut">Trio Cut</a> rules.</p>
+        </div>
+        <p>I didn't know this genre was <em>not</em> supported on Puzzlink until today; it sounded like a "classic" genre that Puzzlink would have. And this is also not the kind of genre I would normally even think about, so I have no idea why I ended up writing this puzzle. I'm guessing we brainstormed several ideas, including genres that were related to the digit 3, for anyone to pick up and write a puzzle for.</p>
+    </div>
+    <figure class="flex-right">
+        <a href="https://swaroopg92.github.io/penpa-edit/#m=solve&p=1VZbb5xGFH7fX4F46UNIw8xwl/Lga6oodu3aqZusLAuz2EuMIQE2cbGS357vAGcW1pv0oVKlandnz3dm5twucOpPq7hKLWHT17Et/OPjgKKfDLzuR3z6nGdNnkbGeZWVxt6qsXZWzbKsIiNZxmWTJVdZfGfMpS2C57b7XDq/new9F/LSss6W8SI1miq7z4oyrY1mGTfGoix+aYx6Cf1GbNTZIv3VOIiTJZ8zstpIVo1x/TfOp0aV3mZlYVyX1SKtaiMrmhL8Kk2NJM3zerg7nErKoomzgjTRies8Tu6Gc9bvh4fWTZzXqfX63Yfd/budLwc7f71w3yv19vjm2Yf907cfFhd/ilM7e1HZx3lQHJ3s7+bPXrXvj5Y7n9OD1Dupy2SZp/Eibt9fvH7Ii8Pgdnkj9l4v94KbuLDrT8F5+Hn39OXL2XwI3eVsbgrTMiV+wrz81p59m5umFVzOHts/osf2KppffrXat2syWJNn0SPW424V3fquWw+7VXbrOY5arerW/W61u9Xt1jfdmYPo0ZQSKXVsM5IC1lCOHcFAAEgG0pKuNwDXHQMHwB0BLxiAFwCEDEJL+qzHp1pyBhCoMYCeQI1AyHpCGBr6DHwA1hNCT8h6AtimgQ8XAm0b7vjaOSh1WZqEbQ4rlZAmWYDEHcl6KFSS7wiIlixaQqniOwrSXJbmQo/HdzxIC9iCAAJCFhC6lrIHASAsJQcBICylBgEgLOUOAkAADPkBAcB3oFS5Q0RBAAx6QAAMEQUBwKIRHeUOnoIAYHNcmOMNmQMBwBY4uKOBglKHpQncUWyODaWCoxPCapvd9imNHBAPofI5VA6C6HEQFcLr6JQgbkoHHoUkWQCUgsEAadRKBfQITqNAGoVOI0QLLjGB6hUsWsAcwWUpUImCzaHUC24Mn6qXpQWUYNYTwIJAlyUCYuuAIFlrQAHhNBJgC0AAcLJgtWKrQSC8OvBIiQYoZTBGgOsaBAAXhYOicFiPAz0O61GwTQMEEQy2DXd0EEMotTk6PrWm7m1E1OeI+oior7NNCdYRBdDNRF3CBUu9MOl6JdgfvJOUYE+RBcVZAAHAnkK0YtEKTTsC8FSycwS4aZUiT8dAdxYeAYqfiSAAeAfPxHV4UTujzMECXTv0RArYH7w9lc3+2BRELZo6eBx4Xb0e6k0HkYDHxeehLHWXoE8R4hHgppUO8jMB3KcSTTsFiq2mztKA+odLDATusDmoHejiHbqjj9G7hAWg3iQ/XUDAUN0/9MDv3MYb6aJ7L+11q9OtXve+8unFN5vNIZPmkenH/f/x8PrHm96sy/yqXlU3cZJepQ9x0phRP4mMd8yoqVYDq1jdX6fV5FRelh/zrNgmgLcmzOy2KKt06xYx08Xtj0TR1hZR/QQ22fgS5/nUlW6snLCSrEryKQuD3gTHVVV+mXDu42Y5YVzHDUbQepl9nEpKi41YNvHUxPgu3tCGGZPN+TozH8zuN1dIl6KpLIzaU6t9FU3mNqs9xVh2FLUHNJXRBCe66ao7hEkXI1ZPEvuiO0DcvZ4rbNDHAw3yHcg+LFdves5JNG/PLZMU7Xa3iTTvy8+wtDeEcFLeX8OXuTmKRr9Trxbl3Wo4C4Hm/SrHYF7mJaLRm4se2+l9OGMfgrUPau0Dkb0LRG1xgTz71y50idpifLjd+D5T9n88Nf/jk+phaO6y+kl/rzc32VvaHNyfdPpodxv/B0092t3kP+lgMvZpE4O7pY/B3WxlsJ52M5hPGhq8H/Q0Sd1sa7Jqs7NJ1ZPmJlXj/p5fzr4D&a=VY3BDcQgDAR74Z1HiMGGWqL030ZuJq+T0Ghtdtf33fp5tuPHISfs6v7pgtclA0aXbkJP6Bn+DrPj22w41emVNJs4rTEfCRYgYMPgw/zkkGnD6YilUEVVcaEoWPgW40ZtfHu257j/3vMC">
+            <img src="logic/triocut-2018-05-24hpc-12.svg" alt="(Penpa link)"></a>
+    </figure>
+    </div></section>
+
+</section>
+
+
+
+<!-------------------------------- TRIPLETS -------------------------------->
+
+<section><h2 id="triplets">Triplets</h2>
+    <div class="notecard rules">
+        <p>Place each word in a cell; each word is used exactly once. Two orthogonally adjacent cells must contain words that match letters in all but one position.</p>
+    </div>
+    <p>This genre was invented by Palmer Mebane. There was <a href="https://www.gmpuzzles.com/blog/2019/06/triplets-by-palmer-mebane/">a puzzle posted on Grandmaster Puzzles</a>, but I know of its even earlier origin, in <a href="https://files.usamts.org/Problems_29_1.pdf">USAMTS Year 2017&ndash;2018 Round 1</a>. It used the digits 1, 2, 3, but no reason those had to be the symbols. Strictly speaking, the rules also allow for words with only 2 positions, or with 4 or more positions, but I think 3 seems to be a sweet spot.</p>
+    <div class="notecard callout"><ul>
+        <li><a href="logic-t.html#triplets-2024-04-24hpc13-07"><span class="puzzle-id">[2024-04-24HPC13-07]</span></a></li>
+    </ul></div>
+
+
+
+    <section><h3 id="triplets-2024-04-24hpc13-07" class="checkable"><span class="puzzle-id">[2024-04-24HPC13-07]</span> Triplets</h3>
+    <p class="subtitle">Part of <a href="logic.html#event-2024-24hpc">21st 24-Hour Puzzle Championship</a>.</p>
+    <div class="flex-area">
+    <div class="flex-main">
+        <div class="notecard rules">
+            <p>Standard <a href="logic-t.html#triplets">Triplets</a> rules.</p>
+        </div>
+        <p>In the Greek round, every puzzle is themed after a Greek letter. The theme is meant to appear in the puzzle itself; it's not necessary for the theme to appear in the genre. Eta, though, isn't really used much anywhere, so I had to look deeper, probably away from the Greek letter itself. I then realized that E, T, A are three of the most common English letters. One fun peculiarity is that ATE, EAT, TEA are all common English words. ETA itself is a word, obviously. What genre could make use of it?</p>
+        <p>Three-letter words, each letter has three possibilities. I remembered a genre by Palmer Mebane: Triplets. In the original, it had 3-digit numbers made of the digits 1, 2, 3, but there's no reason the symbols had to be those. I adapted it to use the symbols A, E, T. Then I could give ATE, EAT, TEA, and of course ETA itself as givens in the puzzle. I also realized TEE was also a common English word, and having five givens really helped.</p>
+        <p>The genre itself was... "cursed", in a way. I tried constructing a puzzle, and it was frightening how the possibility space initially looked really open, only to suddenly close shut into zero solutions. I think this might be true for genres where you have to place each thing once on the entire grid in general, because it means things you put on the grid can affect very distant places.</p>
+        <p>I ended up with a really difficult puzzle that required a lot of some high-level analysis, but I'm immensely proud of the puzzle and fought to keep it in. The grid also managed to be shaped like an eta (&eta;).</p>
+    </div>
+    <figure class="flex-right">
+        <a href="https://swaroopg92.github.io/penpa-edit/#m=solve&p=tVXfT+M4EH7vXxH5dc2unbRpEmkfCoQ9oaUHd+E4iKrKbQMNuDGbH8AF7f7tOx7D1mnLru6kUxV3/NmemW88M66+NKLMKGc0pD6jjHL4+SD5DD7Px0/j+pfktcwiJynze5nVFR019VKVkTNfClXn82ku7pzUZW5/j/X33P5vpwfc22PDCaWnUswzJxPzpfOoyoWTF45w5pmU753kUTmqBEU3qhBS/uOIxS1sLmpcr5xVU9XOStRwFIzWWVnhaSmdWVM7qsice1Xlda6K9/T3oyN6LWSV0ePL2/3Du9FjPPr7w+DK887H1+9uD8/ObxcXf/Ezln8o2VgGxcnp4b5896m9OlmOHrI4808rNV/KTCxEe3Vx/CSLo+Bmec0PjpcHwbUoWPUlSMKH/bOPH3upCUp/0ksJJ5S48HEy+daOv6XEJ9Sd9J7bP6Lndhqlk6+0PV+LwVr8M3qGcRw9E29IopSMRiMCVwAKJpR4gYFiCwoNlKyhPh6ME+vggOOu2IZcA1m6Bp6BLF3+ACFbl+8byDroG1cT6+Cwr6HEtjhEV2ObUMAMZOkK0NXYJhQa722LIboa2+pDtBjbhEL0PrYJcbatn7PtiHGGsY5to5wZBjZPzhFLbLPcRRuJzZS7GO/EpspdZJF0fPHQ507guIch79ow6ZF0uPWNLx0eAwxx0uFh0iFZ84CU45h4l5B4eMEuJTNRVtN92PJ6KxuYCdsmiP5vgVsqwdYRWnRxTCD7aevheIgjw3GA42fcE4Nvbt+nrk7wgEGF9YcwgXsykwAmEACcBDAJfkxC6oYQBpyEDCbAJmCg8gIVH+DYx9FHg0NdjL1eCtZ0A4R2qP/cV/FXgqcH3Qig5Eml5LRqymtoYtPsScxrEpmeZK90sKJZzbKSRHXZvCBSqXuZF7sUvC51wPymUGW2c0mD2eLmLVV6aYeqGXRp7ZK18Ag9t0sF344ONM/LuexCdZl35qIs1WMHgea+7AAzUcNDUy3z+64meBS6DtSi66K4ExvWVutwfO2RJ4Jfqu/L0+05jNoRbT9BcVgdnLZn0J9Ponas23NKMKchJ3GTC2JsxICBfIEbNHpgUK7RMcjwBOhzlyBatdGeRmmbUKLN7ONZLZKVegA/jRt6PlerGTDRR3/EwqxUzULdNS97dbGtGgmPr5IKYmGchbQevc3AWzPQoiGgpR0ENC9NwNzr9PP/QCHcTcHcFvtXT6jd1f5bv/lli3h6KXBV/qTG14ub8Guld9GfVLu1ugt/o7Ct1U18q4q1s9uFDOiOWgZ0s5wB2q5oALeKGrA36lpr3Sxt7dVmdWtTWwWuTdk1nk563wE=&a=Rc89DoUwDAPguzB74KdtwpihN8iGuP81sNMnPYnhE3ZdeJ4X/2c79hNz5gaqIX7q1JSOjhlLg70lR67edSJj6aIqbYYotYHIENgvdGeker8JvRk7LypwKRUNDqWOmxYVGS+uyIxQ5ERF7vwm4eYOO/qn9wM=">
+            <img src="logic/triplets-2024-04-24hpc13-07.svg" alt="(Penpa link)" style="width: 400px;"></a>
+    </figure>
+    </div></section>
+
+</section>
+
+
+
+<!-------------------------------- TURNAROUND -------------------------------->
+
+<section><h2 id="turnaround">Turnaround</h2>
+    <div class="notecard rules">
+        <p>Draw a loop traveling orthogonally on cells. The loop must visit all numbers. Each number indicates how many turns the loop makes among the three cells: the number itself, and the cells immediately before and after it in the loop.</p>
+        <p><strong>Example:</strong> Below is an example puzzle and its unique solution (ignore the gray circles). The gray circles mark the turns of the loop, so you can more easily verify that each clue has the correct count.</p>
+        <figure class="bg-white">
+            <img style="width: min(500px, 100%);" src="logic/example-turnaround.svg" alt="Turnaround example puzzle and solution">
+        </figure>
+    </div>
+    <div class="notecard callout"><ul>
+        <li><a href="logic-t.html#turnaround-2023-12-02"><span class="puzzle-id">[2023-12-02]</span></a></li>
+        <li><a href="logic-t.html#turnaround-2025-05-serbia-15"><span class="puzzle-id">[2025-05-Serbia-15]</span></a></li>
+        <li><a href="logic-t.html#turnaround-2025-05-serbia-16"><span class="puzzle-id">[2025-05-Serbia-16]</span></a></li>
+        <li>Other variants<ul>
+            <li><a href="logic-t.html#turnaroundabacus-2024-06-12"><span class="puzzle-id">[2024-06-12]</span></a> Abacus Circles</li>
+        </ul></li>
+    </ul></div>
+
+
+
+    <section><h3 id="turnaround-2023-12-02" class="checkable"><span class="puzzle-id">[2023-12-02]</span> Turnaround</h3>
+    <div class="flex-area">
+    <div class="flex-main">
+        <div class="notecard rules">
+            <p>Standard <a href="logic-t.html#turnaround">Turnaround</a> rules.</p>
+            <p><strong>Puzzle note:</strong> Ignore the shading; it's for theme only.</p>
+        </div>
+        <p>In December 2023, I was thinking up of new genres. At this time, I had started to publicize <a href="logic-c.html#contact">Contact</a>, and invented <a href="logic-r.html#rampage">Rampage</a> just a few days ago. Both of them were region division puzzles, so I tried thinking of other things. I came up with the idea of loops. Personally, I find the rules for loops a bit inelegant; it takes some time to explain the loop can only travel orthogonally, cannot cross, and so on. (Although it's easier than explaining the rules for a wall like Nurikabe and Tapa.) So I looked for something particularly simple to complement this.</p>
+        <p>I then thought of Masyu, and how its clues depended on turns on the cell with the clue, as well as cells immediately before and after it. What if I made a different clue type for it? Counting turns was the most straightforward, and the genre came out that way.</p>
+        <p>The genre seems to have a lot of freedom. (Contact and Rampage tend to wow people by how few clues are being used, but that does mean it's pretty hard to set puzzles, given a clue has far-reaching effects.) For this puzzle, I went for a theme of today's date, in addition to my usual schtick of symmetric clue placements.</p>
+    </div>
+    <figure class="flex-right">
+        <a href="https://swaroopg92.github.io/penpa-edit/#m=solve&p=1VVtT+M4EP7eX4H8db3aOGlLGml1Km8roaUHd+U4iKrKpCkNpPFuXqAKWn77zowDjZ2yug+nk05pxuPHT2fGk/hJ8b2SecyFg7++w2GEqw8e3q4/pBtxvKZJmcbB3rTKM5mrKlvwcVWuVB7sRSupyiSaJ/JhL3Qd1/so3I+OO+Oc/35ywpcyLWJ+en1/cPQwfjoe//1pcON5l5Plh/uji8v7xdVf4sJJPuXOJPWzs/Ojg/TDl/rmbDV+jI/j4XmholUay4Wsb65ON2l24t+tluLwdHXoL2XmFN/96ejx4OLz517YlDrrhUwwzly4BZu9sEitbxP2ErI0yeIN496s91z/ETzX8yCc/eD15db1t+6fwTMbOizwOBsKPbh68GgQnp4K73Xeb8YBjBBgAgGQQ9UIqoUzJIdY2hswtBn7FmNg/wWrMgGoL2ROC6C0bQbF8FqAnWXfrtSnwlqMETFaMUZ2YcKxKcKxEwtnZCNuh+P6duROI6ntFgcegNEGehQmp293Rgw6uQZUYRvR/Wxn1w1948DjFsEz2GuyJ2RdslN4nXjtkT0i65AdkP1KnGOyV2QPyfbJDomzjy9krxd6+oSa1+D/h8EBhRPICpXOiypfyiiexxsZlSzQWtFeMbCsWt/GuQGlSn3DY70jwusSC8q8arDkLlN5vF2x6PHi7r1IuGSAOtStyhdWSU8yTc2tkNAaUJTkUWpCZZ4Yc5nn6slA1rJcGcCtLEGUi1XyzYwUZ1YvS2mWKB+klW29bcePHtswukMP9HSEajkK6jGvv+hD8KqsvL4AuTwL6gmqZchQWfGNJhLoP7zWb+4VraN32JwkB/xJ44N7Da7uyvyrRs6DsJ5yhnkO6N/osrV6hEJ1HTjX4g5AI+4EFtVCPVSvZxb/VaXwiVKpgj5gKIEndkzVNxF2bAFd3AKe8u0eEN2xByT8W3uAFOYWRru3oJ+U8w+/Zs0nSav2bx3VNpAuhzSxjWjVNhBS0jbynv62OVp/DaSTS+uvgZjZ/wP93TSSpfJfqNZ20YZ3aBegv5Cv1uou/B2paq3aeEeXsNiuNAG6Q50AtQUKoK5GAdiRKcDeUSqMaosVVmXrFabqSBamaqtWOOv9BA==&a=RZPbqQQxDEN72e98TJ6PWobtv417dC2zMCDhxMfyQN73W95PfWqpTyv1U/BoXfad+vj5uu0n9byDtsf+UL8/38ysMCo96Rtn/55azhK7Zh2t5kg7s+U1pzuP2C3raHc2sYfndt1nt/TDvar1vIMmX+zhDJ1s3dnkh/OolrM0Z7hXOrMujveVTveKvTxXvOn/Jl3OJsZ0Bmn2qm95ltT3Wcsb4rwfBW+HjNiBFf3ncCNyUvC2LOWdcE5Fofv0lBk8Bjgb2BX3gK1IAMzbgXA+GmekRlbMALF97yYFt+MesB3/Dpg3Rnb0gl0+nWXHvwF7IgHYE/sC25EAOZEZ7IkOYNu1U25kAXZj2nmSh7tBAXsigUQPRvYk8LKFXwr2xrFET0W2JRzedU2vSO28wd/3/QM=">
+            <img src="logic/turnaround-2023-12-02.svg" alt="(Penpa link)"></a>
+        <figcaption><a href="https://pzprxs.vercel.app/p?turnaround/10/10/h12h12q2h2023i21o2k32j33k3o32i1202h2q22h12h">(pzprxs)</a></figcaption>
+    </figure>
+    </div></section>
+
+
+
+    <section><h3 id="turnaround-2025-05-serbia-15" class="checkable"><span class="puzzle-id">[2025-05-Serbia-15]</span> Turnaround</h3>
+    <p class="subtitle">Part of <a href="logic.html#event-2025-serbia">Serbian Puzzle Championship 2024</a>.</p>
+    <div class="flex-area">
+    <div class="flex-main">
+        <div class="notecard rules">
+            <p>Standard <a href="logic-t.html#turnaround">Turnaround</a> rules.</p>
+        </div>
+        <p>I suspect Turnaround has similarities with Masyu, in that there are patterns you can learn. This puzzle focuses entirely on the number 2, and you'll pick up a few patterns made of 2's that exist in this genre.</p>
+    </div>
+    <figure class="flex-right">
+        <a href="https://swaroopg92.github.io/penpa-edit/#m=solve&p=vVRRT+pKEH7vrzD76prTbSlCk/tQETx6FFEhXGkIWUqBast6ty1yS/S3O7vlnNKlmtzcxGx2Mv1md3ZmOt/E/6SU+7gBy9KxjgmsGmhiG3pTboGL1Q+S0LeP+ilfUc7S1Qw7abJk3D7ylpQlgTcJ6PORa+iGdaJbJw8+nwb0hFhjjPFtp4PnNIx9fPW4vG4x5/Xc+XvdSEYjcqGnl/rwqfN0fB/9ugxMTjrdRu+mdxMYC+dn6+yu3j6u99J4kPjru4icPQ1G/XlvuGga/7a7o1o2utWtq9H8x9oZ/KW5u2DHmosIwsiATdD4HXksmgbo3UVhsPI3CJtjbZvd29tsYrvjN5wNCrVRqA/2FmTX3iKjjmxXuCPSIXg+VQBTV4CaoQKmAljqFUu9YqnPWuqzddVp3VKBhgKc1lRAddogKqDGQXQ1VELUS4QcnikHB8UlssSPUnakNKTswx/AmSnluZS6lJaU1/JMW8qhlC0pa1LW5ZlT8Q81zTXqsq2LZX3vN/QiNBuKWTiJUz6nnj/xN9RLkJ0zYt9SwlZpNPV5CQoZexEdXOHhtwnZCU93WLBYMe4XFuW4P1t85kmYSmDuasr4TAnplYZhORU5U0qQF3AvLEMJD0rflHP2WkIimixLwJQmMIHiZfBS9uSvlFomtBwifabKa1FRjjcNbZDcrimmnxgMTTtzcHYBrbo3RHB2B5Phxs66YjC4CJpYdqI8ZIDaLtShtAutlYNEB72700F9BDWvyuQ6R3q2m/UxEu+cydtCRRFbQ6B5HOI7n2MA7BUjt8TpjD2nu7PgEEVpCEOZhQyKkUcL1HBkCjs3FXmYRR5CzfMQWkUeIr3/ncefeaxk0KzOIP9b+n8a3t8wZTY7gjP+BccLowpXMB3QL8i+Z63CPyH2nlXFD1gsgj0kMqAVXAZUpTNAh4wG8IDUgH3Ca+FVpbaISmW3eOqA4OKpfY67Y+0D&a=RZLRDcMwCER3yfd9hGCwPUvU/dfooaOuVIknyjtsOe/7wXvZbbD7gV0Qmzezd/+Y1aKZ1abYar7dqj+3Zi2bWXv+STyHfIkmnqaFcYs2/NDgDhIbQ5vc4IeGNrLhTY6hk3KBb9FGKIULQi5jQwZjY4gcIZcRoZMGDbmklMuIdim2EXmMROpGHJ9KTkcemjLYyKbAlEtx6eYUe45/TeWxTN2IZetUHF9Nhq1TrcRSHmnLZWM1cYdSWLa2sXReRdQTFy5sDVapt774xfx/ny8=">
+            <img src="logic/turnaround-2025-05-serbia-15.svg" alt="(Penpa link)"></a>
+        <figcaption><a href="https://pzprxs.vercel.app/p?turnaround/8/8/22h2m22h2g2i22g2g2h2g2h2i22q2j22h2h">(pzprxs)</a></figcaption>
+    </figure>
+    </div></section>
+
+
+
+    <section><h3 id="turnaround-2025-05-serbia-16" class="checkable"><span class="puzzle-id">[2025-05-Serbia-16]</span> Turnaround</h3>
+    <p class="subtitle">Part of <a href="logic.html#event-2025-serbia">Serbian Puzzle Championship 2024</a>.</p>
+    <div class="flex-area">
+    <div class="flex-main">
+        <div class="notecard rules">
+            <p>Standard <a href="logic-t.html#turnaround">Turnaround</a> rules.</p>
+        </div>
+        <p>There are lots of patterns you'll have to figure out and apply here.</p>
+        <p>I forgot how I wrote this puzzle, and when I solved it again, I ended up having to bifurcate near the end. That's a blemish, but for this beautiful aesthetic theme and solid logic elsewhere, I think it's acceptable.</p>
+    </div>
+    <figure class="flex-right">
+        <a href="https://swaroopg92.github.io/penpa-edit/#m=solve&p=1VXvT+JMEP7OX2H2q2ve3f4SmtwHRPD0FFEhnDSEFChQLay3tMiV6N/u7hRtd0GTy5tccikdps/Mzs6z3We7/JX4PMCUyJ9FsPgXlyU8eRtlB26Jy6sdxlHgHrQTvvA5SxZjXE3iGePuwWjmszgcDUL/8cAziGEfEfvoLuDD0D+iTh9jfN1o4IkfLQN8cT+7rLHq82n156oc93r0jCTnpPvQeDi8nf84D01OG81y66p1FRrT6vfayY1TP3RaybITB6ubOT156PTak1Z3WjF+15s9K+1dE/uiN/lvVe18K3nbZvslD1GEkSFuivqvaMTmwxC9eigKF8EaYbNf2qS37iYduF7/Baed3C3n7p27EbbpbpBlI9eT5SgUxMhyJCDm+ADKekZFAmYO2FTLsA0dgCEFwCFaDQeGFKZ1TH2I3qkDnRZqlI+1GmW99QoULWRULK0GJToZSnQ2lOgTUaLPRA2gXMwxgbOC7FQ2ocFiPybQVhD9DVFLXytqAS8F0VeLWsBCydFfE7XVnsWmobB17sE2wBpg22Jn4dQEewqWgLXBXkJOHWwXbA2sBdaBnGO5N0slz8zkql72v4cJrQoxoiWLBsuET/xRMAjW/ihGbnZiFCMKtkjmw4ArUMTYk1T4ngrvIeTGPNli4XTBeJBHtPRgPP2skgwpYFZqyPhYa+nZjyKVCpy6CjQK+ShSoZiHyrPPOXtWkLkfzxRg6MfihF7Owie1UrDQ1jL21Rb9R1+bbZ4vx0sJrRHcnim/DvLgrLhpFadn2ZZ/P2RxeiNOzis3bcqD00NCDLCjIckQbj13uxCXXm2rGyL85tYX7r1ws1UZXGZIy/XSNkZynhMYLV00ZyvRaNaHfM7OeQEUFiOLLJMxe0zeZSqHJpH4aLGIicXIuhUSqwKFbZk9PMych3QzHtLbw0PS+988Pr5XGoPKfgbZ2yJ/9HH7C6fVeitwxr/QeB7U4T1KF+gXYi9E9+GfCLsQ1fEdFctmd4Us0D1aFqguZwHtKlqAO6IW2Ce6llV1acuudHXLqXYELqcqatzrl94A&a=RZPbqcYwDIN36bMfmuY+S/n3X+N8qhUOFCScWJdC3vcX71XuO8pdolwBf6KUYd7gy7xz58zhZZszu6c5eJ/7nD81ufSK7wirvaRd8fu47pNDXFjx/jjnR0e8OsPD7uMM4s06mlXrCI+XfKp1hM155FPp83GwWVM+3TrSbt4VNmcTdvdt2nU28W4dzcbRwbOd+8rsO/IZ1pTe2dXecH7hcEfhcB6hd6nrtjBnZKA0Yi3cE+YUDJyBujX/CMy9GfTUQ8w9EXNLwP8QsB5i3mWxZ1qgZ1Zg5AZi06c7/HdgM+8xmJmeou4Jm+nLwH2Bmb6jx/Bpj5mNGKxUxnRlD0xX3sNqZRasZv4XYOUuVjt35zwesG2VHTtTYWBlyeoZieoVeMqqHlRSi0tZL0u0xM5jwJqbIz8i6M5oAr2oi/f6//3+AA==">
+            <img src="logic/turnaround-2025-05-serbia-16.svg" alt="(Penpa link)"></a>
+        <figcaption><a href="https://pzprxs.vercel.app/p?turnaround/10/10/q21g23g22h23g12g23r12j13h22j12r11g23g31h22g32g21q">(pzprxs)</a></figcaption>
+    </figure>
+    </div></section>
+
+
+
+    <section><h3 id="turnaroundabacus-2024-06-12" class="checkable"><span class="puzzle-id">[2024-06-12]</span> Turnaround (Abacus Circles)</h3>
+    <div class="flex-area">
+    <div class="flex-main">
+        <div class="notecard rules">
+            <p><strong>Variant rules:</strong> <a href="logic-t.html#turnaround">Turnaround</a> rules. In addition, there are <b>abacus circles</b> (thermometer shapes forming loops) on the grid. Every time the loop visits an abacus circle, note the number of cells visited contiguously along the abacus circle before the loop leaves it. All abacus circles must read the same way, starting from somewhere on the circle and reading in one of the two directions.</p>
+            <details><summary>Click for an example</summary>
+                <p>The following example shows a loop on two abacus circles. Each abacus circle reads 1-2-2-3 (the left one clockwise, the right one counterclockwise). Note that what matters is the order along the abacus circles, not the order along the loop.</p>
+                <figure class="bg-white">
+                    <img style="width: min(400px, 100%);" src="logic/example-abacuscircles.svg" alt="Abacus Circles variant example">
+                </figure>
+            </details>
+        </div>
+        <p>Puzzlers Club has a series of events called "Logic Showcase", where people are invited to write a logic puzzle based on a particular prompt, then the puzzles are published and people vote for their favorites.</p>
+        <p>I have just run Logic Showcase 61, where the prompt was "a genre I invented". I received quite a lot of entries and compiled them on <a href="ls61.html">a special webpage</a>. But I didn't want to miss out on the fun; I decided to also write one entry myself and presented it along with the others.</p>
+        <p>This is that entry. It combines Turnaround, a genre I invented (which I think has great potential), with the Abacus variant, a variant <a href="logic.html#event-tga">I implemented</a> after an idea from TheGreatEscaper. Be warned, I think it's very tough.</p>
+        <details class="notecard callout"><summary>My design notes for the puzzle</summary>
+            <p>The idea for the puzzle was driven by the circles with a number inside. I actually didn't start with circles; I wanted to put usual abacus lines instead. However, the number of cases ended up being quite a lot. For example, a 3 inside a closed circle will guarantee two segments of length 2+ in the circle; with a line, one of those segments might be split into two 1's. I did try to stick with the abacus lines for a while, but I couldn't manage the cases and I reduced it down to circles.</p>
+            <p>At first, I also wanted a fully antisymmetric layout of clues, where each pair of rotationally symmetric clues summed up to 3. This broke down quickly because 0's were way too telling, but I couldn't drive the solve with just 1's and 2's. I did, however, explored the abacus circles with 1 and 2 inside them having nearby 1 and 2, and both of them are present in the actual puzzle.</p>
+            <p>I also started with a 10&times;10. After several attempts at tweaking the circle with the 3, I realized it could interact with adjacent circles in a really big way, so I reduced the grid down to 9&times;9 to make them immediately interact.</p>
+            <p>I think one major problem I got was resolving the circle with the 0. Although a 0 by itself is telling, it cuts the grid off and makes the corner quite spacious, making it difficult to disambiguate. I'm incredibly glad I found the 3 near the corner to resolve quite a good chunk of the area, so that I didn't need too many clues (which would make the circle with the 3 crowded).</p>
+            <p>Ultimately, the puzzle ended up being way more difficult than I expected. But I think the solve path is unlike most logic puzzles, and I'm very proud of the puzzle.</p>
+        </details>
+    </div>
+    <figure class="flex-right">
+        <a href="https://swaroopg92.github.io/penpa-edit/#m=solve&p=zVVRb+I4EH7nV1iWTtrVertJSEKItA+UtitVW7a9pce1EUImGJLWxKyTAE3V/e07dqCQQFd3DyedjEfjb8bjGcffkP7IqWSkDcMxiEFMGI5h6OnZ6qdQNfpxxpmP+rlMqBR5MkHvOmMa5inqxjLkLH1POnkWCemjMKIii8NRTB9RYBmW/dFwP5rWkJC93TKHPSdoELGELZlEWcQQF2KBWJIxmSKaIFrGD3X8P6wuSkTGUCRWaE6TJxQyztPdvjSjTykSiUbKPWjMpkKCndFlnMxOUIfzatQUSUYnektK5wwl+XysTo/LMBoTcgL5vRvnGVqINI3H/GlrFwtAYkhKyBjyplkskvcn6DtjaP6EVmy8oDOGIAfE1nS+4OyEfLu4IFPKU0Yu7x5Ozx47q/PO35+c+2bztjf98HB2c/swGfxl3hjxJ2n0uJdcXZ+d8g9fivurqLNk58y9TkUYQUkTWtwPLtc8ufBm0dTsXkZdb0oTI/3h9dvL05vPnxvB5usNGwE2McEWTBMPf+JQzMcx/hlgHidsjUlz2Hgu/vSfi5EfDF9IcbtTvZ363X8G2fOfsW1iP8BNDM9FBSTY9hQA8beA4yrA2AGuoQDIYgt4OsY+YNeCeq0aYBr1Y0zTqvtY9YNMS8d5RaAGU1dyp+WFlpaWfSiUFE0tz7Q0tHS0/Kp9zrUcaNnV0tbS1T4tPwhsizgOcT3itkkLyNQitk3sJrGBA4HtEgdgi7SapGUT1yS2R2xwccHYtolptAjUABPIaFmwBna6pO2Qtq08PGKaygKelgPThXUTvAzSBkdvOHxpNAILvGoDfP9PCDxJeHM4FXyU5nJKQzYCjoQZ9kt27FsqWEnRCqT4rx7ykQhbE/YzmW+weJZAV9hZau5sMnsrkjJVwDLUWLeIimFFOa+WojttBSpbUAXKZFxZUynFqoLMaRZVgDHNoDOnUbyoRoJ+VE0go9UU6SOtnTbfXcdLA6+xngE8rrI/tP2iQ4ovJZW2vYQUN9Agrvyip/pDgIFkminaCd470OVVHWi70robPhqg9zY6qHeglrcy+loi135QtAhW55zq3UrFc7GERMs81LpsZwDsXUZpSfOJeMy39Fdbcw7/TYILuIwyW6BuR5ewCXOkjuauDqWWdSjtSB2qvON19P95Ha9tuVZB+3gF5dcy/lUP/6+7YPENOtF6Q3Ehf8PynbEOH+E6oL+h+571GP4GtfesdfyAxyrZQyoDeoTNgNYJDdAhpwE8oDVgbzBbRa2TW2VV57c66oDi6qh9lgfDxi8=&a=RZJRrsQgDAPv0m8+FgIUzlLt/a+xk9q8J1XyKIndROJ5vuW56udT6qeWehUYrd084W1ezBxGK57k1BbmRv0w2vC/TF67zXibvanN/01t+F9GY5gzx/ukhnMa/ZOfHOz3Mv3u/MwIz6Qeb86Gb0n1fFulqQp17UUh1EW6bosooY2grnwKXekYu+5Ahq7AODTXx3FAQztj7Cb+qw2QqRQiprpETHXHfbzQrf0Gjj+65aUwdQfiPMKWa7ss1YhYug3jbYqytCnjW/cy7rnVy9Jt0NblFLa2wrhcQ/J5gRtnviihEzch+bSE2+15IsnbOjkl39fFi/3/vj8=">
+            <img src="logic/turnaroundabacus-2024-06-12.svg" alt="(Penpa link)"></a>
+    </figure>
+    </div></section>
+
+</section>
+
+
+
+</body>
+
+</html>

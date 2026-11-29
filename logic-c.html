@@ -1,0 +1,364 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>My logic puzzles (C) - chaoticiak.github.io</title>
+    <meta charset="utf-8">
+    <meta name="viewport" content="initial-scale=1,width=device-width">
+    <meta property="og:title" content="My logic puzzles (C) - chaoticiak.github.io">
+    <meta property="og:description" content="Logic puzzles written by chaotic_iak / Ivan Koswara">
+    <link rel="icon" type="image/png" href="icon.png">
+    <link rel="stylesheet" type="text/css" href="style.css">
+    <link rel="stylesheet" type="text/css" href="subpage.css">
+    <link rel="stylesheet" type="text/css" href="style-logic.css">
+    <script src="script.js"></script>
+</head>
+
+<body>
+<header>
+    <h1 id="title">My logic puzzles (C)</h1>
+    <nav id="menu"><ul>
+        <li><a href="index.html">chaoticiak.github.io</a></li>
+        <li class="focus-start"><a href="logic.html">Back to logic archive</a></li>
+    </ul></nav>
+</header>
+
+<div id="changelog">
+<p><b>Page created <time datetime="2026-11-30">30 November 2026</time>.</b> Splitting logic archive.</p>
+</div>
+
+<div class="notecard accented">
+    <p>This page is part of <a href="logic.html">my logic archive</a>. Refer to the main page for instructions on navigating the archive, a listing of puzzle events featuring my puzzles, copyright information regarding my works, and so on.</p>
+</div>
+
+<section class="notecard callout"><h2 id="toc">Table of contents</h2>
+    <ul>
+        <li><a href="logic-c.html#castlewall">Castle Wall</a></li>
+        <li><a href="logic-c.html#cave">Cave</a></li>
+        <li><a href="logic-c.html#contact">Contact</a></li>
+        <li><a href="logic-c.html#context">Context</a></li>
+        <li><a href="logic-c.html#coral">Coral</a></li>
+        <li><a href="logic-c.html#crossthestreams">Cross the Streams</a></li>
+    </ul>
+</section>
+
+
+
+<!-------------------------------- CASTLE WALL -------------------------------->
+
+<section><h2 id="castlewall">Castle Wall</h2>
+    <div class="notecard rules">
+        <p>Draw a loop traveling orthogonally on non-clue cells. The loop may not touch or cross itself.</p>
+        <p>Clue cells are white, black, or gray, and optionally have a number and an arrow. (Areas of clue cells have a thick border around them; this helps distinguishing white clue cells from non-clue cells.) White clue cells must be inside the loop. Black clue cells must be outside the loop. Gray clue cells can be either. Each number indicates the total length of loop segments in the given direction. (Alternatively, it counts the number of gridlines crossed by the loop. Other clues do not block this line of sight.)</p>
+    </div>
+    <p>This genre was invented by Palmer Mebane. I can't believe neither of these clue types (total lengths and inside/outside) have been commonly used before; the total length clue, in particular, is often known as "Castle Wall" clue nowadays.</p>
+    <div class="notecard callout"><ul>
+        <li><a href="logic-c.html#castlewall-2020-12-ipc3-01"><span class="puzzle-id">[2020-12-IPC3-01]</span></a></li>
+    </ul></div>
+
+
+
+    <section><h3 id="castlewall-2020-12-ipc3-01" class="checkable"><span class="puzzle-id">[2020-12-IPC3-01]</span> Castle Wall</h3>
+    <p class="subtitle">Part of <a href="logic.html#event-2020-ipc">Indian Puzzle Championship 2020</a>.</p>
+    <div class="flex-area">
+    <div class="flex-main">
+        <div class="notecard rules">
+            <p>Standard <a href="logic-c.html#castlewall">Castle Wall</a> rules.</p>
+        </div>
+        <p>I'm guessing I wrote this because I was curious of a Castle Wall with entirely black clues. The resulting break-in is pretty funny. I think I was having trouble making the rest of the puzzle unique, though.</p>
+    </div>
+    <figure class="flex-right">
+        <a href="https://swaroopg92.github.io/penpa-edit/#m=solve&p=1VXdT+M4EH/vX4H8ukbnj6RNI91D6dI99qBb9kC9bRRFoQQaSMlemgCbCv72nbHd5qOFO2mfTmnsX34zng+7M179U4RZRDnDn8UozPBYgPAVTle9yONzEedJ5B4MwxXMB9MwSeigyBdp5h7MF2Gax/MgDu8PPMEEO+Ti8GQylIeM+5TSL6MRvQmTVUQ/f1ucDtPB08fB349OPpvxT6w4YdO70d2Hr8s/T2KZ8dHYmZxNzmJxO/hjeHTePf7QnRSryzx6PF/yo7vL2cXNZHrbFz+OxzOrnH1h9ufZzW+Pg8vfO56J1e94hBNKBLyc+K9kni6vYvLqkSR+iJ4JlX5nXX5112Xgev4LLS8r6FTwL3dNZJ+4FiVdpidLTb2umvqa5MzWM9e6XHIzG95GdbA3NvY8YgeSUBAJ4mvbHrECiHZLgR9IIWAVhT6Rqi1E/x5h9YUqFo+IANLfchhXa6mKEfVqHlS8bQ5jx+C2HOTB3TWM39Q4UqNQ4wVsGy2lGj+qkanRVuOp0jnGPZA9KqVDXEEBO1TaQmFhcSpsCAKxbQMG54oXNQw6ltG3e1T0IBHEPeAds9aBtY7RV//insHgl2l9mKnkWl9yq8KMAYbtN2vh29iHGDY2bQf81mKwdS7CwphhsxXfpwJPVvEQwxaDjqXtSC7Al6ywMLwAv0LHDPIaBl5qOzADNrlw3M8NBh1u8hVQxdLkIi3AmCMcwlQdxVCNlhq76oh6+L/vdDywjZ2g+dj/Pw76ABQ6WaVJsCqym3AeBdFzOM+Jq7tRXdLgHorlVZQ1qCRNv2P32GNhIyJunhWGi28f0iyqJC316Pr2LUsoapDa1FWaXbdCeoIe3ExFNfQGNY+zedKk8ixufIdZlj41mGWYLxrEVZhD018t4u9NS9FDay/zsBlieB+2vC2r7XjpkGeiXk9Sgce1LvtuOaDlJ+xXVQOn5Tl05TO3HGNT9gj0IuhNyyKBSydNUnCJHFw10GTUQgHwuIJTJUc01CRngMfY7JQp6GUe0TsVnGpDE9crLyhB30dqNUKyTB8heB0bfut7BYjaBsHlApkW1+l9YVQ5Ns2BysCs2KQBnt5LAyxt0kCo00DUTsPk+ctpbK/HVgZ9/0UfFvuP96a+7X79rvjXZvVs6jvN3inxStim9xQ6sO/Uek26j3+jrmvSNr9TxBjsbh0Du6eUgW1XM1C7BQ3kTk0D90ZZo9V2ZWNU7eJGVzv1ja7qJe75nZ8=&a=TZPbrcMwDEN3ybc//HxklqD7r9HDiL63QAESjnQkGu7zfNJzlVxSKSOVK+FrKrnZo7nbo2XbT86XPVrpfz3f822PVnPErj4v9Bb3yrdsz9nhi1fZ4/Voo+718Jp7xevmi9G9Z1PNj++u11k3X7zhueIN7y/ecL143Xci7d5BepjideeSHqZ4073iDc+VDtdLp+ul0ztIp7NLpzNKp3NJzSd6i06c74CDFgREdyDXkm8Fae4dyTeLeHcQ3pbQzozz1hw4O+KNCX567+RtQazYgMYVZ5Q7F+I6QsyYgVsxg4MZM5AdM4DtqAO2IgeyIgeyo3cx98/dMW3nQ8Hd0QtsxwyJnr+sXq979iEKoucuS69e+MV/5v/3+QI=">
+            <img src="logic/castlewall-2020-12-ipc3-01.svg" alt="(Penpa link)"></a>
+        <figcaption><a href="https://pzprxs.vercel.app/p?castle/10/10/i225l244c211g221i240j232i221g212c212l214i">(pzprxs)</a></figcaption>
+    </figure>
+    </div></section>
+
+</section>
+
+
+
+<!-------------------------------- CAVE -------------------------------->
+
+<section><h2 id="cave">Cave</h2>
+    <div class="notecard rules">
+        <p>Draw a loop traveling orthogonally along the gridlines. The loop may not touch or cross itself. All numbers must be inside the loop. Each number indicates how many cells can be "seen" from the number, including the cell itself. A cell can see another cell if it's in the same row/column and the line of sight doesn't cross the loop.</p>
+        <details><summary>Alternative shading formulation</summary>
+            <p>Shade some cells. All white cells must form a single continuous area. Each area of black cells must be adjacent to the grid's border. Numbers may not be shaded. Each number indicates how many white cells can be "seen" from the number, including the cell itself. A cell can see another cell if it's in the same row/column and the line of sight consists entirely of white cells.</p>
+        </details>
+        <p><strong>Penpa note:</strong> You may either draw the loop, or shade black all cells <strong>outside</strong> the loop. Either will be accepted.</p>
+    </div>
+    <p>Also known as Bag and Corral among other names. (Not to be confused with <a href="logic-c.html#coral">Coral</a>, which is an entirely different genre.) Although, nowadays, I think Cave is the name that sticks the most.</p>
+    <p>In case you're wondering why the shading method is accepted, people do tend to shade cells more than draw the loop, to the point that some rulesets of Cave completely throw away the loop part. (It's like, shade some cells black, the white cells form a connected area, the black cells form areas that all can leave the grid.) I think the loop formulation is better to formalize it, and let the solver make the equivalence themself and then let them choose which method they want.</p>
+    <p>Also, fun tidbit about Cave. <a href="https://www.gmpuzzles.com/blog/">Grandmaster Puzzles</a> classifies puzzle genres into 5 main categories: number placement, object placement, shading, loop, and region division. (I actually don't agree with this division, but that's for another time.) The loop formulation makes Cave sound like a loop genre, although a majority of solvers shade cells instead and so call Cave a shading genre. So what does GMPuzzles do? Cave is a region division genre. The funny thing is, after initially dismissing that ridiculous classification like many others do, I actually have turned around and think region division is appropriate.</p>
+    <div class="notecard callout"><ul>
+        <li><a href="logic-c.html#cave-2011-05-11"><span class="puzzle-id">[2011-05-11]</span></a></li>
+        <li><a href="logic-c.html#cave-2018-03-27"><span class="puzzle-id">[2018-03-27]</span></a></li>
+        <li>Other variants<ul>
+            <li><a href="logic-c.html#cavelits-2018-03-uspc-3"><span class="puzzle-id">[2018-03-USPC-3]</span> LITS</a></li>
+        </ul></li>
+    </ul></div>
+
+
+
+    <section><h3 id="cave-2011-05-11" class="checkable"><span class="puzzle-id">[2011-05-11]</span> Cave</h3>
+    <div class="flex-area">
+    <div class="flex-main">
+        <div class="notecard rules">
+            <p>Standard <a href="logic-c.html#cave">Cave</a> rules.</p>
+        </div>
+        <p>Themeless, pretty straightforward. However, I think this was my first ever Cave and I was trying to feel how the genre worked.</p>
+    </div>
+    <figure class="flex-right">
+        <a href="https://swaroopg92.github.io/penpa-edit/#m=solve&p=vZVhT+JMEMff8ynMvnXN7bYUaZN7gQg+eoroQXykIWTBAtWW9UqLXIl+dmen5UpLNblcYpqdTH8znd1Z9r8sf0UicGgdHoNRRjk8VfDU0JiJQ3H19NzQc6yDplg5tBGFcxlYB5O5kKE7Gbni6cDWGOdHzDjifEgpvW63aRhEDr24n182ZePltPH/qh4OBvyMRefs7rH9eHjr/zh39YC3O/XuVffK1WaN/5onN7XWYa0bLfuhs7rx+cljf9Cbdu9mpva71RlU48E1My4G02+rRv97xU6XN6zYRCM0HcM3MpH+2CVvNnEeZs5auoTqw8omvrU28ciyh6807mduPXN/WhuwHWtDNJNYNjkmsCeEkyElel0BPQNVrQCMIqjpCnAjI8fVQkqdYwrLiMkKKSaWrWaAM0yBZv8QjmXMXWLkvoKuOPZ2j7aNVkPbg9ZprKM9RcvQGmgvMaeF9g5tE20VbQ1zjtXmVSq2VsMzlD3G177DMYBfmSylN1pGwVRMnJGzFpOQWFPhLR26G8mxReSPnSCHPCmfPXdRVmEbykF3tpCBUxpSUJ3DD0qpUEmpsQweCmt6EZ6X7wUVnEMTN5h4eRQGbu5dBIF8yRFfhPMcGIsQ9L6cu8/5Ss6isJmhyC9RPInCbH62Ha8VsiY4bB1kW1OSNK24QeOz5DxvBUzjG9DklRV3lCRtQmgVjyIohVAN3FbqwmUDp1IlKNpMKGfgd1If3Htwk20ZXSaka9lxjxI10Ql+rVziyxWsFD/D9+QSAbCzG0lkGT3IpyjNhYLEjzy4CaUnYTdUPa4E18Ae0jLbRvSsEeWmjSg36UN5JX2o9v65j53LsNCDWd5D8oOxv7o5v+CmWacil8EnOs+CxMK/oi0tETvQT/S+Ey3jH0h7J1pYwJ6M1VL3lQy0RMxAi3oGtC9pgHuqBvaBsFXVorbVqoryVlPtKVxNtStye1h5Bw==&a=TZLNrQQhDIN7mfMcwIS/WlbbfxvPBmf1LrGVwV/CiM/nqaU+LytObaeGaj2dqk5TiaKiw6Hv0Vm6el1fu3r99AbLVFmnLJXNspXd6/m+nNrnW/t6z2z5se3Z6+mpo1wvHdWeOmBPHc2eOsKeOoc9OcvZSZ3Oyi9n1ZvpqavbU5Mjv7irvHjLHOn2XPFWeup2VryVnvrj8L7L96VH8X3ZQ/HOm8zk06N4N7G3OdLt/yndZlKTKR7qvaMYqDeLMnnmZo+vN6se4CxzwJ2rHKrPU9HyDGe1u7NyQHrObZ4LsP/Pt3sv9dDM5xw070Y24v5nsdHSMxvOkv3jkIF2/7MU4T3JQ/heQU4y5bv3CXKSKd+9T5AZZsrrvR4vfnrxPYtz4LcqNrqZ1B+TDPj9S+E3L4XfvPRyvt8/">
+            <img src="logic/cave-2011-05-11.svg" alt="(Penpa link)"></a>
+        <figcaption><a href="https://pzprxs.vercel.app/p?cave/8/8/i7j3i3k3lfl3laj3g4i2l9i4h">(pzprxs)</a></figcaption>
+    </figure>
+    </div></section>
+
+
+
+    <section><h3 id="cave-2018-03-27" class="checkable"><span class="puzzle-id">[2018-03-27]</span> Cave</h3>
+    <div class="flex-area">
+    <div class="flex-main">
+        <div class="notecard rules">
+            <p>Standard <a href="logic-c.html#cave">Cave</a> rules.</p>
+        </div>
+        <p>The theme is cute, a "7" made of 7s. Unfortunately there are nine 7s to write that shape. I propose swapping the glyphs for 7 and 9 just so this theme can work out even better.</p>
+        <p>Anyway, I don't remember why I wrote this. Maybe I was just feeling like it. Not at all a bad reason to write a logic puzzle though, surely?</p>
+    </div>
+    <figure class="flex-right">
+        <a href="https://swaroopg92.github.io/penpa-edit/#m=solve&p=1ZXvT+JMEMff81eYfeua67b8KE3uBSL46KMIHoRHGkIWLFBtWa+0yJXo3+7stIR2qSaXJ7nkUjoMn1lmdpZ+h/XPiAcOZZp8lTUK73CVwZO3blbxllxefTf0HOukyTcObUThUgTWyWzJRejOJi5/PrF1jZlnmnGm18aU0rt2m4ZB5NDrh+VNUzReLxr/bcxwNGKXWnSlDZ/aT6f3/r9XrhGwdsfs3nZvXX3R+Kd53qu2TqvdaD0InU3PZ+dPg1F/3h0u6vqvVmdUjkd3WuV6NP+2aQy+l+x0e+OSTXRC03v8TmbCn7rk3SbO48LZCpdQY1zaxffWLp5Y9viNxoODax7cH9YObMfaEUMjFiZllDAypsQoS1DJAFNZUWUS1DJAV4GhAkyaATVcUc4ArJJZYWIV4wDqalmmVVTCsA7TskhNzHTcbiYzM9QGWKWmNM2OumZVLH8oBifK8Fwf0LbR6mj7cOw0NtBeoNXQVtDe4JoW2iHaJtoy2iquqckfrlSyjeT5zV+Vv4/BowxPKlkLb7KOgjmfORNny2chsebcWzs0G8mxVeRPnSCHPCFePHdVlGEfykF3sRKBUxiSUGrpk1QyVJBqKoJHZU+v3PPyveAcyqGZG8y8PAoDN/eZB4F4zRGfh8scmPIQZtZ66b7kMzkr5TBDnt8if+ZKNf9wHG8lsiV42waMnqocK3Ur7tH4MhHGfgjRuAdz5daKO3Ks2ATUgI80KINQHdzWwR1iXHrNBDIN/E7qg/sAbnIqk5uEdC077lMi65zjt6VLfLGBjeLX8HMyBwFkDiOJrKNH8RylayEh8SMPhrnwBBxGslvQWANbSNPs+zDSPqBR6aZ9SDfpQ3oFfcj2/ncfmXmu9FAv7iH5vbTfGv5/YGBtU42L4AuZH4LEwn/TPS3QOtAv5J6JFvFPlJ2JKhs4UrHc6rGQgRZoGagqZ0DHigZ4JGpgn+haZlWlLXelqluWOhK4LJXVuD0ufQA=&a=RVPLlQMxDOol5zmMhb+15KX/NhZk7L1YREGA51nf76e85fPw7HmOPGeeS2fJM948EyMxkl9rni3P3UmFmgo1+S35Lf9t6kOGCB0aTCWImgo51PRvgw5NdEl0kbsoQ65DvCm3KcrUzyXeap/f8/1EKU+UeGSWOJpxEHfjSs7pE8c0buwfTn8Cr/Fkf/1jHP3FWXNYA9WYOjCfnhHDeDxRizF1qnXoE9WzYOajL1ydE/jXF67WpE9UZ2CNZg59onmWPtF8L/pczcpsR0e4Hx1lc37h7jzsRcfGjRmOl3C3Dj2je5aeMaxJ7Rjmd2Y7msLDeagdwzrUi+lv1ZXBmsLTs9SOYQ5rjNPnfafvS8+rP5TH+sLL2egTyxxqx/LsZJ7pzMLLs+zFPHze93hNZfZbIsbrbOzFdH7W60tPvO7T8+jjfe9sYr7RjYP9/f0T+62qh/dwKvHOpgq/W/kgPFukaX3h8Cx78O6owvsif3hfVK9v4R25DxfzvW48iY8Offle9/IzJ3xHesK7qQrvizzhfVGFd1MVcTjS3N9Q9frSE3zHG9PLb1uegHVY0ZyNnuDbTczdgXczsd+2evCeqqIevvQPh3fxTqneDPQH33diel4vasO7qQrvpiqaM7OiOTMrmu/OCu+p6tb//f4A">
+            <img src="logic/cave-2018-03-27.svg" alt="(Penpa link)"></a>
+        <figcaption><a href="https://pzprxs.vercel.app/p?cave/10/10/2i5i2t7777j4j7h3k7o7jai7i3k7v2i7ia">(pzprxs)</a></figcaption>
+    </figure>
+    </div></section>
+
+
+
+    <section><h3 id="cavelits-2018-03-uspc-3" class="checkable"><span class="puzzle-id">[2018-03-USPC-3]</span> Cave (LITS)</h3>
+    <p class="subtitle">Part of <a href="logic.html#event-uspc">Unusual and Strange Puzzle Collection</a>.</p>
+    <div class="flex-area">
+    <div class="flex-main">
+        <div class="notecard rules">
+            <p><strong>Variant rules:</strong> <a href="logic-c.html#cave">Cave</a> rules. In addition, the cells outside the loop must form a valid LITS, as follows. All cells outside the loop form an orthogonally connected area. No 2&times;2 area can be all outside the loop. The cells outside the loop must be able to be divided into tetrominoes, such that no two congruent tetrominoes are orthogonally adjacent.</p>
+            <p><strong>Penpa note:</strong> You only need the Cave structure (either draw the loop or shade cells outside the loop). You don't need the tetromino division.</p>
+        </div>
+        <p>Although this is part of a hunt puzzle, the individual logic puzzles were mostly constructed independently. That said, there may be some spoilers for the hunt puzzle, so my comments are hidden in a spoiler block.</p>
+        <details class="notecard warning"><summary>Thoughts about this logic puzzle (spoilers for the hunt puzzle)</summary>
+            <p>This genre comes from <a href="https://wpc.puzzles.com/uspc2016/">US Puzzle Championship 2016</a>. The genre has some very unusual global deductions, which means it's great to show off once or twice, although that fun part gets stale after. Well, since I'm only writing one such puzzle, I'm happy to make full use of the weird deductions.</p>
+        </details>
+    </div>
+    <figure class="flex-right">
+        <a href="https://swaroopg92.github.io/penpa-edit/#m=solve&p=1ZVtb+I4EMff8yksS5XutG43IUDTSPuCAl1d1XLtlV6vjRByg2lcTLzrJIBS7X72HTtweSBd6XTSSackw+Q38WTG8d/EX1OqGLEtfXYsAr9wdMDTV9vtmUtzfUx4IpiHBnTN0C9Xv03ufiX9NAml8lAQUpnwYMbpEvlty3aPLef4/u5mcOxMCTEjVCpYfIImIUMyTWI+ZyhgQsRoIdUKUaQTog0V4uSoPYSzH8UbpiAzC5YeGvEkhLu5ohsEHhJSfjlqD5BUKA4p5NKwkvcEjSWKGJujRBbjEpYoueIRIL7mMZfRCfn94oIkKmXk8vH1fLjsb0b9vz52nxznfrz48Dq8vX+dP/xp31r8o7LGwo2ub4bn4sPn7Ok67K/ZiPVuYhmEgtE5zZ4eLrciunBfwoU9uAwH7oJGVvzVnZytz28/fWr5u8mctnzcxmR3Tb/jQK6eOf7uYzZ/YVvJMXGmrbfsD+8tm3n+9BvJ7gvXLdw77w3s2HvDTht7Pu5g+ILYxlOCnVMNbKsgHUNKj3QtDZwCnNWT2JajCdT5N+l0NemWiavJaYl0DbHLw3omkW3vEZRtm+Ifjb0wtm3sBHojmWPs0FjL2K6xV+aZkbEPxg6M7RjbM8+c6tlptXwnX9LVo/v/Y7BeYDngWIpZnKoFDdiMbWmQYG9BRcxIOVJhUbp6ZqqCtHYEj5oy7EMVyF8iqVhjSEO9YN9JpUMNqZ6lmtdq0sKv9mK2pgoKuApEFSWKV+6pUnJTISuahBXwTBPYxuKQf6lmYlFtMhNaLZEuae1tsI/sy/nWwltsLt+B72W0e+ZlfZJ9ztWzVzrJbkG811421tr1MajBLGlQBiZtcEeF+2Di2hvk0LbAH+98cB/BzWdldpWTG8/PJgTr95yb0drFK7mGQs0wc59vNgBKk5FH4nQul+nuWUiIV6mAjV0KCZORVwsa65sWdmn2fcBOv+/DLfrQNO9Dew196Pb+dR+lTbPWw1lzD/n3sv7RDvsfbFjbncal+onMiyD2zP/WnjZoHehP5F6KNvF3lF2K1go4ULEu9VDIQBu0DLQuZ0CHigZ4IGpg7+haZ61LW1dVV7d+1YHA9avKGvenrR8=&a=RZPLkcMwDEN7yTkHG6B+tWTSfxsLyFD2ImIYCo9yyM/ndV94vXW2fU6fd9/n2OfyiWuf9z53Pbfmo7nP7VC+uxMsHeVk2bVs1FzfrLodu+u667qvDath7PSv09emi5dhq17f9+eF+37jxtuprdGioTyjKV3RpZoZ3ZUf/5pX9FD+1EzpFb10NzWKwB0tLsMVH0w95In4W9e5K/86d+WPUy//Ss/qBUyNIir+1FuYt1hX/JVDpWf1goqnekGLp/houSs+Kt9NEa1H2/PUyLPFU3zUqdFbet4iPnr6FB/9eIrbwxUfPX2Kj5a3KKKnT/Ex4ikmRnyafU5eesRTTIz4iImR3sTECEtMzPQmDmbuioORvCJmfMTEjI84mPERBzN9ioOVfsTBio84WPERByt3p957/K1Xvqc4vOIjDq/js6TTpzi88l+Iwys+4vBKP+JQc/9ofbd18vLJ/JvDzL85vJ5v63hY5jAzbw4z8+YQqRGH2TVHaqYfzX//23dPXjqz7RyzX9R+/VjWmXMzqZneWkzy+YbmMHvkyOwOtTs/f+vMszk/T/kxO2I/tuTl8avX78wM+3e25BWZ3XFkdseRmWFHZncc2cJSZHbHkZrdR+uNmWfHh/v9/gE=">
+            <img src="logic/cavelits-2018-03-uspc-3.svg" alt="(Penpa link)"></a>
+    </figure>
+    </div></section>
+
+</section>
+
+
+
+<!-------------------------------- CONTACT -------------------------------->
+
+<section><h2 id="contact">Contact</h2>
+    <div class="notecard rules">
+        <p>Divide the grid into dominoes. Each number indicates how many dominoes are orthogonally adjacent to the domino containing the number. Dominoes may contain any number of given numbers.</p>
+        <p><strong>Example:</strong> Below is an example puzzle and its unique solution.</p>
+        <figure class="bg-white">
+            <img style="width: min(500px, 100%);" src="logic/example-contact.svg" alt="Contact example puzzle and solution">
+        </figure>
+    </div>
+    <p>I invented this genre to be used as a new puzzle type in some event. I wrote a couple of tiny puzzles for it, but never actually wrote a real one.</p>
+    <div class="notecard callout"><ul>
+        <li><a href="logic-c.html#contact-2023-08-27"><span class="puzzle-id">[2023-08-27]</span></a></li>
+        <li><a href="logic-c.html#contact-2025-05-serbia-03"><span class="puzzle-id">[2025-05-Serbia-03]</span></a></li>
+        <li><a href="logic-c.html#contact-2025-05-serbia-04"><span class="puzzle-id">[2025-05-Serbia-04]</span></a></li>
+    </ul></div>
+
+
+
+    <section><h3 id="contact-2023-08-27" class="checkable"><span class="puzzle-id">[2023-08-27]</span> Contact</h3>
+    <div class="flex-area">
+    <div class="flex-main">
+        <div class="notecard rules">
+            <p>Standard <a href="logic-c.html#contact">Contact</a> rules.</p>
+        </div>
+        <p>I created this genre because I wanted to find a genre that was simple to explain, and yet would still be something new and unusual. I decided this "counting neighbors" idea was pretty novel.</p>
+        <p>I've written a few Contact puzzles before this, although I'll have to compile them later. This one was written when someone suggested about making a puzzle set of introductory puzzles to certain genres. I agreed that it would be nice, but... did it have to be a "set"? So this puzzle came out. </p>
+        <p>Although big, it's designed to be solved very smoothly in gradually increasing difficulty, as you make your way from the top-left corner and follow the path.</p>
+    </div>
+    <figure class="flex-right">
+        <a href="https://swaroopg92.github.io/penpa-edit/#m=solve&p=vVVtb9pIEP7Or4j2axedvX7BWLoPhIZeewklbaJcsBAyxAQnhs35JckZtb+9M2Ood41T6XTSafF4/Mzs7MyYZ5z9XYRpxE0bf7bBDW7Ccg2DLrvn0oU4rqs4TyL/ZCi3ebjM+aDI1zL1T5brUObxch6HjyeBMITVNbyu6M04559HI74Kkyzin27X50M5eHk/+OvZy6dT84NRfDRuHkYP775s/vwYW6k5GnuTi8lFLO4HfwxPL92zd+6kyK7z6PlyY54+XE+vVpOb+77452w8tcvpZ8P5NF399jy4/r0T7FOcdQImGKfLZLPvbCk3i5h9D1h0dx9lxQJwNuvsyi/+rpz7wewbL69r1avVr/4O5NjfMdtkfgDRoDEYkzPHQMCqAZc84MwD4DU9PBsBWwEcBNwaMA2BiKMiVhOxKIxykGl7TR+HIitnmy7t0hDapaRj9miXivSpKA2hfJSchdFv+AiTENVH0C7ldGGTj5KzaGQIjTep/bckRyQFySt4O7y0SL4naZB0SJ6TzxnJG5JDkjZJl3x6+H47ncDy4DQBF/z3f64+IIgdltPigxii1R2Xx93ajhRqhjgs66embNC8K3/VWiFqlGZUPdLBokd9e49elJ5nVwiPQ6O6JtjhJgSaoHEI7WW3J3gPbtXP7XHH4V7/8Ayx0As1Eh4wFPjHMpnMsyJdhctoHr3CNGF+NSdUi4Zti80iSjUokfIpibdtEQ4mDYzvtzKNWk0I4oh4IxSamJ+nhRZpIdM7TKnGX8Ik0SuhAatByzhdJjqUp7H2HKapfNGQTZivNWAR5jCMs3X8pEeKto1W5qHetPAxbJy2qZvxrcNeGV2BBfMU3tau7PvlgJcfqsFzmKy8vIRZeeGXYxyVAQPqEv9oUApQz2r1huyoDfeD1AB9vNdBvQW16sr8vEImflBe4ajm5SntRpVt5DMkStvouRruACjNqCxZcScfi8Pcxq1FAp8omUhoRpUtDIQBlbAP01KHVdeBalUHai11YHn/uQ71I9Uoot9eRPXCjH/1RfsfxuvrnuIy/QXLa2MTbuE6oL+gu2Jtw99gtmJt4kdExmSPuQxoC50BbTIaoGNSA3jEa8DeoDZGbbIbs2oSHI864jgepdI8mHV+AA==&a=RZZRbsMwDEPvsu9+JLHkJGcZdv9r7NGmVKCAHgRbJtPS6e/v30efn5HXZ9zH5/z5wAFf5oSHecKxebJ+uj9ZP9PM+jnNrH+8ntnjPr/8PObzexZ1vNbAmeOt9cx/veZh7+u9D3vf18zex3qofS4ch+fQG491wnHUTDQ/1vzcX23U8dT8h/W15v3qpLZOOA7vpdeaqeO1NjjO2sv80g/H6fn04thrVEv/4nPPVy/OvVc+4tjzF1+1V973c5D2OO4vX9W/W7NqHDUTvrYe9Urz4stz6MXlvWjpc8XDa+jFZf3i4fX04trPZ/HwuReaSxs1rv19qbYecdgvvYhaj5eo9dJfM+Hw3sFMfuub2Vs6xfzuNzOH3/1m9vK734yv9PpAc3gOtfVQY9ovulqPmMxsln7PpAb5WYyuSM8RO4/qtTZqOC/S2NrEzql6rVPszEaif3omtXVSW5v49nOjF874YrK3WR49U0wONzO/NFPDeV/sTKnX+sXOl3qtnxrOlLSHcxQ338tdc+DXz5Zea6bGa+/oDd8V0hjOWnBXZOULXelca168X87Teuj1TDhPe6fX8+E8rUdZrrPgdK7Vq3NV01nOg7OsQTWdU9X07z/JXTp3Se7SucvzhPdZeeLLmhcPn0Uvx36e0p5jP0/pzVHr5avmw+Rks3zVWfCwHnrp+2cx+VlMftP5VW39YudFvXSWVduX2FlWL50deU3nRV4zvB5/GdaGv/YlDmuj1x7F6WdCrz1S03eC/KUzKE/p3El7OuOLnSP1WrPYmVIvnSn5aP1iZ0q99kJtL2K/T9VrL9ScXo+PTJ8lnt5Lr72IyeRmefe51PYldk7VS997yV3RHqnp3MlfOmvy117Evh/US98Pqu1FTPY26zn4mVDbl9jvbvXaFzX9jpan9D2zmHf2YnrtRew7R730nbPYd4566Ttnsd/p8toexb4T1GuP3CftRfeJ/3uotn54+t2tXvq/h3TNyjtaZuWd8+d6F+8/Zfr8/QM=">
+            <img src="logic/contact-2023-08-27.svg" alt="(Penpa link)" style="width: 400px;"></a>
+    </figure>
+    </div></section>
+
+
+
+    <section><h3 id="contact-2025-05-serbia-03" class="checkable"><span class="puzzle-id">[2025-05-Serbia-03]</span> Contact</h3>
+    <p class="subtitle">Part of <a href="logic.html#event-2025-serbia">Serbian Puzzle Championship 2024</a>.</p>
+    <div class="flex-area">
+    <div class="flex-main">
+        <div class="notecard rules">
+            <p>Standard <a href="logic-c.html#contact">Contact</a> rules.</p>
+        </div>
+        <p>Yes, the puzzle is 7&times;6. I mean, I need a grid with even size. I didn't go with 7&times;7 with a missing square, because the missing square itself might lead to weird things in Contact. And 8&times;8 is too large.</p>
+        <p>I haven't quite gotten the hang of seeding in aesthetic themes in Contact, but I think this is a decent one. All those increasing sequences forming the letter H.</p>
+    </div>
+    <figure class="flex-right">
+        <a href="https://swaroopg92.github.io/penpa-edit/#m=solve&p=vZRbT+M6EMff+ymQXzEil6aXSDz0ioSgS5dyeiCqKjd1Sagbg5NAlQo+O2OnVS4NSEe7OooymvzGmcw483f4GhNBcRM3cEPDGtbhqrc0XDc0bDTa6pZcXhM/YtQ+6fEgIm6EO3HkcWGfuB7hke/OfbI+cQzNsM406+yOioVPzjRzhjH+NRziFWEhxVcPz93+uvM+6Px7bj2a5v1odfrcH98/L6f/6GPNPxfaiLWCm9t+l51eJo83XueNDmjjNuSuxyhZkuRxerVlwbD15K303pXXa61IoIWvrUn7rTu+uKg5+3JnNQcZCKtbR7NP5PLNwkefDqLLJxrGC+BoVtslv+1dMred2QdO7jO3lbl39g7syN4hw0K2yqqrnJC8LUE9A/WmBGYOlFdYugRWBhrlFU1TgsYBwLd1VcGDskNlDWUnUCBOTGX7ymrKWspeqzUDZafK9pStK9tQa5qyxVrNMerq1x8u6288wR+A/UUhZ/MwFivi0jndwuQgOx2GfKTAgnizoKKAGOcvzA+qMhxCBeg/BVzQypCEcgS+SSVDyI5EXMi04GIpS8r4O2Gs2ImSUgG5vnBZEUXCLzwTIfh7gWxI5BXAgkQgvNDzX4qZaFDayogUN42sSelrm2wzPmpoi9TtmFL0UgptO+ng5DKd8YNycDIGLdzYyUhKwUEwl2q4HAhiA9xB5k5VXHq9FOoa+KO9D+4DuOmuzK9Tcms7yURKESdd9bZ00Ya/QaHqNfWcihdAbjPSSBgv+Trer4WEaBMzOI4447AZabUw7R3Vwj5NRR9wTh36kG7ah/Qq+pDt/XEf+UOo1ES7uon0h2n/6cT6H86O7V7iXPyg8ixYxhVaB/qD3HPRKv6NsnPRMj8Ssiz2WMtAK+QMtKxoQMeiBnika2DfSFtmLatbVlUWuPzUkcblp/Iyd2a1Lw==&a=TdJNDoMwEIPRu7DOoiEz+TkL4v7XwC52GwnJT6j9ZtFe1134HPWMUluWehS4w0Oe8HrdGozPfb19ntvwHTvsrUOHjW3o2mHvt+Cwsfl5Hbgbusv1LW6qzzupJtupDntdHfay/t1tNFNNrptcN+lub32629strvv0sLHjlHGr6xbXfXrY2KE+7wz34SnznfvcqT7vDPx+9rTRnGqy/evAS+a7qSbXTXrZW5O7+D95/1x87gc=">
+            <img src="logic/contact-2025-05-serbia-03.svg" alt="(Penpa link)"></a>
+    </figure>
+    </div></section>
+
+
+
+    <section><h3 id="contact-2025-05-serbia-04" class="checkable"><span class="puzzle-id">[2025-05-Serbia-04]</span> Contact</h3>
+    <p class="subtitle">Part of <a href="logic.html#event-2025-serbia">Serbian Puzzle Championship 2024</a>.</p>
+    <div class="flex-area">
+    <div class="flex-main">
+        <div class="notecard rules">
+            <p>Standard <a href="logic-c.html#contact">Contact</a> rules.</p>
+        </div>
+        <p>A large puzzle, a small number of givens. Turns out the puzzle is surprisingly pretty easy, with most of the solve being derived by the domino tiling. I suspect I want a hexagonal grid for Contact puzzles in general. That said, this puzzle does highlight one pattern in Contact that I like.</p>
+    </div>
+    <figure class="flex-right">
+        <a href="https://swaroopg92.github.io/penpa-edit/#m=solve&p=1ZTdTuM6EMfv8xTItxiR9JtIXPQTCUEPXcp2S1RVbuqSUDcGJ4EqFTw7Y6ds4jQgrY600ir1dPIbZ+yx/Xf4HBNBsWXKX83E8A9PDTzZKq2GapLLZ+xHjNpHXR5ExI1wO448Luwj1yM88t25T9ZHTsWs1E/M+sktFQufnJi1Gcb4v8EArwgLKb6cPnZ66/Zrv/3rtH5frd4NV8ePvdHd43Ly0xqZ/qkwh6wVXN/0Ouz4Irm/9tovtE8bNyF3PUbJkiT3k8stCwatB29ldS+9bmtFAjN8bo3PXjqj83PD2U93ZjiogrBqFpq9I5dvFj56dxBdPtAwXgBHM2OX/LB3ydx2Zm84ucvcVube2juwQ3uHag1kO6iBYJFkTowapgS1DDSLPZrNArAs1SX3jWWpPr8JDGapIafKDpStKDuGGeGkqmxPWVPZurJXqk9f2YmyXWVryjZUn6asyTCcarrX+lP/9xhsM2wiCjmbh7FYEZfO6RaOJ7LTE5ePaCyINwsqNMQ4f2J+UJbhM6RB/yHggpaGJJTn7ItUMoTsSMRapgUXSzmljL8SxvRKlGI15PrCZTqKhK+9EyH4q0Y2JPI0sCARqDv0/Cc9Ew0KSxkRfdHImhRG22SL8WagLVLNqcqbRertzE5GOLmAE5+TJ05GILhrOxlKvTkItKAOtANBXAG3n7kTFZdeN4WWCf5w74M7BTddlflVSm5sJxlLveOko76WLtrwF5io+ky9pzcEgNxipJEwXvJ1vO8LCdEmZnDnccZhMdLZgsLaqoR9ms86mlkd1awO6aZ1SK+kDlne/64jf9MVijgrLyLdMPOPrsW/cF9t9xLn4huVZ8EiLtE60G/knouW8S+UnYsW+YGQ5WQPtQy0RM5Ai4oGdChqgAe6BvaFtGXWorrlrIoCl0MdaFwOlZe5MzM+AA==&a=RZVBjsQgDAT/succgg2BvGW1///GVg+NRxrJpRaYAime39+/S7+faHlFzKv9XPCAX/O8Ipv5hXNzaM1jfr57xf02szeWeX17inuY1dPrqXWWuHdzI/d6ajmIux3IIs/6Do8vdzvgFd39xcPrycpHPLyXLLrPEg+fRVZu4uG7k0U/e3mf4yYevjtZ9LOe9yk3+DluvM9jn6H+Posaj9fjGI974hXTb4hLjLMGnu5JVg7iefrz/o/3UstBPH0uWUzfC694/Cbi6TviVT7i5f5k5SZe3ktWbtRY7o9XzLMGXu5PVj7i5Tcki+X74lg+4mUfsnjtsHSW3ajxej1esdxf/Lo/WblRy0f8uj9Z3qf/hH0vvMoBzvuc+8K+I17xej2ctx3wKgc4m/uTxev7wtnOXs46PtTkexbL6/h8uO3+yo6ParZ9L3kdhw/z/W/u8D43b/XfPqoZXo9LNvcUMyM2q799qOUg9txQlsydzePrI/bcUFY+1PSskFcym4o9K+RVDuK0P1l6dqmWg9izS1l6dqmWg9izQll6dqmWj9jzQVn5UNMzIVP+7k/NdH9qOYj5/j9Mlp5dquUg9rxSlp5XquUg9oxSlp5RquUj9nxQlp8Ztf8c9Pv7Bw==">
+            <img src="logic/contact-2025-05-serbia-04.svg" alt="(Penpa link)"></a>
+    </figure>
+    </div></section>
+
+</section>
+
+
+
+<!-------------------------------- CONTEXT -------------------------------->
+
+<section><h2 id="context">Context</h2>
+    <div class="notecard rules">
+        <p>Shade some cells black. Black cells form a "dynasty": black cells may not be orthogonally adjacent, and the remaining white cells must form an orthogonally contiguous area. Numbers clue how many black squares are near them, but they behave differently depending on whether the cell containing the number itself is shaded or not.</p>
+        <p>An <em>unshaded</em> number tells how many black cells are <em>orthogonally</em> adjacent to the number.</p>
+        <p>A <em>shaded</em> number tells how many black cells are <em>diagonally</em> adjacent to the number.</p>
+    </div>
+    <p>I only knew about this genre because Puzzlers Club was fascinated by it. Clues that have different meanings depending on state are a lot of fun, even if they are also very hard to work with.</p>
+    <div class="notecard callout"><ul>
+        <li><a href="logic-c.html#context-2025-05-serbia-05"><span class="puzzle-id">[2025-05-Serbia-05]</span></a></li>
+        <li><a href="logic-c.html#context-2025-05-serbia-06"><span class="puzzle-id">[2025-05-Serbia-06]</span></a></li>
+    </ul></div>
+
+
+
+    <section><h3 id="context-2025-05-serbia-05" class="checkable"><span class="puzzle-id">[2025-05-Serbia-05]</span> Context</h3>
+    <p class="subtitle">Part of <a href="logic.html#event-2025-serbia">Serbian Puzzle Championship 2024</a>.</p>
+    <div class="flex-area">
+    <div class="flex-main">
+        <div class="notecard rules">
+            <p>Standard <a href="logic-c.html#context">Context</a> rules.</p>
+        </div>
+        <p>It's antisymmetric! Each 1 is opposite a 2. It's pretty, and the solve is pretty nice. The top and bottom edges have the same pattern but are offset, leading to different resolutions.</p>
+    </div>
+    <figure class="flex-right">
+        <a href="https://swaroopg92.github.io/penpa-edit/#m=solve&p=vVRRT+pKEH7nV5h9dc3tFgqlyX1ABI9eRRAIRxpCFixQLax32yKnRH+7s1uw7baa3IdrNjv5+s0yOzPsfP6/IeUONmEZGtYwgVUBJLau1eUWvFgDN/Ac66TJNoGzC3AjDFaMWyfzFWWBO5+69PnE1jXdONOMs77DZy4FNMEY37XbeEE938HXD6ubJmu8XjR+b81gPCaXWniljZ7aT6f363+u3DIn7Y7Zve3euvqy8at53qu2Tqvd0B8Gzra3JudPw/Fg0R0t6/qfVmdcicZ3mnE9Xvy1bQz/LtmHTCclGxGEkQ6boMl71H+3EcLmpLSP7q19NLXsyRuOhgk0E9i39mA71h7pNWTJQESGgXimQpQ1QcA1nwRRiGpVJdQY1bpC1CrKT2qGSqiJEaLnmHKOUcMQkk0Oyiay+Adp29Lq0g6gNzgqS3shrSatIe2NPNOSdiRtU9qKtFV5pia6WyrZelW+sWQZP/sNbwOeAfKZN/VDvqBzZ+rs6DxAVvxC0x5kBTw8UJtwPXN45pTH2IvnbooCHF0Z0l1uGHcKXYJ0HpdfhRKuglAzxh+VnF6p52VLkQOeoeYun3tZKuBu5ptyzl4zzJoGqwwxowHIgb9yX7KRnI3Sy4BmU6TPVLltnbTjrYR2SG67LKRIjGzdino4uoyf83GocdSDmb21oo4YWTHeRL5EeUgH2ErgSPoFah5mQgPcOWCADwDjrkxvYqZr2dEAI3HPufy1gGjNtpBonIf4nrP1DEqxUaoZsccPH9lzeBxB8dPQA5FkHoNmxNnCaDTiEvrHEsykhHJSgoBxCQIVlCAq+59LqBeXEP9d2n/T1VgC05ooJTAtcFIC05ooteuT+AGl2h1EgvFvdCJxqnSBXAD7jWKkvEX8F+KQ8qp8TglEsnkxALZAD4BVJQGovCoAmRMG4L7QBhFVlQeRlaoQ4qqcSIir0jphT0of&a=VcrBDUAhCIPhXTh7sD4EnYW4/xq23l5CvjThrzL0YY26xNuYdAT5QLwLfVxRaMVbSVJxLrIU722n1e/OBQ==">
+            <img src="logic/context-2025-05-serbia-05.svg" alt="(Penpa link)"></a>
+        <figcaption><a href="https://pzprxs.vercel.app/p?context/8/8/g11g22zh2g1122g1zh11g22g">(pzprxs)</a></figcaption>
+    </figure>
+    </div></section>
+
+
+
+    <section><h3 id="context-2025-05-serbia-06" class="checkable"><span class="puzzle-id">[2025-05-Serbia-06]</span> Context</h3>
+    <p class="subtitle">Part of <a href="logic.html#event-2025-serbia">Serbian Puzzle Championship 2024</a>.</p>
+    <div class="flex-area">
+    <div class="flex-main">
+        <div class="notecard rules">
+            <p>Standard <a href="logic-c.html#context">Context</a> rules.</p>
+        </div>
+        <p>This puzzle wasn't part of the set, because the testers mistakenly thought there were multiple solutions and didn't contact me about it. Ugh. Well, this is the puzzle released publicly for the first time, then.</p>
+        <p>It's brutal. Not sure if in a good way, because there are some bifurcations needed. (And that might be part of the reason the testers got it wrong.) It does look pretty though, with the squares of 1/2/3 along the middle.</p>
+    </div>
+    <figure class="flex-right">
+        <a href="https://swaroopg92.github.io/penpa-edit/#m=solve&p=1ZXfT+pIFMff+SvMvDrmdtpSSpP7gAiuXkUQCCsNIQULVAvjHVpkS/Rvd+YUZDqtJvuwm9xAD4fPTM8v+h3Wv2OP+Zho4m1qmH/yl8k9cem2BZfg4tULotB3Tup0FfnbCNfiaEGZczJdeDQKpuPAez5xdU0vn2nls67PJoF3plkjjPFds4lnXrj28fXD4qZOa68Xtb83djQckkstvtIGT82n0/vlr6vAYKTZstu37dtAn9f+qp93rMap1Y7X/cjfdJbk/Kk/7M3ag3lV/6fRGprJ8E4rXw9nPza1/s+Su690VHIRQRjp/CJo9J50312EsD0q7ZJ7Z5eMHXf0hpP+0bWPbtfZcdtydsjQkAOBCITByNAF4FE/ga0As6KCqgIsUwBDApayo2IoaStwiwRsogJIKwMoTAJV6EXKUoUYEiAapMmQco5AIql6okEmmZBcHB1yyXt0mGSGqIMiRq5CE0Yl32WqfZKyOgpiqfMkFvT1SfjPTeBHfwDbBKuD7fFnAicG2AuwGtgy2BvY0wA7AFsHa4K1YE9FPFWlkmuk2sq+yn8e49riMkJrGo7XMZt5U3/sb71phJxU4fIKciIW79EqXk58ltkVUvoSBquiAIelDAzmK8r8wiUB/cf5V6HEUkGoCWWPSk2vXhhmW4EjMoOmAZuGWRSxIPPdY4y+ZsjSixYZMPEifpyuF8FLNpK/UmYZedkSvWdPybY8juOthLYILtcQR7k48qpO0sHJZfrIHw5FnHT4mXfrJC1x5InjkcATDZt07jaO7gDWhVff60bjfmvvc/eBu+lUxjcpaTtu0sNI5DmHu4WLlnTDC03rEN+ndDnhrbhIGka6so4f6XN8kKm4NQ75nwwNKR9GWi2XWC1toXtowT62YBxbEG7agvAKWhCd/cctVItbSH8u7V/9L/0Px9V2r3DKvhH5cVHFBVrn9Bu5S6tF/AtlS6sqz8lYFJtXMqcFYuZU1TNHeUlzmFM1Z18IW0RVtS2qUuUtUuUULlLJIndHpQ8=&a=VY3LCUAhEAN78exB3Y/PWsT+29DJ7YEMWTLEvUtvrdTHECfsHxxDVDY5JsfkuLIrR8KUk/5oHRhAsPUQ1MFa0iZtMpIok3Oy8yEv/l5eTt2/dy4=">
+            <img src="logic/context-2025-05-serbia-06.svg" alt="(Penpa link)"></a>
+        <figcaption><a href="https://pzprxs.vercel.app/p?context/10/10/1g2k2j2g2p3g2h11l1g11g22n22g33g2l33h2g2p3g1j1k1g1">(pzprxs)</a></figcaption>
+    </figure>
+    </div></section>
+
+</section>
+
+
+
+<!-------------------------------- CORAL -------------------------------->
+
+<section><h2 id="coral">Coral</h2>
+    <div class="notecard rules">
+        <p>Shade some cells. Black cells form a "wall": black cells must form an orthogonally contiguous area, and no 2&times;2 square is entirely black. Each area of white cells must be adjacent to the grid's border. Some rows/columns are clued using numbers outside the grid. Each clued row/column lists the lengths of black segments in that row/column, in no particular order.</p>
+    </div>
+    <p>Virtually every formulation of Coral I've seen out there is phrased using shading. But the "whites reach outside" condition is more naturally represented using loops, like in some formulations of <a href="#cave">Cave</a>. Why have I never seen a loop formulation of Coral?</p>
+    <p>Also, I think First Seen Coral is a more popular genre than Coral itself.</p>
+    <div class="notecard callout"><ul>
+        <li>First Seen<ul>
+            <li><a href="logic-c.html#coralfirstseen-2023-04-24hpc10-03"><span class="puzzle-id">[2023-04-24HPC10-03]</span></a></li>
+        </ul></li>
+    </ul></div>
+
+
+
+    <section><h3 id="coralfirstseen-2023-04-24hpc10-03" class="checkable"><span class="puzzle-id">[2023-04-24HPC10-03]</span> Coral (First Seen)</h3>
+    <p class="subtitle">Part of <a href="logic.html#event-2023-24hpc">20th 24-Hour Puzzle Championship</a>.</p>
+    <div class="flex-area">
+    <div class="flex-main">
+        <div class="notecard rules">
+            <p><strong>Variant rules:</strong> <a href="logic-c.html#coral">Coral</a> rules. However, each number instead tells the length of the first segment inside the loop (i.e. black segment) in the row/column seen from that direction. Note that if a row/column has identical numbers on their ends, those clues might be looking at the same segment.</p>
+        </div>
+        <p>Although the theme of our rounds is "hindsight is 20/20", sometimes you just can't make use of that 0. In that case, time to fall back to the trusty 24 theme.</p>
+    </div>
+    <figure class="flex-right">
+        <a href="https://swaroopg92.github.io/penpa-edit/#m=solve&p=zVTdbuI6EL7nKZCvzqqu1k5SCJHOBaXQn20pFBBbIoQCBEib4K6T0G5Q++z1OFQkJq109uJo5Xg0+WY8nrH9TfgrdriLKYXPIJhgoWHDJHJSqskJOIy+F/muVW4w7vjlf1oeD6Nyz3XX33A9jlaMW+XZymGRN5t4zmPZ1oimHxPjWDMuOg1Kjok+xhjftlp44fihi6/uV9cNVn8+q//cmNFoRM9JfEmGD62Ho7vgx6Wnc9pqm52bzo2nLesXjdNupXlU6cThIHI33YCePgxG/UVnuKxpv5vtkZGMbsnJ1WjxfVMf/FuyoRIxxiUbUYSRJiZF47ek92YjBPg2ubO2ycSyx684GexVc6/2rK2QbWuLdB1ZNgShMgxGelUFTACMPWAQxcNQl1RVoKYpMSiRSMaFUrko65OmkkXME3WVWVF9amp6tEZzPqJyKuu/l7IlpSZlXxwPTnQpz6QkUp5IeS19mlIOpWxIaUhZkT5VOOBSyTbM9Joyo/p3IeIBibeCQuZPwpgvnJk7cV+cWYSs9BlnLciKeLyD1nEwdXnOy2fsyffWRQE+TDnQW64ZdwtNALrz5WehwFQQasr4XMnp2fH9fCmyJ+Sgmcdnfh6KuJf7dzhnzzkkcKJVDpg6kegf4cp7ykdy18pZRk4+RefRUXYL9sfxWkIvSE5bF9elA69rVtLFybl4zBnm46QriH1jJW3gNfQAQ75V6aQJtZmqJhH6UDoA2khRCmh7pwv1XqiQeZj+diw76WMEu5zKpaCigG1EmmkW8D9jwVQUYqPMUaSWMJ6zx3jnKwKiIPZFI2U+E0eR9itBnXpaQO+jANh5V4DorR8FgJrmD1pB/lAW5J9e6+T6j0qAFzn3eFH+teL805si/6nv/g896GVHbsa/4PfeqMIFNBfoF0zPWIvwT0idsar4AYMh2UMSC7SAxwJVqSygQzYL8IDQAvuE0xBVpTVkpTIbtjogN2yV5bc9Lr0D&a=VczNDUAhCAPgXTh7EB8/Motx/zWkvb3EfAFLeo7onDJahcpZF/2oUYdrQ2NqTI2pMXWmgQYnaPRoAreBKfGXOMxqNtaNoFBU6CmuKXec37sP">
+            <img src="logic/coralfirstseen-2023-04-24hpc10-03.svg" alt="(Penpa link)"></a>
+    </figure>
+    </div></section>
+
+</section>
+
+
+
+<!-------------------------------- CROSS THE STREAMS -------------------------------->
+
+<section><h2 id="crossthestreams">Cross the Streams</h2>
+    <div class="notecard rules">
+        <p>Shade some cells black. Black cells form a "wall": black cells must form an orthogonally contiguous area, and no 2&times;2 square is entirely black.</p>
+        <p>The numbers and symbols for a row/column describe that row/column. Each number represents a black segment of that length. Different black segments must be separated by at least one white cell. Each question mark (?) represents one segment, of unknown length. Each asterisk (*) represents any number of segments, all of unknown lengths; there might be no segment at all, and segments replaced by an asterisk may have the same or different lengths.</p>
+    </div>
+    <p>This genre was invented by Grant Fikes, I assume as some sort of combination between Nonogram and regular expressions.</p>
+    <div class="notecard callout"><ul>
+        <li><a href="logic-c.html#crossthestreams-2024-04-24hpc13-12"><span class="puzzle-id">[2024-04-24HPC13-12]</span></a></li>
+    </ul></div>
+
+
+
+    <section><h3 id="crossthestreams-2024-04-24hpc13-12" class="checkable"><span class="puzzle-id">[2024-04-24HPC13-12]</span> Cross the Streams</h3>
+    <p class="subtitle">Part of <a href="logic.html#event-2024-24hpc">21st 24-Hour Puzzle Championship</a>.</p>
+    <div class="flex-area">
+    <div class="flex-main">
+        <div class="notecard rules">
+            <p>Standard <a href="logic-c.html#crossthestreams">Cross the Streams</a> rules.</p>
+        </div>
+        <p>In the Greek round, every puzzle is themed after a Greek letter. The theme is meant to appear in the puzzle itself; it's not necessary for the theme to appear in the genre. Mu is a fairly popular letter; for example, it is used for the <a href="https://en.wikipedia.org/wiki/Metric_prefix">SI prefix</a> micro and the <a href="https://en.wikipedia.org/wiki/M%C3%B6bius_function">Möbius function</a>. But for whatever reason, I couldn't come up with a good theme based on these.</p>
+        <p>I love the game <a href="https://www.koryheath.com/zendo/">Zendo</a>; I think it's a genius implementation of inductive logic as a game. Kory Heath, the designer, named the game after the Japanese meditation hall, and in general involved terminology of Buddhism meditation. This is when I saw the term "mu". It essentially means "unask the question"; it's pointing out that the premise of a question is flawed. In the game, part of the game is to guess a hidden rule by stating a rule of your own. Sometimes, a rule is ambiguous &mdash; in "the largest piece is green", what if there are multiple pieces of the same largest size? &mdash; and "mu" is the only reasonable reply, pointing out such ambiguity so the player can state their rule better.</p>
+        <p>I imagined this connection as a theme, using a lot of question mark clues in a puzzle so that the solver could "unask the question" and deduce these question marks were all determined in the first place. If you think it's quite far-fetched, I agree, it does feel like a weak connection. But I only needed a little spark to start writing a puzzle. Making this connection led me to Cross the Streams, a genre with naturally a lot of question marks. Putting the theme clues at the top made me explore what the implications would be, and I think the break-in for this puzzle is pretty neat. I wouldn't have come up with this logic if I didn't have anything to start playing around with.</p>
+    </div>
+    <figure class="flex-right">
+        <a href="https://swaroopg92.github.io/penpa-edit/#m=solve&p=1VZdT+M4FH3vr6j8uGM0tvP1IY1WpcCsRkMXFlgWoqoybUoCaTOTpICCZn77XF8XmjhhVqvVPqyiuqfH19fn2jl2y68bWcSU25Rb1GaUUQ6Pyxh1XMDM2zYvz3laZXE4HBd5WQ6rJB6eVUUsVyUdbaokL8LhPJF5lc5nqbwfRoIJe4/Ze8L+7WTMrT0uppTS34+O6FJmZUw/Xd3tH9yPHg9Hf713ri3rYrJ8d3dwenG3uPyTn7L0fcEmmb8+PjnYz959rK+Pk9FDfBi7J2U+T7JYLmR9ffnpKVsf+bfJko8/JWN/Kdes/OqfBw/7px8+DCILVNuUTQcR4YQSAR9Opt/rs+8RIZRPB8/1H+FzPQuj6TdaX+ygv4Nn4TO0k/CZ2IKEEfkVBmIaSmzXJHyDcLhBuMwkOhGWSdgmYU7rBgbhmTo8jPhlR/imDh91NCPMan0U1owwhfmOSZhKfc8gAkwKG/NKYFLYrVcCk1o7gnNTKueotZGFc1Mst7DiFoN5GlNxG+U18+gdbY6ycSmbMXqDmjFuR7Pes1ZMZ67OevLOggpm1iW4qUcIrLTFmJUKy3xlhINzNTM7qLmZx0HNrzHgC47uuML2CFuB7TmYh9YWtgfYMmwdbD9jzCF4yvIFtdSbJShgDhi2EjEDDLIV9gLAUBRgxwnU6aQxnFKO8g9iDliPhW/A25yus8tvexR+aywgp9puhS3AqjSFHYjxtjEejFUvqACxlyh5jK2NrYuleOqUGAyiwMXTs/0E/z8Ozko4FkmZZ7NyUyzlPJ7FT3JekVAf280eElbFZkutN6ubuGhFZXn+JUvXfQleulpkervOi7i3S5Hx4vatVKqrJ9VNXiwMTY8yy9ql4CXYouZpMc/aVFWkrd+yKPLHFrOSVdIibmQF12WZpF/ameK1sZaVbEuU99KYbbVbjm8D8kTwA5cb2EVdYUFYj2j9UTv85ZKj9SncYcdhPVFXmL7ulPEwCK5icN8rvMR+hcbbY4IBnmwxwCuAelVmnzVzEkb1OSVqnn0crSBZ5Q8gVOtQv+f56gZKiUhjMXRPuVnk95uXU0kN3WTw1yHPclgMrRYsNtIlnPWUYO1KUFCXoFBPCaqy/7iEoL8EvV3sH/3P+Pen6t8eV09bh+fFT0y+6zTpHq8D+xO7N3r7+Dec3eg1+Y6Nldiuk4HtMTOwpp+B6loayI6rgXvD2Cqr6W2lyrS3mqrjcDVV0+TRdPAD&a=Vc7LDcMwDATRXnT2QVxaH9YiuP82nB2fAgQDQnnY5JwWPdr1q2i6cdNJFy1XyEQmMpGJTGQiB2ZgxqB8O7Y7vyJXp8jF2mJt4TdyIwtZ/IeyVPeyur26jcJG4V9XeFPi1ncj5WUl8va+Ju/T7+WzuKo91/n7PC8=">
+            <img src="logic/crossthestreams-2024-04-24hpc13-12.svg" alt="(Penpa link)" style="width: 400px;"></a>
+        <figcaption><a href="https://pzprxs.vercel.app/p?cts/10/10/...h0.i.j0.i...h0j...h.j.j...h312h020h10i202h2030g..i0j122h.j020h">(pzprxs)</a></figcaption>
+    </figure>
+    </div></section>
+
+</section>
+
+
+
+</body>
+
+</html>

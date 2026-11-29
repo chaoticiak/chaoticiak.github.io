@@ -1,0 +1,600 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>My logic puzzles (H) - chaoticiak.github.io</title>
+    <meta charset="utf-8">
+    <meta name="viewport" content="initial-scale=1,width=device-width">
+    <meta property="og:title" content="My logic puzzles (H) - chaoticiak.github.io">
+    <meta property="og:description" content="Logic puzzles written by chaotic_iak / Ivan Koswara">
+    <link rel="icon" type="image/png" href="icon.png">
+    <link rel="stylesheet" type="text/css" href="style.css">
+    <link rel="stylesheet" type="text/css" href="subpage.css">
+    <link rel="stylesheet" type="text/css" href="style-logic.css">
+    <script src="script.js"></script>
+</head>
+
+<body>
+<header>
+    <h1 id="title">My logic puzzles (H)</h1>
+    <nav id="menu"><ul>
+        <li><a href="index.html">chaoticiak.github.io</a></li>
+        <li class="focus-start"><a href="logic.html">Back to logic archive</a></li>
+    </ul></nav>
+</header>
+
+<div id="changelog">
+<p><b>Page created <time datetime="2026-11-30">30 November 2026</time>.</b> Splitting logic archive.</p>
+</div>
+
+<div class="notecard accented">
+    <p>This page is part of <a href="logic.html">my logic archive</a>. Refer to the main page for instructions on navigating the archive, a listing of puzzle events featuring my puzzles, copyright information regarding my works, and so on.</p>
+</div>
+
+<section class="notecard callout"><h2 id="toc">Table of contents</h2>
+    <ul>
+        <li><a href="logic-h.html#haisu">Haisu</a></li>
+        <li><a href="logic-h.html#hakoirimasashi">Hakoiri-masashi</a></li>
+        <li><a href="logic-h.html#heteromino">Heteromino</a></li>
+        <li><a href="logic-h.html#heyawake">Heyawake</a></li>
+        <li><a href="logic-h.html#hidoku">Hidoku</a></li>
+        <li><a href="logic-h.html#hitori">Hitori</a></li>
+        <li><a href="logic-h.html#hitpoints">Hit Points</a></li>
+    </ul>
+</section>
+
+
+
+<!-------------------------------- HAISU -------------------------------->
+
+<section><h2 id="haisu">Haisu</h2>
+    <div class="notecard rules">
+        <p>Draw a directed path from S (start) to G (goal), traveling orthogonally and connecting cell centers. The path must visit all white cells exactly once. The grid is divided into regions, separated by thick borders. Each number <var>N</var> indicates the path must be on the <var>N</var>-th visit to the region when it passes the number. (The region containing the start S counts the start itself as the first visit.)</p>
+    </div>
+    <p>This genre was invented by TheGreatEscaper. I mentioned about him in my puzzle set <a href="logic.html#event-tga">The Great Abacus</a>.</p>
+    <div class="notecard callout"><ul>
+        <li><a href="logic-h.html#haisu-2020-05-23"><span class="puzzle-id">[2020-05-23]</span></a></li>
+        <li><a href="logic-h.html#haisu-2023-04-24hpc10-19"><span class="puzzle-id">[2023-04-24HPC10-19]</span></a></li>
+        <li>Other variants<ul>
+            <li><a href="logic-h.html#haisuforeshadow-2024-02-19"><span class="puzzle-id">[2024-02-19]</span> Forehaisu</a></li>
+        </ul></li>
+    </ul></div>
+
+
+
+    <section><h3 id="haisu-2020-05-23" class="checkable"><span class="puzzle-id">[2020-05-23]</span> Haisu</h3>
+    <div class="flex-area">
+    <div class="flex-main">
+        <div class="notecard rules">
+            <p>Standard <a href="logic-h.html#haisu">Haisu</a> rules.</p>
+        </div>
+        <p>Puzzlers Club has a series of events called "Logic Showcase", where people are invited to write a logic puzzle based on a particular prompt, then the puzzles are published and people vote for their favorites. (See <a href="logic-t.html#turnaroundabacus-2024-06-12"><span class="puzzle-id">[2024-06-12]</span> Turnaround (Abacus)</a> for another puzzle I wrote for such event.)</p>
+        <p>In this particular installment of Logic Showcase, the prompt is simply to write a Haisu puzzle. I decided to write this one. I intentionally kept it pretty simple; Haisu is a challenging genre in general, and I believe even a 7&times;7 can be pretty difficult already. (That said, I also tried to minimize lookahead.)</p>
+        <p>More importantly, I'm incredibly proud of the aesthetic theme. All the regions and givens are symmetric, except obviously for swapping S and G, but the solve is not similar at all; I don't even think you can say there are two halves to the puzzle. The regions are all rectangles, which feels clean.</p>
+        <p>Ultimately, I won the showcase with this entry. There are some talented constructors in Puzzlers Club that went far and beyond; I believe there was an entry that was 29&times;29 and had a "107" on the grid. In a sense, my entry was one of the easiest. But that also means it was one of the most approachable, so people particularly liked it. The aesthetic most certainly helped.</p>
+    </div>
+    <figure class="flex-right">
+        <a href="https://swaroopg92.github.io/penpa-edit/#m=solve&p=rVbvT9w4EP2+fwXK17qqHee3dB8WCrQ9oNCCODZaobAECGRJL5sAF9T+7X3jxLtOWHo69ZRda+bZGb839thZ/F0nZcp8PC5nnAk8Dufq76mffo6zKk+jjQ9JtqjZuK5uijLamN0kRZXNzrPkbiO2uc3fcvetLaeMsc87O+wqyRcp+3R2s7dVjB/fj/96CKrJROzy+iM/vd25ffNl/ufHTJZi5yA43D/cz+zr8YetzSNv+413WC9OqvThaC42b08mx1eHp9eh/c/2wcRpJp+5+2ly9e5hfPLHKO4ITkexJSxm2fgLa/rDmhXzi8z6EVt5dp8+WUxOR8/Nl+i5OY/i6XfWnKzMYGV+jZ7RHkTPlu1aUUzhhAqIyMEAkJyA3RXgCALAYgl4g1dcNcIAPBVDGkA4GOE7Q0CNMGYJVYyvBmAPXgn7WqBQKJ1nqt1Rra3aY6SBNVK171XLVeuqdk+N2UZ2hJRMOKBmU0jHYcLFHMpxXSY8CFeO5zHh+53j+0wEyKJygoCJEFKUE4bMFpBBDgw4SFTrCDjQ0zo2HKkdCadjAANOxwAGnI4BDDgdA5sbjggxjGuiASRQmlqiEBdocZ4NCd2kwkWFeB0d4aBgaEWVI0MkpJMgJMRJLU5CttSyJRIiNQOJVEnNQIKB1AwovVKL42YOUJkAjLxxPWlo9vigQxujdUCHts1yFXxNxzN7XPR4uscFUVcTpTV1TaKOJuqYPRTA1QEc0yHZzjIaJnWXk4IoVUH7julQEh09jHpc3YOzapV4HFLCX8o2F8vHYvl6scgJtBNgWKiHhch1qFc7NPcBHJvrXcWNXSXCXgBsS663JTe2pQgxKVWjXh8A5KCITlUpbanWUa2nSsync2g0im3wMB5k+f/2cGLiSLQWRX6+qMurZJaep0/JrLKi9tw2e3rYfT2/SMselBfFNzpn10TQXVZUlXWHZdf3RZmuegbD08vr1yJRVw9sQ10U5eWA0mOS530p6q7rQbOsnOV9qCqznp+UZfHYQ+ZJddMDLpIKd+PiJvvWj5TeD3JZJX2KyV0ymG2+Ssf3kfVkqX8sccF5dH2FUXPEmt32+NdXHWuOcH/tR80BXV+xZTFHHdVqkA1zuzMF7FM1gNCt7hLhsA86G+YZzDYt53stchjFzTGzaKJN9TaZ1rx4ANOWCPntdQvAyEbbs6gvi7ta31n0ap3jo6HIC2SD4gm6kMZKQxdGC6HpOyH4qNBCyGx1kLVGB8n7bR3Lz4aBgnC9gna5+H/6xvj9e/hfD5KnrsKL8hdFvuocwmtKHegvqt3oXYe/UtlG7xB/UcZE9mUlA11TzECH9QzoZUkDfFHVwF4pbIo6rG1iNSxvmupFhdNUZpHH09FP&a=RZHLqQNBEMRy8bkO3vn0J5bF+aexZWt4DwzSoVUD6/v+6H6NpbF1vfS1eWxrBBYaiaVGYaXRWGu+f+ZwUczQpLCtY6lFO0uT1raOtRYrxrqwS3tgfyue2BQON4WxKYygcBgTS23etcWxUrDisWDFCFaMs+KJXFgpKRwmhZEURlIYybtG0Xqi+KaeaNp6q2htfexSsWIUK8ZZ8UTzdX3e3BnNndHcGc1rxq/wP/z/+zw=">
+            <img src="logic/haisu-2020-05-23.svg" alt="(Penpa link)"></a>
+        <figcaption><a href="https://pzprxs.vercel.app/p?haisu/7/7/1771lai94ial80vo1s0vo0g2h2n12j2j3j2j21n2h2g">(pzprxs)</a></figcaption>
+    </figure>
+    </div></section>
+
+
+
+    <section><h3 id="haisu-2023-04-24hpc10-19" class="checkable"><span class="puzzle-id">[2023-04-24HPC10-19]</span> Haisu</h3>
+    <p class="subtitle">Part of <a href="logic.html#event-2023-24hpc">20th 24-Hour Puzzle Championship</a>.</p>
+    <div class="flex-area">
+    <div class="flex-main">
+        <div class="notecard rules">
+            <p>Standard <a href="logic-h.html#haisu">Haisu</a> rules.</p>
+        </div>
+        <p>Since part of the "hindsight" round is revisiting past genres, this is one of them. We couldn't resist making a throwback to our own rounds; this genre previously appeared in 19th 24HPC Round 11, written by Puzzlers Club.</p>
+        <p>This puzzle is actually valued fairly low, but I was struggling to find a clean logical solution. A lot of Haisu puzzles can be solved with intuition, not unlike Numberlink and such, so that might have been why it was valued low.</p>
+    </div>
+    <figure class="flex-right">
+        <a href="https://swaroopg92.github.io/penpa-edit/#m=solve&p=rVbtT9vIE/6evwL5axed39+k34dAeWmPQmhBHIkiZNIAbhPcn5MAZ9T+7Z3ZmdmsTejpdJUTa57Z9ewz4/U+s/j/qqinKoErcpWrPLhC19X/WP/kOiuXs2m+dViUi5Xqr5Z3VZ1vTe6KallOrsri69bId/1g2w23/fBwsOu52142Vkqd7O+rm2K2mKr3l3dHu1X/8W3/r4d0ORx6B+7qnXvxZf/Lm4/zP9+VQe3tH6eDD4MPpX/bP9zdOY333sSD1eJ8OX04nXs7X86HZzeDi9vM/3vveBg2wxM3ej+8+eOhf/6/3oiJjnsjx3OU48Pfc8Y/nEk1vy6dHyNnVt5PnxwVjHvPzcf8ubnKR+Pvqjlfm+na/JQ/w/04f3YC18lHzoEDlcGAygm1I7AcCTpgQePI0AEsxJF4nRlJgI5w7Ui7QTPt+CQOIONpSpf6vq/vvr6fAWPVBPr+Vt9dfY/0/UjP2YNEvDBUXhg5uY8hwwhALCBWXgRZaBC1AEyLZFqaKi+F3AhkykOSGmSwdTJIkkZskMA0TI4ABEgkQJwASC0QGwDTYpkW2SAAblhuYg3PRPJMBOskZh1gkBo6sKkzX4j6AKD4BAIAoYBQ+S5XBwzle5I2ho4lNHwSHr5OWgdCpxI6hdCphE5sEMO0RKYhiAVgcpEpiF2qzGYNtfZdHgEDuAkDyMd3eR0wYETyQaKxTIOPew0CWCeSdQKoQSjP4A6JZIfgq4+lBjEUPpHCJ1D4VAqPmyKTFDIg6glRzyIKBgDOBwwAwtqzWIMBQN6CZ70FMAAwA9+1gJfBNNfsUUghkxQSSC41BYFXgt8dJWe/hRCqE9nVwU+cACQXmM0HaQeSNu7EQBgEUKpAGATAIBAGWN5AM4Cv8EJ/i7v6Hup7rL/RBM+cXm/kw5PWBUF/N4LTEY4/Z1HNrhar+qaYTK+mT8Vk6eR0RtsjLd/9an49rVuuWVV9wzN1QwQZcvJlvWJfeXtf1dP1SGf69PPta5FwqOWkUNdV/blD6bGYzdqpaH1ruSZlPZm1Xcu6bOGirqvHlmdeLO9ajutiCXq4uCu/tSNN7zu1XBZtisXXorPafF2O7z3nydH/Eewbkqosb05Vc0CCIrKmmlPQqg95s4dSNXJAJvRZryf5YO6tzQs9jtYuq5IL9jHbYF6CSVW5OiLPIB81Z8rBdXb002g68+oBiBIPxKSs4LCKQSOL1efq60pEEB9dzaBPqGYVFIPYwubv6xQ4zIY8gnUeaFIeaG3IA9P7z3mYDqGTATQymzKgt+X+q3bid+i4nFDNiXVCEeATigCfUAT4hCLAJxQBPqE0ENUhwFpJgLWSAGslAqOVBPgwlwBanDQQGdZABFoDkW4NRF9pGusrBWBJpREbiL5SNJY6So6lzkzDM9+sY6aJwhNgTaZp3H0Q4CbFAGxfiA43NgRYx6kgLIKUAus4Ae6mZER3U1Q3bqBoxAbSIhiihps0Q+bVY5tE07iFI8DNHT3TAtwQEuBW0ewQbBHMCLYIJjS2CMSNWwSqAbcIJlNsESg5bhF0daRFIMAtAgFuEQhYu8q0CATszSctAhXeAqZFIDrcIhBRbhEoBW4RKDl7u0iL0Jz8o44/scBW9S80dj3YdW9QWvD+Qmyt0U3+V4TVGu36X6gokn0ppODdoKXg7copuF4qKjhfiCr4XtFVjNqVVmTVVVdc6oXA4lK2xo7GvZ8=&a=RZFbisJQFAT34nd/JPdxHmsJ7n8b9kzdcUCoQk51xDzPW89rLI2t+6Ufm8e2RmChkVhqFFaajbXm9WcL88SkNSatMWmNReuJTeFw3ditPbDQorXtY6nNyvqu2Dbmsc2KEax4LCaWClpPnCIuBYUtj31bh7mwUp6ilfxmW2H+omg9kbRG8lzjrHjiFD4v7ozizijujOItGM0/2ZeaZxhNazSt0bRG0xq/rd/w/+f9AQ==">
+            <img src="logic/haisu-2023-04-24hpc10-19.svg" alt="(Penpa link)"></a>
+        <figcaption><a href="https://pzprxs.vercel.app/p?haisu/7/7/17714m9uucip8o6uo6bu00r3h2g1s2g4h3r">(pzprxs)</a></figcaption>
+    </figure>
+    </div></section>
+
+
+
+    <section><h3 id="haisuforeshadow-2024-02-19" class="checkable"><span class="puzzle-id">[2024-02-19]</span> Forehaisu</h3>
+    <div class="flex-area">
+    <div class="flex-main">
+        <div class="notecard rules">
+            <p><strong>Variant rules:</strong> <a href="logic-h.html#haisu">Haisu</a> rules. However, each number <var>N</var> is only a correct Haisu clue <var>N</var> cells from the visit. In other words: each number <var>N</var> indicates that, <var>N</var> cells from when the path visits this number, the path must be on the <var>N</var>-th visit of whatever region it's currently in. (There must be at least <var>N</var> more cells along the path.)</p>
+        </div>
+        <p>Like <a href="logic-h.html#haisu-2020-05-23"><span class="puzzle-id">[2020-05-23]</span></a> above, this was also an entry for some installment of a Logic Showcase. The prompt was "foreshadowing clues", where a clue would only "happen" some time later along the solution. For example, given a directed loop, a clue might say something is true <var>N</var> cells later along the loop.</p>
+        <p>I had the idea of combining this with Haisu. At first, I actually took this more broadly; the foreshadowing didn't have to be a specific number. So I was thinking of "the next region the path visits is the <var>N</var>-th visit", in the same vein of a puzzle genre called Remembered Length. But the rules of the showcase seemed to forbid it, because clues "should also indicate the distance" to when they happen. So I modified it in the obvious way: a clue only takes place this many cells later.</p>
+        <p>I could have gone a more general route: each Haisu clue could have an independent number indicating when it would happen. For example, I might say "Haisu clue 3 will happen 5 cells from now". But I decided merging the two numbers was cleaner and more impressive.</p>
+        <p>I also recognized the possibility of a question mark clue (?), due to merging these two quantities. Either Haisu clue 1 will happen 1 cell from now, or Haisu clue 2 will happen 2 cells from now, or 3 in 3 cells, and so on. But when I tried it, I was getting a lot of ? = 1; it was the easiest to satisfy. So I decided not to pursue it for this showcase. Maybe in the future.</p>
+        <p>I actually posted this puzzle here on this archive before the showcase ended. I realized I didn't really want to bother with the competitive aspect; the showcase is just a reason for me to write puzzles. Turns out my puzzle got 3rd place out of 8, with 3 votes (the top puzzle got 4 votes). I'm satisfied enough with that. With how some showcases lean toward incredibly difficult entries, I try to pitch a reasonable one every so often that is nevertheless still delightful.</p>
+    </div>
+    <figure class="flex-right">
+        <a href="https://swaroopg92.github.io/penpa-edit/#m=solve&p=rVZbb9s4E333rxAIfNiHMl1S1wuwD24aJ+0mTtImyNaGESiuHCuRrawuTlZB+9t7SImypDj9sOhCNjFnZjQ8M+SQyv4ugjSkDh6LUUY5HpMx+bflTz0XUR6HvjZK0nAZRFlBh0W+TFJfmy+DJI/m11Fwr011ppt7TN/j3ozSI+GnpUUcZm+1o+Qx3ITp//R9bV2sbsJUG2urMFhnPoR5GMeZFixyqPNlqD0E+VLbRFmUZ8BRJh3Eq43xMYpj7SbUorXUjffUC1qykJo0vI2StRblv2VwektPRyO6COIspB+/LI/3k+Hj++FfGzefTPghKz6wq7vR3ZtPqz8/REbKR2P37OTsJNJvh0f7787tgzf2WZFd5uHmfMXf3V1OLhZnV7ee/s/BeGKWk1NmfZwsft8ML/8YTOuCzQZTwgklOv6czL6TebK6icj3KYmjdfhEqDEbPJef/Ofy2p/OvtHyciu6W/Gz/4xx7D8T3SX+VITjMiAlBhOKw5bCEgpjq7ClR+sVt+/hSY/PLYXeeQVzc8ngixxHctTleAGCtDTk+F6OTI6WHI+lzwF4c8Og3DSJr4uQpkm5BRYSWBbltl0D26bccWrgOJS7SFgC16Xc82rgeVTnYC0ABACuAAcA/QroAIYCBkDNAAJAzQACQM0AAoBiYKIZrDo0BBCtQ0MA0To09xCAqQCsHcBB2q5K20Xankrb8FCQOgVuIDlDJWcgbUOlbaAghopmoFSGKpWBaGKxK4B5DDWPsJjKImrdAFE3puqG7t7WjbVrIIDKRxK1FFGcD9uCmKBjKjcBLAUssLYVaxv5OCofsaYNMOFmKTcPS8IUURf5eCofB7V2Va0F2BYea8rUmrJOALh5zTtYOVetnACOAhbo2A03rIKjVsHuA1sBqw8sBcwOQGiznalZZ6qzDmvsUdbkg93LFDcALjqxyqcPVD4ygNrkcu80k1pYOdH9FYM+aNYU5zu31Zra7ep4sHjKAqCzZru0AHcRTZwhTRHdpm6wuMritqMJbk7zDiyutOC4uJKHxr4cTTna8jBxxFk4GEx1bOjWg233XyOc2jiWSZbE11mRLoJ5eB0+BfOc+NXd0bZ0dNWd1lHFSfIgzvodEZSJ+Hla1Lrodo27dWvpuYdfb1+LJEwdZRXqJkm/9ig9BnHcTUXe/x3VPErncVeVp1EHB2maPHY0K9zJHcVNkON7IVtGD91I4bpXyzzoUgzug95sq205vg3IE5H/KU6J6gr1/HJIy0PcWq3rlpbnuENP/HIsrtApwX0mLyXppEM8qEWhvpIOQrtfaTmDPK5liF8gVmW5Pq40Z/60vKBETPROvi1Esko2YFoREbi68qFoVaOyZMXX5L6ofRGQrIoYH1FJnKAaFV3s/qHMoQ6zIxFjm4gQqzyEtCMPkd4v59F8uvQywNfergyq5WL/6jvnV744CI5+cVuUp5SY6GwcZuVp9Rnyf0+Xp7rtk/Qnnb819tU7+h/anxwBLesu/Svt3rL29S96W5B92d7Q7uhwaPtNDtXLPofyRatD90q3i6j9hhes+j0vpnrR9mKqdudPZ4Mf&a=RZFbasRADATvst/9YY/eZzF7/2tsZ1tJwKACq2pg5nneeF7HcQL3Cz9kSwFLUeLUL9lS4bSocUY08OtLdsFvUcBVYWxda5gMki8NQi4T61J0GRyu0zhCBsWUQTFkcMQRHaSJCiGXlEuNVIWxreSNlEuqpb8KxZJBsWXUhdK5pF660XKZKLkc5SJH63YZG1UYG7lMjFwmRm4bWi5plhyjCmOj22ViXYq7x6XvX77w//f+AA==">
+            <img src="logic/haisuforeshadow-2024-02-19.svg" alt="(Penpa link)"></a>
+    </figure>
+    </div></section>
+
+</section>
+
+
+
+<!-------------------------------- HAKOIRI-MASASHI -------------------------------->
+
+<section><h2 id="hakoirimasashi">Hakoiri-masashi</h2>
+    <div class="notecard rules">
+        <p>Place a number 1&ndash;3 into some cells. Some numbers have already been given and may not be changed or erased. Each region must contain one of each number. All cells with numbers must form a single orthogonally connected area. Cells with the same number may not touch, not even diagonally.</p>
+        <p><strong>Penpa note:</strong> The original presentation of Hakoiri uses circle, triangle, and square (as in the pzprxs link). Due to technical limitations (Penpa cannot check for those shapes), the Penpa version uses numbers 1&ndash;3, as presented in the rules above. They are translated circle = 1, triangle = 2, square = 3.</p>
+    </div>
+    <div class="notecard callout"><ul>
+        <li><a href="logic-h.html#hakoirimasashi-2019-09-01"><span class="puzzle-id">[2019-09-01]</span></a></li>
+    </ul></div>
+
+
+
+    <section><h3 id="hakoirimasashi-2019-09-01" class="checkable"><span class="puzzle-id">[2019-09-01]</span> Hakoiri-masashi</h3>
+    <div class="flex-area">
+    <div class="flex-main">
+        <div class="notecard rules">
+            <p>Standard <a href="logic-h.html#hakoirimasashi">Hakoiri-masashi</a> rules.</p>
+        </div>
+        <p>Hakoiri? What the heck is this genre even? I have absolutely no memory of why I made this puzzle specifically. Did I just look through genres on pzprxs (well, Puzzlink at that time) and choose one that caught my attention? Did I see something on Puzzlers Club that inspired me to write this? I have no idea. (Quickly searching PC, this puzzle is actually the first mention of Hakoiri at all.) Not just that, I think the puzzle itself is highly unusual for the genre, requiring unusual global deductions.</p>
+        <p>Well, it's here. I might not have remembered how I got this idea, but I think the puzzle is very nice to solve. Previous experience with Hakoiri might not help.</p>
+    </div>
+    <figure class="flex-right">
+        <a href="https://swaroopg92.github.io/penpa-edit/#m=solve&p=zVZdb9s2FH33rxAE7KlMKlLWJ9AH56tb0HjJlixLDCNgZDlWIoutJCepgvS395ASZct2OhTDgEE2ce+h7uU51L2iii8LnsckwOVYxCIUl2NZ6u/35U+i8jpPyjQOjV/5g0jyZGfOC17MEjJYlDORh0Y046JMopuEPxgjZtFgx8KPjgk5TXkUG9lifhvnhUF3bCPJjELMYyOK07SAacQ8mhl5fJeIzJjxwhBZbIipgneNQZq20VORzw1uRCLL4qiMJwbI813jt0mcYXG+vHHOvxqZKI1SLKLZL2zfiB/jzJgk/E5kPE2/7pLfj47IlKdFTI6v7vcOHgZPh4O/3zvXtn0xnL67Pzi7uJ9c/kXPrOR9bg1TPzs5PdhL332srk9mg8f4MHZPCxHN0phPeHV9efycZkf+3WxK949n+/6UZ1bxxT8PHvfOPnzojZpdHPdGJjWJyfCn5vhbNfymADbuvVR/hC/VTTgav5LqYmn6S/PP8AXjMHwx+8wMVSBVeYjZdySAtC0QrAGuJwF7Cfj9tRzUomsxlKosK0GU2RuI28kDhlTxvFLjkRqZGs8hg1S2Gg/UaKnRUeMndc8h1FHfJjRAWiZTBi5hFnhIBwZhDOKVwxhhNoQrx3YI6/uN0/cJc6FGOS4lzINY5Xh9wnxshXJ8j9iWVTsw4DQxMOA068CAA921Y8NpssGA0zCAAadhDQNOsw4MOA03GHC0HohbOpANQBO1QLRZlDkeJDREWR8SHC3Bhri+Fkch29ayQQeA3kRslSZKA3R50IijAZo+aGKoH8Bp1qG+TwBox4Ojs/kunIYB9R04+mHhhQFAO3iMssra24KWDohSTZRCAtMSGMTZrTjIdrRsvJ+YqzfEhZ6lgwTualHIIq0d7KhOrVgHWk+AQqI6hiKG6hiKGNruKOhQXWJU7qh+PhRlSTVRCqLtXmMTma4dGCsJbEhonw/DbbYWJx3Z1PUDRoyjYxws6uq6drFvvk7gQ3agiQayEjUdeZurq8pF6rZ2Alm9WoIPOoGW7eE2X9/mIYGnE3iy+DQDD7I9vY4Hbl5bsNgqT7OWMbqQYCz7R22vfGXUspHN1uvYcg/aIgc3py1/xLg6xpUMVAxeF5fqpbGvxr4aXfUy8eQbs9cbMdTw2oU6/D8hOBLw8jcLkd4Ui3yKs/ImfuZRaYb16bQ608Hqo84My3zRIKkQn9Mk25ZAT3XA5C4Tebx1SoLx5O6tVHJqS6pbkU8kpZWJJ5y2XSnqi6MDRUkepV2ozJOOz/NcPHWQOS9nHeCWl/hCwTfJ524mfBp0CZS8S5E/8LXV5svteO2Zz6b6j1CE8nG9VEFYDUj1sT719FlOqjOc1CdhNZQH9cjEeYjTcb5I8WEiUoElGwwHXXPmy9OuNiV8qW6Q6H5znlqwh40N8wpmvVU3n2rkNBxV58SUi++paGmac/EI9jU56Udifgt9I3Nlh4iNiWIxEQ8LfXrLk3vwcxKQREuQZq1AWlsUSGH/rYJg/Fo/LeunPqb+/QfLP76HnpsGF/kPenw5uQ7rTu+iP+j2ldlt+BuNvTK7jm90sSS72chAt/Qy0PV2BrTZ0QA3mhrYG30ts663tmS13t1yqY0Gl0ut9vho3PsO&a=Rc7RCYUhDIPRXXzug6lVe2cR91/D30S4IHwcCeJa2/6noA7zYgUIa7deDSx07/4cz/3tJh0goynBcQxpSkl1PZBV6crgJCcnmdSvfbn/2wc=">
+            <img src="logic/hakoirimasashi-2019-09-01.svg" alt="(Penpa link)"></a>
+        <figcaption><a href="https://pzprxs.vercel.app/p?hakoiri/9/9/chi50kia9852c9g007v0o800o7v000j1b2c2i3l1l2i3c3b1j">(pzprxs)</a></figcaption>
+    </figure>
+    </div></section>
+
+</section>
+
+
+
+<!-------------------------------- HETEROMINO -------------------------------->
+
+<section><h2 id="heteromino">Heteromino</h2>
+    <div class="notecard rules">
+        <p>Divide the grid into regions of 3 cells each. Two regions with the same shape and orientation may not be orthogonally adjacent.</p>
+    </div>
+    <p>This genre was invented by Naoki Inaba. Being such a prolific inventor he is, any individual genre is relatively unknown, buried in the mound of all the inventions. I don't remember how I found this genre, but it was as early as 2015 because I made use of it.</p>
+    <div class="notecard callout"><ul>
+        <li><a href="logic-h.html#heteromino-2015-01-polyglot-99"><span class="puzzle-id">[2015-01-Polyglot-99]</span></a></li>
+        <li>Other variants<ul>
+            <li><a href="logic-h.html#heterominomultiplesols-2019-03-sio-02"><span class="puzzle-id">[2019-03-SiO-02]</span> Multiple Solutions</a></li>
+            <li><a href="logic-h.html#heterominoalmostunique-2020-11-25y-19"><span class="puzzle-id">[2020-11-25Y-19]</span> Almost Unique</a></li>
+            <li><a href="logic-h.html#heterominoalmostunique-2020-11-25y-20"><span class="puzzle-id">[2020-11-25Y-20]</span> Almost Unique</a></li>
+            <li><a href="logic-h.html#heterominosuspicious-2021-12-redsus-03"><span class="puzzle-id">[2021-12-REDSUS-03]</span> Suspicious</a></li>
+        </ul></li>
+    </ul></div>
+
+
+
+    <section><h3 id="heteromino-2015-01-polyglot-99" class="checkable"><span class="puzzle-id">[2015-01-Polyglot-99]</span> Heteromino</h3>
+    <p class="subtitle">Part of <a href="logic.html#event-polyglot">Polyglot</a>.</p>
+    <div class="flex-area">
+    <div class="flex-main">
+        <div class="notecard rules">
+            <p>Standard <a href="logic-h.html#heteromino">Heteromino</a> rules.</p>
+        </div>
+        <p>This puzzle is part of a hunt puzzle, <a href="logic.html#event-polyglot">Polyglot</a>. It's intricately interlinked with the structure of the hunt puzzle as a whole, so I don't really have comments for individual puzzles.</p>
+        <p>But wait, this puzzle doesn't even appear on the puzzle page for Polyglot! Well, uh, you'll figure it out. Read the solution page for Polyglot for more info.</p>
+    </div>
+    <figure class="flex-right">
+        <a href="https://swaroopg92.github.io/penpa-edit/#m=solve&p=vVVtb9s2EP7uXxHwaxmUpF4sCegHJ3E6BE3mbMmyRDAM2pZjJbLZ6iXJFLS/vXckXUm20w3YMAgiHz1HHe+Oek7Fl0rmCQ3g8hhllMPlAsJbsFDfyON1lZZZEh38kpRJrlbpWtFBVS5VHh3MllKV6WySyseDWDDuHTJ+OFLZX/eZKg/DcEwp/fX0lC5kViT07Pbh6ORx8Dwc/Pneu3Oc64vFu4eTy+uH+c0f/JKl73N2kQXr89HJUfbuY313vhw8JcPEHxVqtswSOZf13c3ZS7Y+De6XC358tjwOFnLNii/BVfh0dPnhQy+2MY97MRGE6puT8TcyU6tpSr7FJJnfJ0U1BZ6Me6/1b9FrPYni8VdaXzcwaODv0SsRIYlcSlyhJ6+vJ988+Z6ZAj0FxhZyPXFm1nCOMzi7iF5h5Hq81eOpHoUer2BHWjt6PNEj06Onx096zRDC4aFDeeiSSIDr0IWz8jUWzGswD6hwmMEOnKkDIWkezvYHhjUcckPsOlR4kMsGu8Y/zMAbnzz0wT8kqveCd5l5l4f9FvYhNqgCYh++qz6kjrgvADsWQ/x9G3/fpTyw/gOvwbgmMPFwH75O+65wMDYbJ2LHxulAnI7lBfIbLCg8N7i93rW1cqFuFvMggH1tLoAFszVkUEM8Rl03/gPzEOrJTT01bq9nyMOh3eijO9ajq0dfH2kfP7FeLxZQs84Fdfg/n0EtoAVSqGxSVPlCzpJJ8iJnJYmMcNuWDreuVtMk71CZUp+zdL3Pw8bUIdP7tcqTvSYkUa5vuEITicq86niaqnyOITX8s8yybia693WoWZrPsi5V5mnnWea5eu4wK1kuO8RUltApi2X6uespWW+VspTdoslHubUbtNlNOF975IXoOwZNUAfbVhjVA1p/jDpdjtaX0LfOo3qIbSsmhLq6b8RgpALgsIE32o7o2JCcAb6wGOAtQFOVySfDjKK4vsK2Sesj/TZCslJPEKh+TT+bRgtEqxjGUlRz9VjZteCQrKoMfh4qU1AM9Mex3w50CtbNJg/c3ubhNHkgNHkg2pMHpvev82j/MLaSgP/bviTMgbF/+Hf5r34Lf9tnXqzEVf4TlTfGbXqP1oH9idxb1n38G8puWbf5HSFjsLtaBnaPnIHdVjRQu6IGckfXwL0hbfS6rW6MalvguNWOxnGrtszjce87&a=TZHRDcQgDEN34ZuPxkCPzFLd/mvUviToJCQ/pXZI6PN8u06z5d0+1q31Zvck38mqX8HSjWR690iWfyVTKyven2Dlyi/dzBR7ZlXbxezhO5k9drLTU36p511kXHmXUysrde5A1ndYsXcg9oVdrP8xYkcYyDEnTNnoqR5AvIn09KGeLHMYMRsGPTPrg55RzP4j3uTHM+8a3OVkb3Ls9eOZM7AfVvon66vqnPN4yPqvLX6yzvcF">
+            <img src="logic/heteromino-2015-01-polyglot-99.svg" alt="(Penpa link)"></a>
+        <figcaption><a href="https://pzprxs.vercel.app/p?heteromino/8/8/c7h7j77b7b7j7c7f7e7e">(pzprxs)</a></figcaption>
+    </figure>
+    </div></section>
+
+
+
+    <section><h3 id="heterominomultiplesols-2019-03-sio-02" class="checkable"><span class="puzzle-id">[2019-03-SiO-02]</span> Heteromino (Multiple Solutions)</h3>
+    <p class="subtitle">Part of <a href="logic.html#event-sio">Something is Off</a>.</p>
+    <div class="flex-area">
+    <div class="flex-main">
+        <div class="notecard rules">
+            <p><strong>Variant rules:</strong> <a href="logic-h.html#heteromino">Heteromino</a> rules. However, there are multiple solutions, specifically <strong>two solutions</strong>.</p>
+            <p><strong>Penpa note:</strong> Since Penpa can only check for one solution, the Penpa link from the image also can only check for one of the solutions. Pray and be lucky. There is an alternate link below the image that accepts the other solution.</p>
+        </div>
+        <details class="notecard callout"><summary>Thoughts about the puzzle</summary>
+            <p>Obviously, the two solutions are obtained from each other by symmetry, since R1C4 must break symmetry. So just break it one way or the other. (Hint: The link from the image accepts the solution where R1C4 goes left.)</p>
+            <p>Honestly, this Heteromino is quite pretty. I don't think I often see a puzzle where all the black squares don't touch each other, not even diagonally.</p>
+        </details>
+    </div>
+    <figure class="flex-right">
+        <a href="https://swaroopg92.github.io/penpa-edit/#m=solve&p=rVRtb+I4EP7Or7D86U7rdvNOEml1om97qrbd9kqPbSOETDBNSoipk5RuUPe379gJRwK0d9KtQsZPHo/HnsHPZE8FFYx04bE1ohEdHkvT1Ouo3/rpx3nCfPQny5ng8zjl6LeLIsnjRcLQDU+KPOZp9jvpFXnEhY/CiPI8DkcxnaHA0HTvQDMPbuKvB5oxJKQRRRQJyw5RP2KCITgLypccZeuAh2gQxWGEeMrQhLMM5RF4pdmSCdiChTNEw5At8j/QeZHlaCHod5ieoDFDSRHOvh+Sr2dnZEqTjJHzu8ejk1lvedr79tG+N83by+mHx5Pr28fJ4G/9Wos/Cu0ycdOLq5Oj5MPn8v4i6j2zU+ZcZTyMEkYntLwfnL8k6Zn7EE314/Po2J3SVMue3L73fHT96VMnqKs17ATYwES9Oh7+wCGfj2P8I8Bs8sCyYoyJOeysyr/8VTnyg+ErKW830N3AG3+FDQf7FsRy1WB1q8FTg62roVsNngkDrLr0V2B1Ze+UPVPWULYPoUlpKnuirKasrewX5XMK++qmTXQLNjcgCcsBDFtLbDZxFzCcTPm4gOFcim9gG/zt2l9ip8YOrHXqtXYTw1qnXut4RO9qNd/E4GOvfeDeygpI3IUb3DVqvonBx6l9XMBejT3w8Woft4nBx618DM0khm7V2CDwvcG6xFCwgSrbsbKWso4qZ1f+j51OYFhKW+sHKvurv+DOwZXCIJ1RVogpDdmIvdAwx351/ZszLS4t5mMmWlTC+SKJ030R1lMtMn5IuWB7pyQpL/0boeQU9nNRtCKNuZjII234JU2Sdiaqc7WoMBZh0qZyEbe+qRB82WLmNI9axJjm0OmyKF60I7F0q5Q5bReNzujWbtDg1sd57eAXrN4AbpP8t1al55c9Un72W72ClNcg/wu/PJXqDzAm1pDguWy1IU84bCk5XSk1gAUE+inI9R84UPMSHVekrgG+rDHAO4BVpUZfKubKD8o+wXLvI7VaQjznz3B4tUx9Vy0MiEaBoItBpsWEz4raVZddq6cyqFes04Cd3ksDIq3TkLBKQ6I9acjs/ncajU68lYM3fK3+Lu0/tuhf1XL/tY+81ALn4h2Nbya36T1KB/YdsTdm9/Fv6Loxu83vyFgedlfJwO4RM7DbegZqV9JA7qgauDeELaNua1uealvecqsdhcutmiIPhp2f&a=TZDRrcMwDAN3ybc/ZD3LsmYJsv8aIWu6r4CBOwgU0+q+n8Z39TFaH9H61eBgTDkYKV/wkoNh28nZ5cgGcnTOpssxzzMHUz0TXOpJMNWT2Ft/8p9d7pXyC9mlfvLk6XUcLPy3j6Nj6bvkt6eam5yz0m8A3dSPPjf1sK/2rbjntvOk9513+8+TbicfcN52H57veQE=">
+            <img src="logic/heterominomultiplesols-2019-03-sio-02.svg" alt="(Penpa link)"></a>
+        <figcaption><a href="https://swaroopg92.github.io/penpa-edit/#m=solve&p=rVRtb+I4EP7Or7D86U7rdvNOEml1om97qrbd9kqPbSOETDBNSoipk5RuUPe379gJRwK0d9KtQsZPHo/HnsHPZE8FFYx04bE1ohEdHkvT1Ouo3/rpx3nCfPQny5ng8zjl6LeLIsnjRcLQDU+KPOZp9jvpFXnEhY/CiPI8DkcxnaHA0HTvQDMPbuKvB5oxJKQRRRQJyw5RP2KCITgLypccZeuAh2gQxWGEeMrQhLMM5RF4pdmSCdiChTNEw5At8j/QeZHlaCHod5ieoDFDSRHOvh+Sr2dnZEqTjJHzu8ejk1lvedr79tG+N83by+mHx5Pr28fJ4G/9Wos/Cu0ycdOLq5Oj5MPn8v4i6j2zU+ZcZTyMEkYntLwfnL8k6Zn7EE314/Po2J3SVMue3L73fHT96VMnqKs17ATYwES9Oh7+wCGfj2P8I8Bs8sCyYoyJOeysyr/8VTnyg+ErKW830N3AG3+FDQf7FsRy1WB1q8FTg62roVsNngkDrLr0V2B1Ze+UPVPWULYPoUlpKnuirKasrewX5XMK++qmTXQLNjcgCcsBDFtLbDZxFzCcTPm4gOFcim9gG/zt2l9ip8YOrHXqtXYTw1qnXut4RO9qNd/E4GOvfeDeygpI3IUb3DVqvonBx6l9XMBejT3w8Woft4nBx618DM0khm7V2CDwvcG6xFCwgSrbsbKWso4qZ1f+j51OYFhKW+sHKvurv+DOwZXCIJ1RVogpDdmIvdAwx351/ZszLS4t5mMmWlTC+SKJ030R1lMtMn5IuWB7pyQpL/0boeQU9nNRtCKNuZjII234JU2Sdiaqc7WoMBZh0qZyEbe+qRB82WLmNI9axJjm0OmyKF60I7F0q5Q5bReNzujWbtDg1sd57eAXrN4AbpP8t1al55c9Un72W72ClNcg/wu/PJXqDzAm1pDguWy1IU84bCk5XSk1gAUE+inI9R84UPMSHVekrgG+rDHAO4BVpUZfKubKD8o+wXLvI7VaQjznz3B4tUx9Vy0MiEaBoItBpsWEz4raVZddq6cyqFes04Cd3ksDIq3TkLBKQ6I9acjs/ncajU68lYM3fK3+Lu0/tuhf1XL/tY+81ALn4h2Nbya36T1KB/YdsTdm9/Fv6Loxu83vyFgedlfJwO4RM7DbegZqV9JA7qgauDeELaNua1uealvecqsdhcutmiIPhp2f&a=TdBRCsQgDATQu/Tbj8TVmJyl9P7X6GSdUEGYB05S7H0/Lc+lYzYd1vRq27O8YKejqcn2RE79bOVjdh59w57FPYY03KUX7p2zC+mdRvqPRn9VH/Yy0rk/HXTuCM7mDh/0MYtuF343jj7cpYwMzmYG3kZ3KQe8v5tZOzO77Ld0+fp/a3r/+DzPCw==">(alternate solution)</a></figcaption>
+    </figure>
+    </div></section>
+
+
+
+    <section><h3 id="heterominoalmostunique-2020-11-25y-19" class="checkable"><span class="puzzle-id">[2020-11-25Y-19]</span> Heteromino (Almost Unique)</h3>
+    <p class="subtitle">Part of <a href="logic.html#event-25y">25 Years</a>.</p>
+    <div class="flex-area">
+    <div class="flex-main">
+        <div class="notecard rules">
+            <p><strong>Variant rules:</strong> <a href="logic-h.html#heteromino">Heteromino</a> rules. However, the solution is not unique. Instead, there are two solutions, one being a symmetry of the other (rotation or reflection).</p>
+            <p><strong>Penpa note:</strong> Since Penpa can only check for one solution, the Penpa link from the image also can only check for one of the solutions. Pray and be lucky. There is an alternate link below the image that accepts the other solution, so you can transfer your work over without having to mentally do the symmetry.</p>
+        </div>
+        <p>The "almost unique" variant is inspired by <a href="logic.html#event-sio">Something is Off</a>, a hunt puzzle where each puzzle has two solutions (in many cases simply due to symmetry). I figured it's a silly idea to present a puzzle that's symmetrical, but the solution clearly can't be; but as it turns out, once you break symmetry one way or another, the rest of the puzzle is unique.</p>
+        <p>On retrospect, it's a really dumb idea. It might be interesting in theory, but it just sticks out as a sore thumb, even when you can explicitly tell where you break the symmetry.</p>
+    </div>
+    <figure class="flex-right">
+        <a href="https://swaroopg92.github.io/penpa-edit/#m=solve&p=rVRhT+M4EP3eX2FZOulOa9gkbdo00upUCuwJLRwc5XoQVZWbuiQ0icFxKKRif/uOnURN2sKddKs049fn8XjG8Zv0KaOCkR48tkEMYsLTMQz9dvWvekahjJiL/mCSCR6HCUe/DqKYpxLdJOFTxn4jg0wGXLjIDyiXoT8N6RJ5lmEZB6Z5YNm3B2Z/QkgtgMgilh6iUcAEQ5AGkiuOUh5lMuRJ+os1RDJgiIMRiM8kDRM2R1kaJvcofY1jJsXrIRoHoR8gnjA05yzVK2iSrmCJHzB/iajvs0f5OzrLINVHQV9heo5mDEWZv3w9JH+enpIFjVJGzm4fjo6Xg9XJ4J/P9l27fXOx+PRwfHXzMB//bV4Z4WdhXEROcn55fBR9+prfnQeDZ3bCupcp94OI0TnN78ZnL1Fy6twHC3N4FgydBU2M9MkZ9Z+Prr58aXnlaU5aHrYw0a+JJ9+xz+NZiL97mM3vWZrNMGlPWuv8L3edT11v8kbymw10NvDaXWOrj90OwW1HD51isIuha+ihV7j0uzDAqgt3DdbU9lbbU20tbUcQmuRtbY+1NbS1tf2mfU5gX9NxiOlAZAuKcPrEMmAzhfs13O0Rswe5KNwDf5WJ5mvYBp9u6aOwyl1j8LFLn04dg48qs8J1/24Vvw+5lTk4cK8ds8yhhpVPr8qzvraWTxv4TrUv+Nulf3uDLcOGeuFoK2wqDIc01kc11LajbVcfYU99u1bLszpab9Vj//x/cM/gGmHQ1DTNxIL6bMpeqC+xW1z5+kyDS7J4xkSDijh/jECCeyJUUw0yvE+4YHunFKku+juh1BR2pcgakWZczFVKG35Fo6hZie5mDcoPhR81KSnCxn8qBF81mJjKoEHMqITulwbhYzMSS7aOUtLmodEl3doNOl+VzlsLv2D9em1iqa+1zvtuPiD5V7fRH0h+BZI/d/NrpXgPY9KZEBxnEbRZHnHYUnGmVqcHC4gF8GQDx3peoWFBmgbgixIDvAVYnNT0W8Fcul4+IljtfaRXK4hj/gzJ62X6f9G2gKgdEHQuqDSb82VWupqqUw10BeWKqgzY6aMyIFJVhoJFGQrtKUNV97/LqHXfrRr6k7ficxn/sS3/rDb7r33kpRQ4Fx9ofDO5Te9ROrAfiL02u49/R9e12W1+R8Yq2V0lA7tHzMBu6xmoXUkDuaNq4N4Rtoq6rW2V1ba81VY7Cldb1UXuTVo/AA==&a=TZHbDcUgDEN34ZsPQnlllqr7r1H74twiIZ2jEFtque8n8yS7RrY2s6WcrDV4l4MNd+E9/Nz3bKNs5/3QvB9zcpgcHPXzKZ/Ymdoh/3NwXXJ0zyVHv6t/ga7sApeypCvLDse30ZGrRfvI1aJ9P/bhtYSf2QvzcND3v6rl6ySjk4yen1t4gzO7H4HneQE=">
+            <img src="logic/heterominoalmostunique-2020-11-25y-19.svg" alt="(Penpa link)"></a>
+        <figcaption><a href="https://swaroopg92.github.io/penpa-edit/#m=solve&p=rVRhT+M4EP3eX2FZOulOa9gkbdo00upUCuwJLRwc5XoQVZWbuiQ0icFxKKRif/uOnURN2sKddKs049fn8XjG8Zv0KaOCkR48tkEMYsLTMQz9dvWvekahjJiL/mCSCR6HCUe/DqKYpxLdJOFTxn4jg0wGXLjIDyiXoT8N6RJ5lmEZB6Z5YNm3B2Z/QkgtgMgilh6iUcAEQ5AGkiuOUh5lMuRJ+os1RDJgiIMRiM8kDRM2R1kaJvcofY1jJsXrIRoHoR8gnjA05yzVK2iSrmCJHzB/iajvs0f5OzrLINVHQV9heo5mDEWZv3w9JH+enpIFjVJGzm4fjo6Xg9XJ4J/P9l27fXOx+PRwfHXzMB//bV4Z4WdhXEROcn55fBR9+prfnQeDZ3bCupcp94OI0TnN78ZnL1Fy6twHC3N4FgydBU2M9MkZ9Z+Prr58aXnlaU5aHrYw0a+JJ9+xz+NZiL97mM3vWZrNMGlPWuv8L3edT11v8kbymw10NvDaXWOrj90OwW1HD51isIuha+ihV7j0uzDAqgt3DdbU9lbbU20tbUcQmuRtbY+1NbS1tf2mfU5gX9NxiOlAZAuKcPrEMmAzhfs13O0Rswe5KNwDf5WJ5mvYBp9u6aOwyl1j8LFLn04dg48qs8J1/24Vvw+5lTk4cK8ds8yhhpVPr8qzvraWTxv4TrUv+Nulf3uDLcOGeuFoK2wqDIc01kc11LajbVcfYU99u1bLszpab9Vj//x/cM/gGmHQ1DTNxIL6bMpeqC+xW1z5+kyDS7J4xkSDijh/jECCeyJUUw0yvE+4YHunFKku+juh1BR2pcgakWZczFVKG35Fo6hZie5mDcoPhR81KSnCxn8qBF81mJjKoEHMqITulwbhYzMSS7aOUtLmodEl3doNOl+VzlsLv2D9em1iqa+1zvtuPiD5V7fRH0h+BZI/d/NrpXgPY9KZEBxnEbRZHnHYUnGmVqcHC4gF8GQDx3peoWFBmgbgixIDvAVYnNT0W8Fcul4+IljtfaRXK4hj/gzJ62X6f9G2gKgdEHQuqDSb82VWupqqUw10BeWKqgzY6aMyIFJVhoJFGQrtKUNV97/LqHXfrRr6k7ficxn/sS3/rDb7r33kpRQ4Fx9ofDO5Te9ROrAfiL02u49/R9e12W1+R8Yq2V0lA7tHzMBu6xmoXUkDuaNq4N4Rtoq6rW2V1ba81VY7Cldb1UXuTVo/AA==&a=TZHLDcMwDEN3ydkHS/FPswTdf42QtYgYCPAeVJIH93l+hd9ldyvWerGrwCd8beetjc+7HGzI0XstNiwd96F7wPEbnVSGnJ5+5CcyMzOkMuS8P19y7EfuLzCyu8DI7jry9JAfXdBrdrHhNbvcUJ4MvFG6VzkY+924oe7fTe647x1SXdKN3f0n8Pu9">(alternate solution)</a></figcaption>
+    </figure>
+    </div></section>
+
+
+
+    <section><h3 id="heterominoalmostunique-2020-11-25y-20" class="checkable"><span class="puzzle-id">[2020-11-25Y-20]</span> Heteromino (Almost Unique)</h3>
+    <p class="subtitle">Part of <a href="logic.html#event-25y">25 Years</a>.</p>
+    <div class="flex-area">
+    <div class="flex-main">
+        <div class="notecard rules">
+            <p><strong>Variant rules:</strong> <a href="logic-h.html#heteromino">Heteromino</a> rules. However, the solution is not unique. Instead, there are two solutions, one being a symmetry of the other (rotation or reflection).</p>
+            <p><strong>Penpa note:</strong> Since Penpa can only check for one solution, the Penpa link from the image also can only check for one of the solutions. Pray and be lucky. There is an alternate link below the image that accepts the other solution, so you can transfer your work over without having to mentally do the symmetry.</p>
+        </div>
+        <p>In addition to the issues I mentioned previously in <a href="logic-h.html#heterominoalmostunique-2020-11-25y-19"><span class="puzzle-id">[2020-11-25Y-19]</span></a>, to make matters worse, Penpa doesn't support "almost unique" variants cleanly; it assumes all logic puzzles have one solution, after all. When this appeared in the contest, I asked LMI to accept both possible answers for the answer key. (Multiple possible answers have been used before for alternative interpretations of the answer key; for example, when counting "lengths of segments", some people count center to center and some people count the number of cells used, which differ by 1. Usually LMI accepts both.) But I can't tell Penpa to do the same thing.</p>
+    </div>
+    <figure class="flex-right">
+        <a href="https://swaroopg92.github.io/penpa-edit/#m=solve&p=1Vb9b9s2EP3df4UgYMCGqq1ISrYkoBicrw5B2zVrsiw1jECWmUiNLKb6aBIH7d/edyRdW07aDdh+GWzzno/H43snnajmY5fW0mM+fQPfg8UnAKIfj4b6R376HBdtKRPnN9nKWi2KSjk/j8uFalrnpCo+dvIXb9y1uaoTJ8tT1RbZeZFeORPuc/8pY095ePaU+1PP20hQd6VsnjnHuaylAypOe6OcRpVdW6iq+YnvOm0uHYWhdtSsTYtKzp2uKapLp7lbLGRb3z1zTvMiyx1VSWeuZKNXpFVzgyVZLrMrJ80yed3+6hx2oHpdp3eYnjsz6ZRddnX3zPv94MC7SMtGeodnH3b2rsY3++O/nofvhTh5c/Hkw97RyYf56Z/syC+e1/6bMqpev93bKZ+8XL5/nY8/yX05fNuoLC9lOk+X708Pb8vqILrML9juYb4bXaSV33yMjuNPO0cvXgwmtprTwcTlrqd/zJ1+cTO1mBXul4kr55ey6WauJ6aD++Ufyf3yPJlMP3vLkzWM1vBdcu8GgZsEnhuMtAmFMbE2Q26MCRlZMzTGLIhNSBxqw3zfWpOHschak5BxZqxYWRsnTFIWmHQssOtCigPTN8k9RqbHMz0e6JHr8RhyvKXQ454efT2GenylY/ahlfPQ4xxbcRSP4w4NQJcw3bEh5BEOA2DI0RjxoY0PET+y8cN4jSlmCHk6D1uvpZwB6BMWiF/txSNgyNQxHBgl0FgAWw4BcUAJdH7E0/XQGHmGK87g8w2DQ2B5Et6MH9n8I+SPcNEIRyNgm3+Evb5hxNBl1hjcvq2FrpHlHGLtyOoizqHNyUmjjSeN3HIQyC9sTQjTpdVrqQ42ZkS1tXkIx1ZXjBrGdq8IHCLLIQK32OqNoddiwYUnuOEP6wlh9hJitIF9T9g6C3DGf4sjrDV8BMNabuMZcjIbzziw0aixvZdggQ1/HW8xj5HfxvOIeFq9EdXc1oRwbGsSoyarGFpL7UQ5fXD2TR1gkdOshV1zJi22/rBrjbhPBHW31g7O9j4RDHqFqadgqA+1qsaIZzbeJ702njC1tcZUk5Veqq3lJsBtlZP2ovbmaL5T3YK7egz0ONStOaLn0GAwwTWh06P/Cf9/PjyZ8eB1cQqdN119kWbyXN6mWesm5pDYnOn5qm4xk3XPVSp1XeLQeiTDaqrnLC4rVctHp8hJR8N3UtGUm7R118s0U/WcKK39N2lZ9pXod4CeKyvqrOy72rro/U/rWt30PIu0zXuOWdrifaHJi+t+JlltlbJN+0VLr9Kt3fCusKLzeeDeuvo3wXOLrtb9Mk6WY2/5MumdqN7yCIfk62T5js7Iiet6wdRzF12JFxNVKmxJPqbPlgkWeBxwfw1P9TyhXeNkeHfBGWYw4BmgqdT5K+N5m0yWx55Le+/o1QTdhfoE8nqZ/m8Oejg2CoSzHkq7ubrqbCijs32sFdgVKxnY6UcykGklg6CRQegRGaTuX8vYeF/Z0hBPP5vL5f/DF5n/6iXhb59Wt7bBVf2DHl9Pbrsf6XR4f9DsG7OP+b/T1xuz2/4HbUxkH3YyvI80M7zb/QzXw5aG80FXw/edxqas271NrLbbm7Z60OG01WaTT6aDrw==&a=TVLbjcMwDNsl3/6wRVuWZym6/xqlTkxyQAASLEU93M/n2/K7bKCZ7TauRr7Ij3g0g4kfchSn1+YQT70XJxqkE5/a5HOJs9dUL2bYlGf6Pz3zo7gz05VJNJc/+VYmNXPN5qz1u5bzu3YhWsizmbmVuVkbLs7dQ356LebLj2aL9Mgfu6ErJ9jrqQ3qmpOaHd3ncMc7h4hRteigv3olotdeGP31JDd5qGFUPoY36P75O0y1RKDmgdEzbw9n083z90dPvuo+qUHvm/j4iVi1OyZ76U3/+Kqbpwa+5bjqz5Xf9wc=">
+            <img src="logic/heterominoalmostunique-2020-11-25y-20.svg" alt="(Penpa link)"></a>
+        <figcaption><a href="https://swaroopg92.github.io/penpa-edit/#m=solve&p=1Vb9b9s2EP3df4UgYMCGqq1ISrYkoBicrw5B2zVrsiw1jECWmUiNLKb6aBIH7d/edyRdW07aDdh+GWzzno/H43snnajmY5fW0mM+fQPfg8UnAKIfj4b6R376HBdtKRPnN9nKWi2KSjk/j8uFalrnpCo+dvIXb9y1uaoTJ8tT1RbZeZFeORPuc/8pY095ePaU+1PP20hQd6VsnjnHuaylAypOe6OcRpVdW6iq+YnvOm0uHYWhdtSsTYtKzp2uKapLp7lbLGRb3z1zTvMiyx1VSWeuZKNXpFVzgyVZLrMrJ80yed3+6hx2oHpdp3eYnjsz6ZRddnX3zPv94MC7SMtGeodnH3b2rsY3++O/nofvhTh5c/Hkw97RyYf56Z/syC+e1/6bMqpev93bKZ+8XL5/nY8/yX05fNuoLC9lOk+X708Pb8vqILrML9juYb4bXaSV33yMjuNPO0cvXgwmtprTwcTlrqd/zJ1+cTO1mBXul4kr55ey6WauJ6aD++Ufyf3yPJlMP3vLkzWM1vBdcu8GgZsEnhuMtAmFMbE2Q26MCRlZMzTGLIhNSBxqw3zfWpOHschak5BxZqxYWRsnTFIWmHQssOtCigPTN8k9RqbHMz0e6JHr8RhyvKXQ454efT2GenylY/ahlfPQ4xxbcRSP4w4NQJcw3bEh5BEOA2DI0RjxoY0PET+y8cN4jSlmCHk6D1uvpZwB6BMWiF/txSNgyNQxHBgl0FgAWw4BcUAJdH7E0/XQGHmGK87g8w2DQ2B5Et6MH9n8I+SPcNEIRyNgm3+Evb5hxNBl1hjcvq2FrpHlHGLtyOoizqHNyUmjjSeN3HIQyC9sTQjTpdVrqQ42ZkS1tXkIx1ZXjBrGdq8IHCLLIQK32OqNoddiwYUnuOEP6wlh9hJitIF9T9g6C3DGf4sjrDV8BMNabuMZcjIbzziw0aixvZdggQ1/HW8xj5HfxvOIeFq9EdXc1oRwbGsSoyarGFpL7UQ5fXD2TR1gkdOshV1zJi22/rBrjbhPBHW31g7O9j4RDHqFqadgqA+1qsaIZzbeJ702njC1tcZUk5Veqq3lJsBtlZP2ovbmaL5T3YK7egz0ONStOaLn0GAwwTWh06P/Cf9/PjyZ8eB1cQqdN119kWbyXN6mWesm5pDYnOn5qm4xk3XPVSp1XeLQeiTDaqrnLC4rVctHp8hJR8N3UtGUm7R118s0U/WcKK39N2lZ9pXod4CeKyvqrOy72rro/U/rWt30PIu0zXuOWdrifaHJi+t+JlltlbJN+0VLr9Kt3fCusKLzeeDeuvo3wXOLrtb9Mk6WY2/5MumdqN7yCIfk62T5js7Iiet6wdRzF12JFxNVKmxJPqbPlgkWeBxwfw1P9TyhXeNkeHfBGWYw4BmgqdT5K+N5m0yWx55Le+/o1QTdhfoE8nqZ/m8Oejg2CoSzHkq7ubrqbCijs32sFdgVKxnY6UcykGklg6CRQegRGaTuX8vYeF/Z0hBPP5vL5f/DF5n/6iXhb59Wt7bBVf2DHl9Pbrsf6XR4f9DsG7OP+b/T1xuz2/4HbUxkH3YyvI80M7zb/QzXw5aG80FXw/edxqas271NrLbbm7Z60OG01WaTT6aDrw==&a=RZLRDQMhDEN36TcfEAfIzVJ1/zXOUVyQTspTahsL+v3+Wn4fG97Moo1PI69m6OKHjGLj3rZ4Xz21hnHZXTy4N7HdnGRfYpCV6dxP7bkzVz6nLeUs5i+dxXn35D3F9C55OW09xZveULdNfUhPn22dmxzSB/uEOnMeb/KjzsE7icvourfguSfn4V459GFUf/TBffXP39ErPyd6dUOnd1RmzuPlxJDXqDfpOcF3OozqAL4XXF6+EfReOeHyUotZPeHU/PXJU924A9+p2Mh/PfvPuofMw8xz68+V3+8F">(alternate solution)</a></figcaption>
+    </figure>
+    </div></section>
+
+
+
+    <section><h3 id="heterominosuspicious-2021-12-redsus-03" class="checkable"><span class="puzzle-id">[2021-12-REDSUS-03]</span> Heteromino <span class="redsus">(Suspicious)</span></h3>
+    <p class="subtitle">Part of <a href="logic.html#event-redsus">RED SUS</a>, a puzzle in <cite>Silph Puzzle Hunt</cite> in 2021.</p>
+    <div class="flex-area">
+    <div class="flex-main">
+        <div class="notecard callout">
+        <p style="text-indent: 0;">Rules</p>
+        <ul>
+            <li>Divide the white cells along the dotted lines into regions of size 3.</li>
+            <li>Regions of the same shape and the <span class="redsus">same</span> orientation are not orthogonally adjacent.</li>
+        </ul>
+        </div>
+        <div class="notecard rules">
+            <p><strong>NOTE:</strong> The above text <em>is</em> part of the puzzle.</p>
+            <p><strong>Aha required:</strong> This puzzle was originally presented in a puzzle hunt. There is some "aha moment", something not explained to you, that you have to figure out in order to be able to solve this puzzle. If you wish to skip the aha moment, click the spoiler below.</p>
+            <details class="notecard warning"><summary>Aha moment</summary>
+                <p>The <span class="redsus">red text</span> is wrong and has to be negated. The correct second rule is:</p>
+                <blockquote>Regions of the same shape and the <em>different</em> orientation are not orthogonally adjacent.</blockquote>
+            </details>
+        </div>
+        <p>For RED SUS, I initially only contributed <a href="logic-f.html#fillominosuspicious-2021-12-redsus-01"><span class="puzzle-id">[2021-12-REDSUS-01]</span> Fillomino (Suspicious)</a>. Then I tested the puzzles that lovemathboy wrote. I felt one of them (a Slitherlink) wasn't fun or cursed enough, and we decided to replace it. I also noticed there weren't enough region division puzzles, so I wrote one such puzzle. I don't know why my thought led to Heteromino, as it's a relatively unknown genre, but its rules are certainly simple and yet easy to play with.</p>
+        <p>When I was adding this puzzle to this archive, I had to solve it again, and somehow I was struggling so hard. So I guess it's cursed enough? More likely is just I missed several deductions that should have been clear.</p>
+    </div>
+    <figure class="flex-right">
+        <a href="https://swaroopg92.github.io/penpa-edit/#m=solve&p=1VXbU+O2F37PX+FxX9pZAZZkx5eZPgQIeymwgZChxJPJOMaJDU6Uny/Az8zu375HF+M4Cds+tA8dx9KXT0fnZp2j/H9lkEUIG/xnGghmeExA/CVOV7yc589NUqSRp32Kiihjy2TFtF+HZb5OwoSV+W+oVxYxyzwtjANWJOE0CR41nxgEH2BycN0/HY6GBwadoLgo1rl3dKTkQOxwkRRxOTtM2FHKFkl4GBfL9Jf4zU7+ZuWg1pdF98CCPnQSR+GjlrMyCyNtzjJtXqapdh8VQZLmWjBjZaEVcaSty2pcjdPoEH09O0PzIM0j9OUuPj9hvefT3p9PTjEe449G+dm4fTh7+HC9/ONzQjN8dukMLgYXCVn0Pp0cX3X7H7qDMh8V0dPVEh8/jMY388HtwiX/71+OzWr81bC+jOdHT73R7x1fJW7S8XWiI/FiffK96n/3ASA66bxW195rNfX8yTdUjRroNHDovepmV/dMpFuGnIiYulhMtiUm1xQTNiSLsfqPHTkTuQmbUhybrpwtvg5mLr1XGLEY78R4JkYixhvwBVVUjKdiNMRoifFcyPTBUUJsRExwgUC4JgYMZgUmgKnCFBHLltgCeVvJ23DkamzB0bMh3HqvBRngmDiNTm6LgPuAqeEiipW8222wA3tdtZdjR/nggA+u8gHkG2w18twH5SeloN+SewU2pX6YAUufKfjTYPCBqL0cb8pb8GmELe6z0okpYMlTA2QUFjKG2ku5LSVjmoDhUwoeb2CQocoHKA6KlQ8YfONHQfCw9w2DjKFs2RC7A8dC5MeFPKgc2jw/NQYZW+WHQg5NlTeTf3epk1BzA4MMVfrBT6L8hBlwrYefjRqDDOXfFw7UrThWJ2I0xdgVx83mhdHp+BArb1ftx/rvcdAfoBPoOUuneZnNgzCaRi9BWOie7FKbKy1uVS5nUdaiUsbWabLap6FeapHJYsWyaO8SJ6P7xXuq+JLuFVnZ0jRj2T13qeGfgzRtRyIunRYVJlmYtqkiS1r/gyxjzy1mGRRxi5gFBVxQeZys25qi1VYqi6CdtOAx2LIGt07tzreO/qKL16fwtUTTdr2qh6qPXquvo+oKuvaFVw150/Z1HZmiN4peTwD2G3gr1jk6kSQ2AF8qDPAOoMzK9FwyA8+vbpDO7RyL3RzqS/YEjopt4n/IljMIxdc3kiFX8vKePZZKFhTqyzKF65elDJLB9WF+2/RkCP06BG5ZhQBXdx0ChzIEjvaEwCP7l0Nw94cgP5fxN2/Wf+ri+8tu9aIKnGU/qfFmcZveU+nA/qTYN1b38e/U9cbqNr9TxtzZ3UoGdk8xA7tdz0DtljSQO1UN3DuFzbVu1zb3aru8uamdCuemNovcn3R+AA==&a=RZPbrQMxCAV7yfd+xAc/a4lu/21kuD52pEiMEB5gRT6fvyd/LxU9Un/K64EbvMz9UbzNAy7mBcdm3knDPH9veadazdRXe4iq9tT41RDVppkZmj0Vf7U/uR8Pveqpgbs2N5zNTqJaM6fTO9Ln+pPHecucw3vRR91zJg87yWnYSU8NOzvfp3t+orr9RA3PnDztH3imPfTXtIf+mt6Xnpp2zmTXJ6+TZ6/zlhhv98LxezvIexdy8fa+c8GeZ7Hjcs3i7fETg/tITvfxZAxuZbOuJwo12t8qStb4bbJcTy7Kqa/kd6/0BTe3mV24ucu+wyg5z/622ec6k8MecuF7Dm7z+onh+8x4ndx1hOckhm87fdGc52ajHqaG290csPdNbp6ZGw7udTPz/9/t/sPl7+8L">
+            <img src="logic/heterominosuspicious-2021-12-redsus-03.svg" alt="(Penpa link)"></a>
+    </figure>
+    </div></section>
+
+</section>
+
+
+
+<!-------------------------------- HEYAWAKE -------------------------------->
+
+<section><h2 id="heyawake">Heyawake</h2>
+    <div class="notecard rules">
+        <p>Shade some cells black. Black cells form a "dynasty": black cells may not be orthogonally adjacent, and the remaining white cells must form an orthogonally contiguous area. No horizontal/vertical segment of white cells may span over two or more thick borders. Each number indicates how many black cells are in the region (outlined by thick borders) containing the number.</p>
+    </div>
+    <p>The original version of Heyawake, <a href="https://www.nikoli.co.jp/en/puzzles/heyawake/">defined by Nikoli</a>, uses only rectangular regions. The rule about white segments can therefore be phrased in two ways: "may not span over three rooms" or "may not span over two thick borders". They are equivalent for rectangular regions (and more generally, for <a href="https://en.wikipedia.org/wiki/Orthogonal_convex_hull">orthogonally convex regions</a>).</p>
+    <p>But then people experimented with non-rectangular regions, including non-convex regions (such as U-shaped ones). Then these two rules diverge, and people opted to take the latter approach with counting thick borders. (This also allowed people to put in internal walls that don't divide regions.)</p>
+    <p>Originally, this ruleset was called "Heyawacky", to emphasize the wacky nature of the rooms. Over time, Western authors ditched the term and simply called this Heyawake. (As far as I know, Japanese authors had always stuck with rectangular rooms.) As for me, I resisted for quite a long time, still calling the ruleset Heyawacky. But ultimately I decided it wasn't a worthwhile fight, and here we are, that ruleset is called Heyawake too.</p>
+    <p>I think I'm drawing the line at internal walls, though. At that point, might as well de-couple the walls and the regions; each counting clue should give a cage shape telling there are that many black cells in the cage. The cage doesn't have to be a room as outlined by the walls; it can be just some portion of it, or it can even span over multiple rooms.</p>
+    <div class="notecard callout"><ul>
+        <li><a href="logic-h.html#heyawake-2018-05-24hpc-17"><span class="puzzle-id">[2018-05-24HPC-17]</span></a></li>
+        <li><a href="logic-h.html#heyawake-2020-05-09"><span class="puzzle-id">[2020-05-09]</span></a></li>
+        <li>Surveyors Heyawake<ul>
+            <li><a href="logic-h.html#heyawakesurveyors-2012-04-07"><span class="puzzle-id">[2012-04-07]</span></a></li>
+            <li><a href="logic-h.html#heyawakesurveyors-2013-05-deception-11"><span class="puzzle-id">[2013-05-Deception-11]</span> (Prototype)</a></li>
+            <li><a href="logic-h.html#heyawakesurveyors-2013-05-deception-12"><span class="puzzle-id">[2013-05-Deception-12]</span> (Prototype)</a></li>
+            <li><a href="logic-h.html#heyawakesurveyors-2020-11-25y-01"><span class="puzzle-id">[2020-11-25Y-01]</span></a></li>
+            <li><a href="logic-h.html#heyawakesurveyors-2020-11-25y-02"><span class="puzzle-id">[2020-11-25Y-02]</span></a></li>
+        </ul></li>
+    </ul></div>
+
+
+
+    <section><h3 id="heyawake-2018-05-24hpc-17" class="checkable"><span class="puzzle-id">[2018-05-24HPC-17]</span> Heyawake</h3>
+    <p class="subtitle">Part of <a href="logic.html#event-2018-24hpc">18th 24-Hour Puzzle Championship</a>.</p>
+    <div class="flex-area">
+    <div class="flex-main">
+        <div class="notecard rules">
+            <p>Standard <a href="logic-h.html#heyawake">Heyawake</a> rules.</p>
+        </div>
+        <p>Okay, this is a bit awkward. I looked at this puzzle when putting it to this archive, and tried to solve it again, because of course. And I don't actually remember the solution path; I was struggling to solve it again. (To be fair, the point value might have reflected this; it was 27 points when puzzles in the earlier half were in the 10-20 range.) I still don't know what I was thinking. <a href="https://docs.google.com/document/d/1WW2WKuCNrakIXDomgt5onrL38H1FAWU0onLa-3KXF0M/edit#heading=h.cedp41sslnva">River theory</a> helps with this puzzle (although not that much). But also, this was written in 2018, river theory was much later. Could I have bifurcated a whole lot?</p>
+        <p>Aesthetically, this is a pretty silly puzzle. I'm pretty sure I came up with the top-left region and the bottom "river" separately and put them together. The top-right half is rotationally symmetric by itself, which suggests I might have managed to come up with quite a lot of black squares but needed a few more to disambiguate, so I added borders where their counterparts were "useless".</p>
+        <p>Either way, it's still a puzzle in the set, however bizarre its history is.</p>
+    </div>
+    <figure class="flex-right">
+        <a href="https://swaroopg92.github.io/penpa-edit/#m=solve&p=1VZdT9tIFH3Pr0B+7VT1zPhb6kP4aoUKCwssC1GETDAk4MStkwBr1P72njv2ncRJ6GrVp1WSyT3X9v0+45l+m6dlJqRLX88V+MfHg0Q/FQXmR3r6nI1meZZsfc7+SZ/Tx0x057NhUSZbg2FazEaD61H6uNVTrozeu/575X0+3nkvw74Q4o/9fXGX5tNMHFw+bO8+dp/3un9/8K+0Pj+6e/ewe3L+cHvxlzxxRx9K9yiPJofHu9v5u0/V1eGw+5TtZcHxtBgM8yy9Tauri4OXfLIf3Q/v5M7BcCe6Syfu9Ft0Fj9tn3z82Ok14fY7PUc6wlH4Saf/ozr90XMcEfU7r9WfyWt1nfT630V1vhCjhXiavGI9Sl4d7TpJz9EO6kJmsKxrPL2q8YOWBraksXhp1n2zKrOewaGotFl3zeqa1TfrF3PPHuJQUgqlfCdRMAlBKB03QMdC+QjBAF8LFYQNCEI0UDYggoGYDcS+0G5jAILQqjEAQWjdGIAgtN8YgACgGCgAfgZOte8x8AAaPxAAUIwaBABs2ifTEYMIgMPxEU6AIhsQuAAcgYdnLNBw6rE1iWc0h+PCqeTqxIja5bRDFCTmggQoVcil8lDEgIuoUV6PDWCBggFoodgAnELBIBJQMIAf2SSnJGgk2Y+EadkUREkPgE1LhCObIiqpADgcar1sCq8UrHnslFjqcTgebvP4Ng8GuPAKXVgCcMr9MSDgQAOkEHAKAZIL2U9IuwHHFiHQBYCfiAMlELOfGIHGnHZMhWc/MfzE7CdCbBaESCGyseGZ0CYHpzw7SiE2Il0NYE3ZZuEZxX6oVMoWHoCoWzvFJLo8Yi5GzBY+pHxsqWA6tBWlurFpTYXniUfnrAGNzkHBAMPHndPYY6FY4pzkCIhmmrmgwQXmNgQMOd+GbmvuNgQANo1uay4IBAAOB1Frj9noERvZNAGPqanJgAUwrdk0MoWCNweiGYeDwkPBAClw4TUKDwUD+FFsWiEc3sUMsGlTqewVEEMzMTTIpJlMEBbcNlFb1qPBuJUBbQHcRvMe4zmIaE/kNkZocGQnEVMV24mn6WUQYChCtuYRS+xQANidAtsTFAyIp3Z3oQ3FGiA28jPY7FTIoxwSszgFGkvXjgvtYtwSl0bM7iEwwDWAAMCjrDGw9caFd8iFeZPsmNUza2DeMCG98DqdHtpM7/72x///6fDaxxvemRb59XRe3qWD7Dp7SQczJ6lPIMtXnGRWzhvVZD6+ycrWXXlRfM1Hk00G+FJLObqfFGW28RIps9v7t0zRpQ2mborydiWm5zTP26mYI1xLNRiVg7ytmpWjFk7LsnhuacbpbNhS3KQzHPemw9HXtqVsslLLWdoOMX1MV7yNF+X43nFeHPPrabRL02ksTqquqD7hwLR0XhPVCY5jh0m1R6cxOrlJcx4yNymIe41I6gtzA2l3aq10IR81MsRLiHVZrr/UmuOkV50Jhxxtm6dJdMbFEyKtAyE8KMY3yKXnLFWjvjKd3xaP8+ZeGHTG8xyH4CIvUI06XHCsW+dwyjlEixz0IgcS6xRI2pACZfbbKZhGbQg+3hx83Sn3P52Wf/+c+6871UtD7qL8Bb8XF1fVG2gO7S+YvnR1k/4NUi9dXdWvMZiCXScxtBt4DO0qlaFaZzOUa4SG7g1Ok9VVWlNUq8wmV2vkJlfL/O71Oz8B&a=VY3LDcAgDEN34dwDkA/NLIj91yjPt0roybKNs3cbfbTn0uAoOOVMOdbFKTp0+R4wlEbC1K8kNaS9F07krAaeOslMrotFeaFeysVacaq8nWf/3vkA">
+            <img src="logic/heyawake-2018-05-24hpc-17.svg" alt="(Penpa link)"></a>
+        <figcaption><a href="https://pzprxs.vercel.app/p?heyawake/10/10/1560ucsjpj02h040g2e3cfc0c0cueovvfvvu3m33g3">(pzprxs)</a></figcaption>
+    </figure>
+    </div></section>
+
+
+
+    <section><h3 id="heyawake-2020-05-09" class="checkable"><span class="puzzle-id">[2020-05-09]</span> Heyawake</h3>
+    <div class="flex-area">
+    <div class="flex-main">
+        <div class="notecard rules">
+            <p>Standard <a href="logic-h.html#heyawake">Heyawake</a> rules.</p>
+        </div>
+        <p>I read up on <a href="https://twitter.com/agnomy/status/1246741741777997824">a Twitter thread</a> by <a href="https://twitter.com/agnomy">@agnomy</a>, which detailed a new theory in Heyawake. I then wrote up <a href="https://twitter.com/chaotic_puzzles/status/1259012122878423041">my own version</a> in English, with this puzzle accompanying it. It started a whole new kind of Heyawake puzzles using this "penalty theory" technique. In addition, several people extended my work into better write-ups and guides: <a href="https://tck.mn/blog/penalty-theory/">one by tckmn</a> and <a href="https://docs.google.com/document/d/1WW2WKuCNrakIXDomgt5onrL38H1FAWU0onLa-3KXF0M/edit#heading=h.czfcddt6p42n">one by Teal</a>.</p>
+        <p>Some time before this, I had also come up with gridpoint counting argument for Nurikabe, which is a sort of "penalty" theory, accompanied with <a href="logic-n.html#nurikabe-2019-05-19"><span class="puzzle-id">[2019-05-19]</span> Nurikabe</a> to illustrate it. In addition, there was also something called <a href="https://docs.google.com/document/d/1WW2WKuCNrakIXDomgt5onrL38H1FAWU0onLa-3KXF0M/edit#heading=h.cedp41sslnva">river theory</a> for Heyawake. Penalty theory (for Heyawake), river theory, gridpoint counting argument; they are all based on deep mathematical theory embedded in logic puzzles, and it's so cool to discover them. I would later present some of them in <a href="math-in-puzzles.html"><cite>Mathematics in Puzzles</cite></a> &mdash; originally an online talk in April 2024 presented in ThinkyCon (a conference for thinky puzzle game developers), later turned into an article in its own right.</p>
+    </div>
+    <figure class="flex-right">
+        <a href="https://swaroopg92.github.io/penpa-edit/#m=solve&p=tVXvb6M4EP2ev6Ly1/VqbQPBQdoP6a89VW2u3bbXa1EUuQlpaEjoEtL2qHb/9n02JgkJ3dNpdUJY857NzJuBGRbfliqLqKQ+9RhllONyYbkMdxs2bs3r6yrOkyjY+yP6R72oaUS7y3ySZsHecKLSPB4OYjXdCwUT7CPzPrJOn1L65/ExHatkEdGT28f9w2n35aj79yfvznGue+MPj4cX14+jm7/4BYs/ZayXyPnZ+eF+8uFLcXc26T5HR1H7fJEOJ0mkRqq4uzl5TebH8mEy5gcnkwM5VnO2+CavOs/7F58/t0IrtN8KCSeUCNyc9H8Ulz9CQqjst96Kr8FbMQjC/ndaXK9NuTYvgzesveCNiDYJ4EgSlET7ocTpGKYicI6b07dmPTarMOsVnNHCMeuhWZlZPbOemjNHiMFdj3LPJ4HQLj2f8jZiGNDuUC65BRLvpeNY0HGoYF4JYFDBrQMYVAjrAAYVDrPAYQDWGwwAUQEBYF3DAHAr4AJUcRzEcVCRErQBqqBC76wUwIFYaUMcXqmWkMOqfHxkKleZogb+qgYOamAdcE+gOpUDDzXwrGqOTxSEBS5K5dlMuSspiAogjisr0Aao4ujCuzYf7uEZv3Lgw7W/EoqgfhXUhxxpq8MlhK6APiZXQiFn5UC79owcvPIb8+IPzOqatW0+CF9/e61WKKCwdkHk/4nRKWgKskiTwWKZjdUwGkSvapiToGzazR0S5NnSUvPl7D7KaqeSNH1K4nmTg2qrRsYP8zSLGrc0GY0e3nOltxpc3afZaEvTi0qSeipm2tWoYZwNkzqVZ3ENqyxLX2rMTOWTGnGvcszGxSR+qnuK5lu1zFVdopqqrWizdTm+t8grMXfoYLC19QDrBEWXFl/KOVSNOFpcYIKdBUVPDzA97FwzZswhAfPImhz2jTmg2QM7zRjsnrVh3sIsyzI4LZnzICyuKNGB9s3T2iSz9BlKSyEaD9PZPXIJyUY1yp3FcpROl9Xw1I8uE/wx0iRFNbQ/rodpt8zhsspBrnNw1jlos0xBWw0p6Mx+P4XkKW0Sj79ak/jyTbH/9IP5/d/Hv06UV9vcafaL/l5vbtMNbQ72F52+sdvEv9PUG7vb/E4Ha7G7TQy2oY/BbrcyqN1uBrnT0ODe6Wntdbuttartztahdppbh9rs77Df+gk=&a=VcvBDQAhCETRXjh7UFkEayH234b8vZmYF8zMZMroXVqpv1bOBbvQASTK17iMinmxJnzAwgmcXjALrh1yWj7vXA==">
+            <img src="logic/heyawake-2020-05-09.svg" alt="(Penpa link)"></a>
+        <figcaption><a href="https://pzprxs.vercel.app/p?heyawake/8/7/060o00000081g2000000-121g">(pzprxs)</a></figcaption>
+    </figure>
+    </div></section>
+
+
+
+    <section><h3 id="heyawakesurveyors-2012-04-07" class="checkable"><span class="puzzle-id">[2012-04-07]</span> Surveyors Heyawake</h3>
+    <div class="flex-area">
+    <div class="flex-main">
+        <div class="notecard rules">
+            <p><strong>Variant rules:</strong> <a href="logic-h.html#heyawake">Heyawake</a> rules. However, in each region with clues, treat one of the clues as a Heyawake clue: it counts the number of black cells in its region. All other clues are Minseweeper clues: each counts the number of black cells in the 3&times;3 area centered at it.</p>
+            <p>Note that it is possible multiples clues can be the Heyawake clue. However, only one of them can be "the Heyawake clue" for the region; the others must also be valid Minesweeper clues. That said, it is also possible "the Heyawake clue" is also a valid Minseweeper clue, which means the region may have multiple valid clues to be the Heyawake clue. This is acceptable. The solution only expects the black cells to be unique.</p>
+        </div>
+        <p>I have no idea how I came up with this variant. I mean, it was in 2012, over a decade ago! That said, it seems that it was received well &mdash; Prasanna commented on my original blog post that it was a "wonderful variation". I think it's a combination of many things. The Minesweeper clues were likely inspired from Smullyanic Dynasty (which I used in <a href="logic.html#event-deception">Deception</a>, see <a href="logic-s.html#smullyanicdynasty-2013-05-deception-05"><span class="puzzle-id">[2013-05-Deception-05]</span> Smullyanic Dynasty</a>). I also liked the ambiguity of whether a clue is Heyawake or Minesweeper; in particular, the "one is lying" aspect led to some tricky logic. Many years later, I would learn that Nikoli's <a href="https://www.nikoli.co.jp/en/puzzles/usowan/">Usowan</a> was similar in some respects, most notably the "one is lying" aspect &mdash; and it also uses Minesweeper clues! &mdash; although I executed it differently.</p>
+        <p>I would later try different variations of the ruleset, and I wrote some puzzles using the new ruleset for Deception (see <a href="logic-h.html#heyawakesurveyors-2013-05-deception-11"><span class="puzzle-id">[2013-05-Deception-11]</span></a>). On my blog post in 2013, I even called it "the final version" of the ruleset. Hahaha. It was ridiculously complicated, with two kinds of clues each having two possible meanings, and lost the charm of "one in each region is different". I came back to my senses and went back to this original ruleset when it appeared in <a href="logic.html#event-25y">25 Years</a>.</p>
+        <p>If you follow my blog from the olden days, you might notice that this puzzle is present here while other puzzles chronologically near this aren't in this archive yet. The main reason is so I can have the "real", current version of Surveyors Heyawake. I also consider this variation associated with myself strongly enough that it's not spelled "Heyawake (Surveyors)" like many variants, it's its own genre "Surveyors Heyawake". Behold, one of my earliest inventions.</p>
+        <p>The puzzle itself? It's tricky if you haven't had exposure to this variation before, but I tried putting a bunch of simpler tricks in there. I think it's a delight as you learn different ways these clues behave.</p>
+    </div>
+    <figure class="flex-right">
+        <a href="https://swaroopg92.github.io/penpa-edit/#m=solve&p=1VZtb9s2EP7uXyEIGLChbCuSerOBfshri6LJmiVd1hpBoChM7EaxWkmOUwftb+9zlE6WFbfDMOzDIIu+O5LPvVMsP8+Twgjp0c/3BP7x+KDoVXFoX5LTczKtMjNyjufFnfmSF6XzynxJFsmNEVvzapIXIyedJHk1Tc+nyY0zVp5UTz3/qRedCcFLnWKemfKZ8ypfmDtT/KJ2nOnMMUk6cQpzPc1nzmJaTZw0m5uSJqvCJJWTz4yTXznVxDiz+e2Fge4Ev9YAu/6Zc4L5wpSVA6ecg+nMlAtjPpmihnN+TfP5rCqdiyxJb5zUZFlJyvW9pg0JJLPKFObSgcZp9dsz8fv+vrhKstKI1+8/bu/ebC32tv56HnzQ+t3h1ZOPu0fvPl6e/imPvOnzwjvM4tnB293t7MnL5YeDydad2TPh2zJPJ5lJLpPlh9PX99lsP76eXMmd15Od+CqZeeXn+GR4t3304sVg3IT5bDB2pStchVe6Z9+Wx9/Grivis8HD8o/Rw/J8ND77KpbvVmS8Io9HDxgPRw+u9tzR2NUu8kkwwtWqL4hJADUs8K3AWwkCiwFjWBCGvS2RBe1sifzelshu6aiNo96KYdDDkF5fr/SsaR0UKYd9iZI946TSfRxld3V1+VZ7F8fvGyiDR5LQInd3hRan1Y4sSJuL93bct6Oy4wlSJZbajrt29OwY2PGNXbOHDCophVKAVYAEIZSG9ZbRQ6ECmGCZQAsVwkLLhBFaFoGwTAwAiq5lhoHQXgMAQmiKjmWUFlo3ACCEDhoAEGCQ4ppRYHgPlOoAua4ZH0yjBwQYJL1mQjAMHRA0ElkzMRg2J4A5IZJumdADwxb42NMyGkopO5aR2KPZHA9KqSJqT2G1x25HCMiQAxIiVBGHykcQKY91RBFenwEwQMAMDkIqLctAKQTMxAICZqBHNs4piYNTsh4JaNkEREkfDENLmCObICqpwLA5lHrZBN5m22eldC77bI6PZT4v8wHgM4APaJ+hfSilOq8Z8pTN8WEoR9Q6xxEF0ZlBFhRnAQSC2IYXaDHHIEZKvDYlSBbHAASS1aYRhdRmTiNZdDTVDFLfLlOUYC4KhXKh5q0ZoCkuJIUSU6wHXQIBowGgLVia4f7RCC8EXC5Ak23LwO1h20wISNy2GTwN2VMKPFe8XRZxfiLkJ2K0iELF+YmQn6jND9C4/EF0ZiJYQGdkbQ5s8zggHuK2Ci8VOcfNQ9x4mRpSFlpzYEHMhsZQOmy7BMu43kCsgqiGKIo2Bjg2IOiUMmcBRKfeqA7oqK8ZAHCb2TTyMhB8HuCQO7VH3Y4dfTuG9giM6Fs2GIxRDXQdWX+C/58MX3R8vN0yz87LeXGVpObc3Cdp5Y7qy0V3xh1VxbwR1VedtVVZnn/KcLHZAMBTa8Lp9SwvzMYpEprL6x9B0dQGqIu8uOzZtEiybN0Ve6tcE6XTIs3WRVUxXeOTosgXa5LbpJqsCS6SCjfQcjL9tI6Ee9u6AVWybmJyk/S03a7C8XXg3rv2HWukS9NFazhabonly/qrz1cxsTzCTetgtDykixZdyqT9YNtFCuReQ5L41C4g6U5zd/BAHzY0yPcg67Ccv6klb0fj5YlwSdG23U2ke5vfwdLaEOLT/PYCvozdTjTqmXJ+md/M+apCW+cZbuN5liMatbnosa3ah2P2IV75oFc+EFm7QNQGF8izjgsH/4ELw80u1Pny/tF1+N9fx/72vLpvWjwvftLlq8m+eEOzQ/qTfu/MbpL/oLU7s335oz4mYx+3MqQbuhnSfkND9LinIXzU1pD9oLMJtd/cZFW/v0nVoxYnVd0uH58NvgM=&a=VczBDQAhCETRXjx7EEFcazH234b+uW1CXhhA9y7WWqnPLhNtyoXdpKPr0nUZHw5NhvocTy2dHMTgp2SmbRJnAN3i9fJy6v7VuQ==">
+            <img src="logic/heyawakesurveyors-2012-04-07.svg" alt="(Penpa link)"></a>
+    </figure>
+    </div></section>
+
+
+
+    <section><h3 id="heyawakesurveyors-2013-05-deception-11" class="checkable"><span class="puzzle-id">[2013-05-Deception-11]</span> Surveyors Heyawake (Prototype)</h3>
+    <p class="subtitle">Part of <a href="logic.html#event-deception">Deception</a>.</p>
+    <div class="flex-area">
+    <div class="flex-main">
+        <div class="notecard rules">
+            <p><strong>Variant rules:</strong> <a href="logic-h.html#heyawake">Heyawake</a> rules, but clues have different meanings.</p>
+            <p>A clue inside the grid means (at least) one of the following: it is a Heyawake clue (it counts the number of black cells in its region), or it is a Minesweeper clue (it counts the number of black cells in the 3&times;3 area centered at it).</p>
+            <p>A clue outside the grid means (at least) one of the following: it is a Tents clue (it counts the number of black cells in its row/column), or it is a Coral clue (it tells the length of at least one white segment in its row/column). <strong>Note:</strong> There are no outside clues in this puzzle, but this paragraph is part of the ruleset as it was defined in the contest.</p>
+            <p><strong>&#x26A0; Prototype warning:</strong> These rules of Surveyors Heyawake were when I was experimenting some expansion to the rules. (It would later be reverted.) As such, the rules are different from the current rules to Surveyors Heyawake. Make sure to read these rules carefully instead of using what you know. In particular, <strong>there is no requirement that each region has exactly one Heyawake clue</strong>.</p>
+        </div>
+        <p>Deception is divided into three sections. This puzzle is in the second section, "Ambiguity", with clues that don't tell much.</p>
+        <p>What was I thinking with this ruleset? It's ugly. The original version of Surveyors Heyawake, as presented in <a href="logic-h.html#heyawakesurveyors-2012-04-07"><span class="puzzle-id">[2012-04-07]</span></a>, had two clue types, and I think I liked the ambiguity enough to expand it in many ways. I dropped the condition that there's exactly one Heyawake clue, so every clue can be Heyawake or Minesweeper. I added outside clues with its own two new meanings. (Outside clues aren't in here, but they are in <a href="logic-h.html#heyawakesurveyors-2013-05-deception-12"><span class="puzzle-id">[2013-05-Deception-12]</span></a>.) The ruleset ballooned in size.</p>
+        <p>On retrospect, the "one clue is different" of Surveyors Heyawake is actually really pretty, and I should have held onto it. The outside clues were too much. That's why this ruleset is now called "prototype", as I have now abandoned this and gone back to the original.</p>
+        <p>The puzzle itself has a cute theme, though. The clues are all on the top-left of their regions, which wouldn't normally be surprising in Heyawake. But then you realize they can be Minseweeper clues, where the positioning very much matters. Although I wish I made the numbers completely symmetric to emphasize this theme even better.</p>
+    </div>
+    <figure class="flex-right">
+        <a href="https://swaroopg92.github.io/penpa-edit/#m=solve&p=1Vdtb5tIEP6eX4GQTmpV2sIuxmCpH/LaqmpyySW9XGtFEcHrmIZ4U16S1FH72/vMwthAnJ5Op/twso1nBvaZmWdm1uviaxXnyvFcevuug2+8fEj0EWFgPmSn10laZmpkHVf5rfqm88J6p77Fd/GVsp4d5rrU5bcb9dzZrMqZzkdWMot1mSbnaXxljYXryZfu4OWOStRNmer5S887c5wlQF5lqnhlvdN36lblv4ltS8XJzJpX1xcqt9J5kU6UVc6UdZmnEystLJVCy614FUOSVcrSZNpP56q4U+oGDxjrs0RX87KwLrI4ubISlWUFMC15Ly2kH8MyL1WuJlZcWmlZqGz6/JW12wpAV+XTEZxgdfFLR7Qs13evE51V1/PndZTbOo+zZlmm5pflzNJTS8+RxNSsuJulpbIKdXltHDzGeeX8vrfnTOOsUM77T1+2dq4273Y3/3o9+Czlx4Ppiy87Rx+/TE7/9I7c9HXuHmThfP9wZyt78XbxeX+2eat2VXBY6GSWqXgSLz6fvr/P5nvh5Wzqbb+fbYfTeO4WX8OT6Hbr6M2bjXHTB2cbY9uzHVvg49lnPxbHP8a27YRnGw+LP0YPi/PR+Oy7s/i4EsOVeDx6wPVg9GBL1x6NCcQzMI4tJRncliEgA1yxYRCSQa4Mgdc3GIwWaDDoGUID2jJEfbeeaywtVM81KO1nPL9vESaWVrSeL/o4vnHesUQdC7jxDEOfzHXPXIW5noBAZyHNdcdcXXMdmOsH88wueBWe5wiBgAUgIThCwodRZOSIAZIzykA6Ihg2SjDEpCMBo4QAiBggGjjSbQAgOFI0ABAcKRsACI4cNAAQoCD5WhFQeA2cygGoqxUfSuMHAhTQUysBFIYeEDQqXyshFA5ngHACtJFRAhcKR+BjzVKRcOozmoc11Gl1PnDqMTsRoqZCG2UIQiImJABVQ6bKB4nUZjWjoJdKWHMN3uSSeOyf1BJGgVMYWAkdGFiBH69JTnjYbz324wHaawgRng+FoT2EQ/1XKwIKh0Ol9xriTbV9dkrbuc/h+HiMmrNWAOAzgA9on6F9OPXZqU+Zcjg+AmVGIUDhFHwkx4RIidIvuZagV3JTUO8I7gOBPuCGhQCF+0CgDwRXTqCmgvtAoA8E+xFUU+4DiT6QS+KRAq+B0Eub+w0CCsxUDemXjzkIARAxQASnTC+EVaCGEO5ECEBjgCEAQgYIAeAygAsALjCEXgpcBQit9icOuIwQVvMjQO+qWNRVSw4C9MEyuQAcBNx8NPXBMjkUOOJ8IuQTcYEjmgV+jPIZLqcEa4a8ZkgkcrFcRM3DJF1U2+V8KG3aYZf0howWAo2251qhswdHENL2tGwxrGFCIMAp13SImrYBpMuMumCURwYCNxK2zFOzcW6bq2+ugdlQh/R7tbExRi3oTNR9Df5/Nvxq4wfaLnR2XlT5NE7UubqPk9Ie1QeI9h17VOZVY6pPQJ2nMq1vMpyx1gDwrY4xvZzrXK29RUY1uXwKim6tgbrQ+aQX012cZd1UzNG2Y0rSPMm6pjJPO3qc43zVsVzH5axjuIhLHIOLWXrTRcIhrRtAGXdDjK/inrfrFR3fN+x723zGEuWSdJiKRotNZ/G2PlXwcctZHOE0tT9aHNBhig5eOEjj5988JCDuNiKZT80DZN1uziYu5INGhvgJYk3L+YfacjgaL04cmxxtmdUk2tf6FpHWgZCe6OsL5DK2W2zUd4pqoq8qPgrR0irD3wCdabBRh4sZ26xzOOYcwlUOcpUDiXUKJK1JgTL7j1OI1qdQ18v9R0fef3+4+9v96r4ZcZ3/YspXN/vmNcMO6y/mvXV3nf2J0W7d7dsfzTEF+3iUYV0zzbD2BxqmxzMN46Oxhu2JySbU/nBTVP35JlePRpxctad8fLbxEw==&a=VYzBDUUhDMN26ZkDBdryZ0HsvwbfuT0JWVGdcI5579b+HOKCXnC4OOGUXcorxA1D20iYyklnErVRIbgFA3USkfxSiFLCbuzP7bbzefcB">
+            <img src="logic/heyawakesurveyors-2013-05-deception-11.svg" alt="(Penpa link)"></a>
+    </figure>
+    </div></section>
+
+
+
+    <section><h3 id="heyawakesurveyors-2013-05-deception-12" class="checkable"><span class="puzzle-id">[2013-05-Deception-12]</span> Surveyors Heyawake (Prototype)</h3>
+    <p class="subtitle">Part of <a href="logic.html#event-deception">Deception</a>.</p>
+    <div class="flex-area">
+    <div class="flex-main">
+        <div class="notecard rules">
+            <p><strong>Variant rules:</strong> <a href="logic-h.html#heyawake">Heyawake</a> rules, but clues have different meanings.</p>
+            <p>A clue inside the grid means (at least) one of the following: it is a Heyawake clue (it counts the number of black cells in its region), or it is a Minesweeper clue (it counts the number of black cells in the 3&times;3 area centered at it).</p>
+            <p>A clue outside the grid means (at least) one of the following: it is a Tents clue (it counts the number of black cells in its row/column), or it is a Coral clue (it tells the length of at least one white segment in its row/column).</p>
+            <p><strong>&#x26A0; Prototype warning:</strong> These rules of Surveyors Heyawake were when I was experimenting some expansion to the rules. (It would later be reverted.) As such, the rules are different from the current rules to Surveyors Heyawake. Make sure to read these rules carefully instead of using what you know. In particular, <strong>there is no requirement that each region has exactly one Heyawake clue</strong>.</p>
+        </div>
+        <p>Deception is divided into three sections. This puzzle is in the second section, "Ambiguity", with clues that don't tell much.</p>
+        <p>This particular prototype ruleset was only used in Deception; as explained in <a href="logic-h.html#heyawakesurveyors-2013-05-deception-11"><span class="puzzle-id">[2013-05-Deception-11]</span></a>, I later would revert this ruleset back to the original. So this and the previous puzzle are the only two puzzles with this ruleset. And this puzzle is the only one with outside clues. I still think having four meanings of clues is excessive, but Coral clues do have some interesting interactions with the Heyawake's signature "no line crossing two walls" rule, so that might be worth exploring independently.</p>
+    </div>
+    <figure class="flex-right">
+        <a href="https://swaroopg92.github.io/penpa-edit/#m=solve&p=1Vfbbts4EH3PVwgCFmhRtRVJ62agD7m2KJpsskk32xpBoMh0rEYxU12S1EH77T2kNLo4TheLxT4sbBFzzlDDmSGHHhdfqziXDmP6O3Id14HkjELXPIxx82hef07SMpNj67jKb+U3lRfWO/ktvouvpPXsMFelKr/dyOfOZlXOVT62knmsyjQ5T+Mra8JdJl663ssdmcibMlWLl4yfOU5rIK8yWbyy3qk7eSvz3/i2JeNkbi2q6wuZW+miSKfSKufSuszTqZUWlkyBcivufEiySlpKU/vpQhZ3Ut5ggmGfJapalIV1kcXJlZXILCtg0xL3wkL4MZhFKXM5teLSSstCZrPnr6zdngOqKp/24ARvF79cSL+Wq7vXicqq68Xz2sttlcdZ81omF5fl3FIzSy0QxMy8cTdPS2kV8vLaLPDYzivn9709ZxZnhXTef/qytXO1ebe7+ddr77MQHw9mL77sHH38Mj39kx256evcPcjCxf7hzlb24u3y8/5881buSv+wUMk8k/E0Xn4+fX+fLfbCy/mMbb+fb4ezeOEWX8OT6Hbr6M2bjQkz58M925jYzHZsjofZZz+Wxz8mtu2EZxsPyz/GD8vz8eTsu7P82IlhJx6PHzAejB9sIeyxMcSMGccWniZGHTFyNeH3CL7yyijQBBxpiVAToiO8kSbcjgjMKz0bkb9ig43MO70pzDML91xj4aorLDR2ekuzyMxpLSNuZqL/ZMY9M3IzniA5zlKYcceMrhk9M34wc3aRM+4FDg9glsMkBIeHCMeAMHCE22ggOII1GgiOEKQR0OisGTCCxieND41OjgEBNNp9AyKOu6HRQABAlmsQAkQEImfEsGUGMFwhjBHAncIaaxAAsPc1EABIdw1GADgENfAAkNIa+ACtB9oAOYqwQZDXCIESIpAqEBQpNB5pODT6KNXZgYZTEiNoyFEeIr0RaXwkXu95DXwHBAEPoHGU+yOAJgTuC4AmOI70giDAAFprLkCTKu5FAE0SuRc6IAjAA69JvJkWkOkAi4Y0LcQ7fSDcZlEICK4xYA4FAeNOQCEECC4idyL41gfCbYKDgLw1jgoWrQDR+AYBuW7cESO4MwCUEAjYLPJNH74WRDgUdMREANMRmdYgpEWxCx3w4CjtggFeE4IQfg9gANEDvK0feECA4/iD6ACPaBsD5LoFerfJa3MoyB0ImEaHAvEMgGiDQ/0ITsFxJGQABCVEIG8e5c3T57oP6FhCQEIonhDBDYC+9Or06sqihIRYJ2oTj9qmOjWakNzxdeIJeAjBpxA08Cjx6Cc6wLE/+j5vAScPcDm0gMMdEB1oC1B4euf6ICCvAx0cWQtxbbh0Cbn6EiIPoOmmMSSRtScR8XjkGzYLGaJ1YFrf/bXX+qag3Y6w2+1J5Aibt+cN63hmHVzap+bq3jbjyIy+udID/Wu4sTFBEeiOa/jx/38cegL8/NuFys6LKp/FiTyX93FS2uO6Pelr7HGZVw1V91eDWZlSNxk6uDUGSDUg08uFyuValSbl9PIpU1q1xtSFyqcrPt3FWTYMxTTOAypJ8yQbUmWeDnCco3sbMNdxOR8QF3GJJruYpzdDS2gBhw6U8dDF+CpeWe26S8f3DfveNs9EYLuEbtWi8XLTWb6tuxhq5pzlEXq1/fHyQLdquq1jpgExk9CxowupRU2fmgma3W56IRfyQSND/ASxTsv5h5o5HE+WJ46tF9oyb2vRvla38LR2RONEXV8glondy0atKaqpuqqo9dKvVhn+ZKhMIRu1u6ixzTqGY4oh7GIQXQxarEPQ0poQdGT/cQjR+hDq/XL/UUP979vLv72v7psSV/kvqrxTrtJrih3sL+q9p13HP1HaPe0q/6iOtbOPSxnsmmoGu1rQoB7XNMhHZQ3uicrWVleLW3u1Wt96qUclrpfqV/nkbOMn&a=VYy5DUQhFMR6ISb4HO+qBdF/G6wnWwlZYJk5p43va/3HgmPB6XANUX5PMaCpsYSuJrQQamLDVJPaKZpNbtwM6VSOS1zyVF18LGu3n79zHw==">
+            <img src="logic/heyawakesurveyors-2013-05-deception-12.svg" alt="(Penpa link)"></a>
+    </figure>
+    </div></section>
+
+
+
+    <section><h3 id="heyawakesurveyors-2020-11-25y-01" class="checkable"><span class="puzzle-id">[2020-11-25Y-01]</span> Surveyors Heyawake</h3>
+    <p class="subtitle">Part of <a href="logic.html#event-25y">25 Years</a>.</p>
+    <div class="flex-area">
+    <div class="flex-main">
+        <div class="notecard rules">
+            <p><strong>Variant rules:</strong> <a href="logic-h.html#heyawake">Heyawake</a> rules. However, in each region with clues, treat one of the clues as a Heyawake clue: it counts the number of black cells in its region. All other clues are Minseweeper clues: each counts the number of black cells in the 3&times;3 area centered at it.</p>
+            <p>Note that it is possible multiples clues can be the Heyawake clue. However, only one of them can be "the Heyawake clue" for the region; the others must also be valid Minesweeper clues. That said, it is also possible "the Heyawake clue" is also a valid Minseweeper clue, which means the region may have multiple valid clues to be the Heyawake clue. This is acceptable. The solution only expects the black cells to be unique.</p>
+        </div>
+        <p>Surveyors Heyawake appeared in <a href="logic.html#event-deception">Deception</a> in a revised form, and let's say it's too... enthusiastic. I decided to go back to my roots here, with only clues inside the grid, and the guarantee that exactly one clue is a Heyawake clue in each region.</p>
+        <p>With a 7&times;7 grid that's divided into regions, I do often go to this layout; see also <a href="logic-h.html#haisu-2020-05-23"><span class="puzzle-id">[2020-05-23]</span> Haisu</a> I wrote a few months before this one. It's a pretty reliable layout, though. It's pretty. I also managed to get in a square ring of givens, made entirely of 1s and 2s. It's just so pleasant to see.</p>
+    </div>
+    <figure class="flex-right">
+        <a href="https://swaroopg92.github.io/penpa-edit/#m=solve&p=rVb7T+M4EP69f4UV6aQ7rWHtPB/S/sBzV2jh4IDjoKqQSV0amjZsHpQNYv/2nXFiSNLC6XSrtNbM2J75vsmMnfxbKTJJPXgcRhnl8NiMqb+rfvo5i4tEhuS0zB7k9zTLyRf5XSzFTNKtspimWUiiqUiLOLqOxYwMTWayDc43TOdyg/ERpXo5ycpE5pvkS7qUDzL7zdwh8YJIEU1JJm/jdEGWcTElUVLKHCeLTIqCpAtJ0gkpppIsyvmNhPgCfi8g1PpNcgbzmcwLAqTIYbyQ+VLKe5nV7sjvUVouipzcJCKakUgmSY7BrUcLNwiwLAqZyTGBiHHxxyb9c3+fTkSSS3pwebe9O9ta7m3989G5sqzzo8mHu92T87vxxd/8hMUfM3aU+IvD493t5MPn6upwuvUg96R7nKfRNJFiLKqri4PHZLHv304nfOdguuNPxILl3/yz4GH75NOnwbBJ9WgwNLhBDRP+3Bj9qE5/DA2D+qPBU/VX+FRdh8PRM63OX0X/VTwNn2A8Cp8MyzXCITrhyg01LA8N4PnF4PdXBD2DzXpbbOWjtcLhvRWOctoyuGZvi9uP4lm9LX4/rN+P4ved+is+7M4KSApXqblU474aTTWeQeZoZalxV41MjY4av6o1e5BQblmU2+DWRJe2TbnjNIrjUO5CvpXiupR7kCeleB7lPqREKb5PeQDslRIE1ORAFBUQQAGStcJBAYK1YoIC5GrFAqVBAAIoDQIQQGkQgABKg8BkLYUHsIxpoD5QCDQFD8hhzmoKJlBognIHDgV8iTVtOCPwnSvFCiAhDQVuATksoFoB2lhetQIJweKrFUgVlmatAAJLI8D0WhoBZtTRyxxw4GgHDrjGIqsVCOrooA7AcdtwbD1jt2fgUOOepuABOSymOiFAO9C0g3Z2AsAWaGxBZxk4CLSDAFwH2jUCdTVQF+B4Go4HcAINB/aYTL961nr1Km/YcDWFNm3Mm62x2e1UYb15epnXDor1xnS9wfH+EhT5mEyXGGuVGObAZLrEWKvEVN48DdTrlEu7QjDxjgoKTXShWmlHjbYaXdViHh5dg8HQBFatB2j9ag2OVjhFjTxNrvMym4hIXstHERVGWJ/y7RkjLLKyMdV3TmdVkqb3CdwwaxzoqY4xvl2kmVw7hUY5vn3LFU6tcXWTZuMepqVIki4Vdb13TFGcRUnXVGRxRxdZli47lrkoph3DjSjgcyCfxvddT3CBdgEUogtRzEQv2vw1Hc8D49FQ/yFUIb6upyoIqxNafa4Pd30n0uoErrzDsDrCGw9vR/jEMOZlAt8faZJCyMYGx7faaIK414hovlAL0LrTXBsM5KNGBvESxDpV119ry3E4rM6ogcG31W4UjXn6AOhrcKhH6fwG+A2NVoaoBRN5OU5npb6k8D7aqimcagr++xTAiaaAYs0ApTUMkFiLweGvZxCMnuu3xf7TV8n/v4b/9Rx5bBo8zd7p8dfJvnlNq4P1nW5vza6zv9HYrdm+faWLEexqI4N1TS+Dtd/OYFrtaDCuNDXY3uhr9NpvbUTV724MtdLgGKrd48PR4Cc=&a=VcqxDcBACEPRXVxTJMdBYBZ0+69xdhnJenLxZ7AChlXEH6G3k8QrmqT4Niknra4dx+a3cwE=">
+            <img src="logic/heyawakesurveyors-2020-11-25y-01.svg" alt="(Penpa link)"></a>
+    </figure>
+    </div></section>
+
+
+
+    <section><h3 id="heyawakesurveyors-2020-11-25y-02" class="checkable"><span class="puzzle-id">[2020-11-25Y-02]</span> Surveyors Heyawake</h3>
+    <p class="subtitle">Part of <a href="logic.html#event-25y">25 Years</a>.</p>
+    <div class="flex-area">
+    <div class="flex-main">
+        <div class="notecard rules">
+            <p><strong>Variant rules:</strong> <a href="logic-h.html#heyawake">Heyawake</a> rules. However, in each region with clues, treat one of the clues as a Heyawake clue: it counts the number of black cells in its region. All other clues are Minseweeper clues: each counts the number of black cells in the 3&times;3 area centered at it.</p>
+            <p>Note that it is possible multiples clues can be the Heyawake clue. However, only one of them can be "the Heyawake clue" for the region; the others must also be valid Minesweeper clues. That said, it is also possible "the Heyawake clue" is also a valid Minseweeper clue, which means the region may have multiple valid clues to be the Heyawake clue. This is acceptable. The solution only expects the black cells to be unique.</p>
+        </div>
+        <p>I think 3&times;3 regions are a bit weird in this variant; a Minesweeper clue's "area of influence" is also 3&times;3, so it feels repetitive in some way. But at least none of the numbers is in the middle of a region.</p>
+        <p>I'm also not sure why I went with another square pattern after <a href="logic-h.html#heyawakesurveyors-2020-11-25y-01"><span class="puzzle-id">[2020-11-25Y-01]</span></a> did, but I think this was executed differently. And the puzzle was a delight. It's tricky to find the break-in. The solve isn't straightforward after that either, but it's reasonably smooth and nice.</p>
+    </div>
+    <figure class="flex-right">
+        <a href="https://swaroopg92.github.io/penpa-edit/#m=solve&p=3VfbbttGEH3XVxAECrTIJiF3eRWQB1/iBEHsxrVT1xEMg6bXlmJaTEjKcmgk354zSw5F0UqKon0qJBFz5pCzc12uys+LpNDCdenrOcIRkIQXOebnutL8SE+f41mV6bF1tCju9Je8KK3X+kuyTG602FpU07wYW+k0yatZej5LbqyJdKTz1HWfSv/0qSPPhODbrWKR6fKZ9Tpf6jtd/CJ3rNnc0kk6tQp9Pcvn1nJWTa00W+iSyKrQSWXlc23lV1Y11dZ8cXuhsX6Cb+eEuf+ZdQy+0GVlITBrfzbX5VLrT7pozFm/pvliXpXWRZakN1aqs6ykxdW9ogcSaOaVLvSlhRVn1W/PxO97e+IqyUot3px+3N692Vq+3Prruf9BqfcHV08+7h6+/3h58qd76MyeF85BFs333+1uZ09e1R/2p1t3+qUO3pV5Os10cpnUH07e3Gfzveh6euXuvJnuRFfJ3Ck/R8fx3fbhixejSZvqs9HEdm1hS/xc++xbffRtYtsiOhs91H+MH+rz8eTsq6jfr8RoJR6NH3A9GD/YvmOPJ7ayUVMyI2zfJ4W3UgRqcEcQDRSRSwo40imCgSL2Bo/E8UDhSrNuX6OMaz1PXDVc2fWMc/17fLN2/55g6J4bPFo9NA52dpAc16To1Fz3zFWa6zEyKGplrrvm6pirb65vzT0vkVjpuUKSMxImIQgZwg8DQjCUIgOiQCinZSAI5bYMBKEUMwqMx4wHhqIyIAATMhOCiZmJaWBbBgJAyCAEQDIbEAEgIw2Iheci8Qa4GHK3tQYBQDKQAMh9AxQAEtgADwC1bIAPwB4gHs/tPCADLVARudOaVqEUULTADxEcMx4YnxkJxmMG7kDRZjQGw47KSAooWhCESDwzPpiAGZ+K1TEOABfLiwHahEgvElAwgDWvTaJESaBg4ANwgakP2FEIAG3eIAC0eYMA0OZNxvCAyygjeBCzBxE8iNgDAOW01iAg7NYdCOgdZhQY1a4DAaBdBwIA9w4uK4B2gYLdAcONJNFiK98IhBx2iISEnJAQjobsaEghcKQxPOB+g4B12DcJR1eAasohkG+Sq02M4j5QqDZXDgIGgxlUW9Fe1QAkhMa+AVg0bDOqfOSgA3jBQcHrgPGYkfCa9qhmURrNzgMw3BQQsA6HEIDhHEBAX7M1vDoVbZsNQHDclsbrDqDfeqap4zke2gK434xpTq+KkcQVQEJiTiKVMWbT1BSdNUxjr5Go2t38YNEOYDSh4Cmhancjgz7g0TRN3gEYQJ/2BiPgVg7Q5CF3fAima3ICvKXJAFPSdRUNIL2QGoasdTssxqwDSDzYngEuiWG6tgzgddcu2N+6bUNh54Oi16O8Jxqm6wPqHd7jIfS2JwK84UNATfk2bPgeb/gQ+jsfTHfPUMNGXJKIasrFirFfd3svGejeGNjses/AWsyOxrQRcwg0gCsGG3HzXsCL68S8vnbM1TPXwLzWQjo2jEYThdPeho///9XimIUTlV3m2Xm5KK6SVJ/r+ySt7HFz4usz9rgqFq2qOX+u3ZXl+acMp80NBphaU86u53mhN1Kk1JfXPzJF1AZTF3lxOfBpmWTZeijmuL+mSmdFmq2rqmK2hpOiyJdrmtukmq4pLpIKfw3K6ezTuiUcptcdqJJ1F5ObZLDa7SodX0f2vW1+E0w5leuhjsf1lqhf4TzXOx+L+hDH3/1xfUCnXzopuzj33S4y/BfJsxxLtjoc4cyD+DeCc1wjkvrE3EDanUbrOpAPWhniKcQmVedvG8278aQ+FjYtvm2eJtG+ze/gfeMc4TS/vUB8E7uXIaFAlIvL/GbR3urSmXSrCeGIQ4h+HgKMcAgkNhGQtCECCqwXwf5/H0F89rWplvOP/qH8+6P43+5r9+2A58VPZnxFDtUbRh3an0x7j92k/8Fg99ih/tEUk7OPBxnaDbMM7XCcoXo80VA+GmrofjDXZHU42uTVcLppqUcDTkv1Z3xyNvoO&a=VYzBDQQhDAN7yXsfGyAJqQXRfxsrz71OQtbIDnOO+ev2mPtLTjKUAx5FtnIOEl7cBE38mMtgTZwJF1zYNvebvtVP1RiXpiUKDThTa8qLClOJtobWj067z/l79wM=">
+            <img src="logic/heyawakesurveyors-2020-11-25y-02.svg" alt="(Penpa link)"></a>
+    </figure>
+    </div></section>
+
+</section>
+
+
+
+<!-------------------------------- HIDOKU -------------------------------->
+
+<section><h2 id="hidoku">Hidoku</h2>
+    <div class="notecard rules">
+        <p>Draw a directed path traveling <em>orthogonally or diagonally</em> connecting cell centers. The path must visit all white cells exactly once. The cells of the path are numbered 1, 2, 3, ... in order from the start. (The number range is additionally given on top of the puzzle as a checksum.) Some numbers are already given; the path must respect these given numbers.</p>
+        <p><strong>Penpa note:</strong> You may either draw the path or fill in the numbers. Either will be accepted. You don't have to specify the direction of the path.</p>
+    </div>
+    <p>This genre is also known as Hidato, but that name is trademarked.</p>
+    <p>Some formulations of the rules require the smallest and the largest numbers to be given. I don't think that's necessary; removing that design constraint can lead to richer puzzles.</p>
+    <div class="notecard callout"><ul>
+        <li><a href="logic-h.html#hidoku-2023-03-10"><span class="puzzle-id">[2023-03-10]</span></a></li>
+        <li>Other variants<ul>
+            <li><a href="logic-h.html#hidokumod10-2018-02-07"><span class="puzzle-id">[2018-02-07]</span> Mod 10</a></li>
+        </ul></li>
+    </ul></div>
+
+
+
+    <section><h3 id="hidoku-2023-03-10" class="checkable"><span class="puzzle-id">[2023-03-10]</span> Hidoku</h3>
+    <div class="flex-area">
+    <div class="flex-main">
+        <div class="notecard rules">
+            <p>Standard <a href="logic-h.html#hidoku">Hidoku</a> rules.</p>
+        </div>
+        <p>I tend to have weird thoughts during shower. One time, while I was showering, I thought of a wacky deduction that might be possible in Hidoku. The structure is similar to this puzzle: a main diagonal divides the puzzle into two halves connected with several "corridors", and I wanted to use up all these corridors by having the path to alternate sides often through the clues. This didn't quite materialize in this puzzle, but I think what I have is still pretty nice.</p>
+    </div>
+    <figure class="flex-right">
+        <a href="https://swaroopg92.github.io/penpa-edit/#m=solve&p=1Zbbbts4EIbv/RQGr3ZhBhWtEy2gWDinLoLGm2yTzSaCYTCyHCuRrVaHRFXQYt+hb7hP0uFQjijZKfamFwtDw/E/5GiGoj85+1SINKTMoIxRy6AwwscCz+IGdU0LL6nLz0WUx6HX/z2aJw8FHRf5Mkm9frAUSR4Fs0g89P2hMTT3DHOPGVNK6R/HxzRPi5CeXN/vHz6Mn47Gf7+xb0zzcrIY3B+eX97Pr/5i50b0JjUmMV+fnh3ux4N31c3pcvwYHoXOWZYEyzgUc1HdXJ2U8fqY3y0X7OBkecAXYm1kn/jF6HH//O3bnl9XOe35hBFKhnAxMv1aTb6iMJz2nqs/vedq5vnTL7S6bFzeuB+8Z2Iz4lmU2EM1mDg4jhpcHLiawiw1h9kqymwVZq5Rj/U8V86D9BNIb0LMJ7+w/r//fOtz/iuBHSecTCmxLBmBWkGA0kGAdD4xzUaxcbHFG8WxpTI0GoXjHG5pCpQHeZxGGeEqpilsyDGRq0km3h+aaSQLtgMK0CUbFzpa3czFWa6ey8UaoFpNGmERL7lgg5j3DPYa7THaIdoLeDy0MtEeojXQ2mjf45wjtFdoD9BaaB2c48oH3Ov5loVnvP2x/38anHM40SRL4llWpAsRhLOwFEFOvIWIs5DqkZa2Lla3YdqS4iT5GEfrXRk2oZYY3a2TNNwZkmI4v3stlQztSHWbpPNOTU8ijtu9IKtaUhClQdyW8jRqfRdpmjy1lJXIly3hVuTAtWwZfWxnCtedzcxFu0TxIDp3WzXb8aVHSoKXbwKXHImfkVeNafVO/cg3hKLVOfDn1KsmEj8+IdTCI11TS57rF/cK49I7qEkBnAWqKB/ca3DVrszeK+XM86sLSuR99nG1dMkqeYRCVR3ye5CsbqEVn2iboSJZIWm/AZNcWsSA+yROYDNkPiZ/t+NOC7xuAXo0mxakq1qQ3o4WZGdaCx9+Qguj3S2ox2X8x3dEjXLF53JQA9poCF3uMWj9RVSQLgcb4KKoOP2bhml4W0geDuAIvExCbJZdcmuranCXg5GWu0a3U2sausu9+sWg5il4fx60RMXqz20uE8bh5YCTmQS7lH8eqMuabUn6A7w1wa68gRz++9iIP8CcFt2x6BWgadGuvkUvWeo2wEDdwTBQuxgDaZtkIG7BDLRXeCazdpEmq+pSTd5qC2zyVjrb/GnvOw==&a=RZTJmeswDIN7yRkHa1tcy3zTfxuDhXnv5D8URUE2kJ+fT3sejPMBoaG/ho6VykCfhonl58JMYeOm5eB2w0VL5UVzc5vo17AwAhs9SwcrlYs5DC+2nv3BbYaG65becVIZaD68v+huHpRuxaNhWsWg9FQG7mOYsKyxcNKy0XzknJgePBe2e+fGztLB8Zh5cVJ5YTXrwfbKamiet6jcsB8c9+yGbaGb0gMDO0sT3r0Xms8+lOe7HOrzuzkHO5WLLemUt6SB6pYOoqYluZQ0NWzxt06hEC1TxtBPqlg6giKG6wNT4yihq374qnTgGRh+TugU6hhe3piSQTld26mm6bTDF6H2y0+o9XsxpOZSDR/vg64xL7+I2t6Oq7aXH09v4J244/OLGE/W8Gug9+SXcCefYm6ja8Jcp03Cen9UVF6UW8LcRwuF2SvPlBdbr36dSeeEtbdm6kz6J8xemirMdbooHuQ+WivMXrrqP5dmnSmTmTnnO19nztqr2fRfmHv5jcPyeM3RmfzGYa7zu4c5W+4zs5eWjI21t2ZqHn0RVn/NEdMYYe6lWcLspVHC7KVJzJpN44S5T741s/87UzNoojB76Jww59FNYa7LQZWBRheFuf5lzaAJv7H4t1fz6MIwnzWHVy0FvKzuVVGpVUY59+Q165ai3JHXrTdL+va9jJVJGc99OIwxMb2Mskkxz6riHY1sr1vzcvWOSKWahdLMYcyNif9P2cGxzI5p8S8vtMEAmQ4YKdOFQlQRrNoLBkzEAqNl4lhFKxl1mhJThyxJdZaSVkcsgXWqklmHqmKrf/Yk1/ESsu9bFUr+7+8f">
+            <img src="logic/hidoku-2023-03-10.svg" alt="(Penpa link)"></a>
+    </figure>
+    </div></section>
+
+
+
+    <section><h3 id="hidokumod10-2018-02-07" class="checkable"><span class="puzzle-id">[2018-02-07]</span> Hidoku (Mod 10)</h3>
+    <div class="flex-area">
+    <div class="flex-main">
+        <div class="notecard rules">
+            <p><strong>Variant rules:</strong> <a href="logic-h.html#hidoku">Hidoku</a> rules. However, clues are given mod 10, i.e. the units (last) digit only. Numbers are given in white so you can write on them.</p>
+            <p><strong>Penpa note:</strong> If you fill in the numbers, you have to fill in the full numbers (not just mod 10). You also have to fill in the cells with the clues.</p>
+        </div>
+        <p>I don't remember what prompted me to write this puzzle, but it's definitely quite a silly variant. Doesn't mean easy, though; this has a logical path, but very narrow.</p>
+    </div>
+    <figure class="flex-right">
+        <a href="https://swaroopg92.github.io/penpa-edit/#m=solve&p=vVVbb+pGEH7nV1j7lCgb4gsXYykPXMKpokBDS0oTC6HFLNhh8Z74QpBRjvof+g/7SzK7NgEbEp0+tLI8Gn/jnZlvmM+ELzEJKK7iGq6pWMUaXAZ4FV3FenbvrqEXMWopv3gzvoyVsx6fKZp6jptx5PLAUhyX8MhzJh5ZKrauaualql+q9THG2YkgZjQsK20W01CBqsrCW1NfWck8yplXpmUlcqkS+14UKjNv4UXnZfxrt4ujIKb49vG51Vk2X2+af15VnwzjoT+/eO4MHp5noz+0gepdBWqfmX7vvtNiF9+Sp57bXNMbWrsPueMySmYkeRrdbpjfNRfuXGvfum1zTnw1fDGHjXVrcH1dsjOq45KNNISRDreGxj+S/g8J6OPSNvnN2iYTyx6/4eRh75p793drC7ZvbZGuIstGZ5ryz19/K3r1HMF0kYnGGBmmiDQQVBMVAGgIwNgDFXm2fgBoAoCWdkC1LoDKASCTQp8fgEyq7oGaTPpRBdrUZLOP0nal1aUdAhecGNJ2pFWlrUp7J9+5kXYkbVvairQ1+U5dTKNUsvWG3CpxVX/Og/HDoFHI2SSMgzlx6IRuiBMha05YSPFhJIf58WpKgxzEOP/OPP9Uhl0oB3oLnwf0ZEiAdLb4LJUInUg15cGs0NMrYSzPRaowBzle4LA8FAVe7pkEAX/NISsSuTlgSiLQbOh63/OZqF8YZkTyLZIlKVRb7cfxVkIbJG/bgE2qCVU0rKSJk2/p/u2Eg5MByKJnJX2hChvB/svlycQkNujDHcm48NopqKng97OFBvcR3HQqk7s00b1lJ0OMRJ2WPC1ctOJraDTtQzw7fDUFKjY6GEYaCWPxXcrehYRoFTP4gnHGYRhpt7DNzQKFakYBOBp7CsJNKQjvBAXB7D+m0DhNIf251H/16fofvgybTOI8+ELl+2AR3mld/jfswC/UfhA9cegTXR9Ei/iRiEWrxzoG9ISUAS2qGaBjQQN4pGnAPpG1yFpUtuiqKG5R6kjfotShxO1x6R0=&a=NY/BFcMgDEN34awDdmoDs/Rl/zUq2fQkJfkQ/e93+IHPgfFMuCkN7kqHpfJBvd6woyT+MD8TtpTEFaRDueAfJfGtPBAdpIWFwfQ5Ei48FuqRtH4SB6YtSVzHMiAqE1qSC/pjbujmPDjjRQlwu46r8aaWocfV4eRqDo2+jXtbjgLXT5vbkBZqxO87QjSp5pBEq1Kj2gFFSmBCLt1k0c7/tkCjahtybWWaqPETRavRt+9jULfabu59fw==">
+            <img src="logic/hidokumod10-2018-02-07.svg" alt="(Penpa link)"></a>
+    </figure>
+    </div></section>
+
+</section>
+
+
+
+<!-------------------------------- HITORI -------------------------------->
+
+<section><h2 id="hitori">Hitori</h2>
+    <div class="notecard rules">
+        <p>Shade some cells black. Black cells form a "dynasty": black cells may not be orthogonally adjacent, and the remaining white cells must form an orthogonally contiguous area. Each row/column must have at most one unshaded instance of each number. (Some cells are empty; they simply don't contain any number and thus have no requirement to be shaded.)</p>
+    </div>
+    <div class="notecard callout"><ul>
+        <li>Other variants<ul>
+            <li><a href="logic-h.html#hitoriknappdaneben-2024-01-28"><span class="puzzle-id">[2024-01-28]</span> Knapp-Daneben</a></li>
+        </ul></li>
+    </ul></div>
+
+
+
+    <section><h3 id="hitoriknappdaneben-2024-01-28" class="checkable"><span class="puzzle-id">[2024-01-28]</span> Hitori (Knapp-Daneben)</h3>
+    <div class="flex-area">
+    <div class="flex-main">
+        <div class="notecard rules">
+            <p><strong>Variant rules:</strong> <a href="logic-h.html#hitori">Hitori</a> rules. However, each number displayed is off by exactly 1. Numbers are not restricted to any range; they may go below and above the range of numbers displayed. Numbers are given in white so you can write on them. Note that <strong>you only have to determine the shaded cells</strong>. You don't need to determine the exact values of the numbers, and they might not even be uniquely determined.</p>
+        </div>
+        <p>Since 2020 or so, I have been writing puzzles for specific purposes. Most of the time, it's to show off something can be done. For example, I made the genres <a href="logic-c.html#contact">Contact</a> and <a href="logic-t.html#turnaround">Turnaround</a>, so I wrote a few puzzles to showcase them. Often, this is inspired by some sort of discussion. <a href="logic-s.html#starbattleregionless-2023-08-26"><span class="puzzle-id">[2023-08-26]</span> Star Battle (Regionless)</a> was written directly as a response of people liking the potential of 9&times;9 Regionless Star Battles.</p>
+        <p>This puzzle is the same. There was some discussion about Hitori and how the Nikoli version often had unnecessary clues &mdash; which is why many Hitori puzzles from other people nowadays remove them. I joked about a Hitori where all clues were lying, and that the rules were also lying, you simply have to <a href="https://bulbapedia.bulbagarden.net/wiki/Spheal_(Pok%C3%A9mon)">Spheal</a> on every cell. (Spheal is an in-joke in Puzzlers Club because it's very round and friend-shaped.) Then djmathman said, "hitori (knapp daneben) would be incredibly incredibly cursed".</p>
+        <p>Well, I thought about it and decided to write something. It <em>is</em> pretty cursed (and difficult), but I think it's a lot of fun.</p>
+    </div>
+    <figure class="flex-right">
+        <a href="https://swaroopg92.github.io/penpa-edit/#m=solve&p=vZV7T9tIEMD/z6dYWTrdnWqoX3m56h8hQE9cycEBx4EVRRtngw0bb/ADiFH72Ts7Ti7rjal0UlU5Hk1+M56Z9e6Ms8eCpszswtW2TMu04fIsC+8O/jbXZZxz5pM/4lykMfntz4Qul3uHNGFTlvxuDoo8EqlPwoiKPA4nMX0ggWM53p5l7zm9sWmuH0wLzrJ9ckTDiCTFYspSEmdEzOdkuiLshYY5XxH7w9qWEaiOJCInKcvyNA5zNiO5IDRZkZQmd2yf3IiCiAQeSlhlm7GcpYs4YSSPGMkiOgMeMs6zD2QFzjOR/JqTiD6Bg+4N6QvKN8l/cYaQCYJGbEUW8V2UYylTRookfizYvvnX8bE5pzxj5snN/cHhw+D5aPDv+/at616N5u/uD8+v7mfX/9jnVvw+tUa8l5yeHR7wd5/K29No8MSOWOcsE2HEGZ3R8vb65IUnx727aG4PT6Jhb04TK3vsXfafDs4/fmwF660YtwLDNkzDgds2xl/Li6+BYZj2uPVa/u2/lhM/GH8xy6ut2tuqF/4ryJH/ajie4QcyiIVhIF5bBx0ddCXoKqCng74GXEsCTwF6FlfP4mIWFWCWjgIwiwI8zKICW0vr6Vk8PYuHWRTQ1mO0Ma0COvriOviIEqPjSOAqwNU8unrpXYyhAj1GF2OoAAtTQA+DqgAfaSsAd1/1wH1R0vaxDsWjj3Uoe9vHoCrAoCrAoEraPm7Df1ngKNp4IG9QHqN0UF7CeTVLF+UhSgtlG+Vn9DlCeY1yiNJD2UGfrjzxrVbgeDjWNlf7x/+DjoTmMzLBJ1mRzmnIJjjKDL8aDqrF8PO0WKNqztS8uBBLDuOoIcDGVIPxXSJS1miSkM3u3golTQ2hpiKdaTU9U87rS8GvRg2FcRryOoJ5XftP01Q818iC5lENTGkOX5ksipf1SCzR3mVO6yXSB6plkzN9Db60jBcD78CF7XLloOz75cAsP8FhVEapWZ7DpDz1y5EclNVQlWcNnRxQj7bqNdqlNqygbYE+qnSp3oBavZXJ5yrQmR+Ul6Yh8xzg01I1FuIJCq3qkP9DsZjCUgJDeRmVJStm4qFY+0JAY1Fw+NgKLuBlVNXC4R9US7hoWIK7XYJUqyVIrWEJ/R+yBL4UTcVD8Kbiq42y/ud3bPMxsH/WSHlZ97pIv9PuW6OOG7oe6HcaX7E28Td6XLHqfKehZbG7PQ20oa2B6p0NaLe5Ae70N7A3WlxG1btcVqU3uky10+syldruwbj1DQ==&a=VcuxDcAwCAXRXX7tIsEW2LMg9l/DXLpI6Ol+QaZsaciimR+nWS8w/QFrggpqU5u3M8FVI39XFw==">
+            <img src="logic/hitoriknappdaneben-2024-01-28.svg" alt="(Penpa link)"></a>
+    </figure>
+    </div></section>
+
+</section>
+
+
+
+<!-------------------------------- HIT POINTS -------------------------------->
+
+<section><h2 id="hitpoints">Hit Points</h2>
+    <div class="notecard rules">
+        <p>Put a number in the range 1&ndash;<var>N</var> into each cell. Each row/column must contain each number exactly once. (<var>N</var> is the length of the grid.) Some numbers may already be given and cannot be changed.</p>
+        <p>For each row/column and a direction of reading, a number <var>X</var> is a <b>fixed point</b> for that row/column and direction, if it is the <var>X</var>-th number in that row/column when reading from that direction. For example, a 1 on an end of a row/column is a fixed point when reading from that direction. It will not be a fixed point from the other direction though (unless the row/column only contains that one number).</p>
+        <p>Each number outside the grid gives the sum of all <b>fixed points</b> in that row/column, reading from that direction.</p>
+    </div>
+    <p>This genre was invented by Naoki Inaba. It's a Latin square puzzle, with clues outside the grid that care about some mathematical property of a permutation. It's clearly a Skyscrapers variant. :clueless:</p>
+    <div class="notecard callout"><ul>
+        <li><a href="logic-h.html#hitpoints-2025-05-serbia-07"><span class="puzzle-id">[2025-05-Serbia-07]</span></a></li>
+        <li><a href="logic-h.html#hitpoints-2025-05-serbia-08"><span class="puzzle-id">[2025-05-Serbia-08]</span></a></li>
+    </ul></div>
+
+
+
+    <section><h3 id="hitpoints-2025-05-serbia-07" class="checkable"><span class="puzzle-id">[2025-05-Serbia-07]</span> Hit Points</h3>
+    <p class="subtitle">Part of <a href="logic.html#event-2025-serbia">Serbian Puzzle Championship 2024</a>.</p>
+    <div class="flex-area">
+    <div class="flex-main">
+        <div class="notecard rules">
+            <p>Standard <a href="logic-h.html#hitpoints">Hit Points</a> rules.</p>
+        </div>
+        <p>While the other genres in the contest have a clear small puzzle and large puzzle, I think this and <a href="logic-h.html#hitpoints-2025-05-serbia-08"><span class="puzzle-id">[2025-05-Serbia-08]</span></a> below are roughly equal in difficulty. They are definitely the same size.</p>
+        <p>In fact, I think their logical steps are similar. I'm not sure whether it's due to Hit Points being a very new genre for me.</p>
+    </div>
+    <figure class="flex-right">
+        <a href="https://swaroopg92.github.io/penpa-edit/#m=solve&p=vZTfbuI6EIfveQrkqz2qqzqBQIjUC/6UHlUtC6d02TaKkAmhSTFx6yQtCmq173DecJ+kY0OXJNBKXWlXlkeTb8J4ZvAv0UNChYdN3MAGwQRrsKrgGQR21VBbcrmGQcw8q/xvEJf7PAjjCDeT2OfCKrs+5XHgjgM6L9s60Y1DYhxeemIS0ENSdzDGX7tdPKMs8vDZ9V2rM28+nTS/Hxk3lcpVb3Zw1xlc3U1H37QBCY4E6TEzvOh3WuzgNL258JuP3olX60fc9ZlHpzS9GZ0tWdg1b/2Z1j7z2+aMhiR6MIeNx9bg+Lhk66oPzSnZSEMY6bA15LykvRcFdKe0Sv+zVunYsp1nnF5tXXPrXlorsD1rhfQasmz0RSv//PF/ufYPgtzIRA5GBpEBUwE4AKOaXgAaMSRpZIhWLxK9IolGsqiaR1CJpuq5VrarrK7sEMrFaUXZjrJEWUPZc/XOibIjZdvKVpWtqXfqsuFSyTbU1Dar/vs+zB0mjCLOxlEiZtT1xt6SujGy1lcgG8mxMFlMPIGsWCQbwji/Z0G4L8FbKAeD25ALb29IQm96+14qGdqTasLFVJaUCTxRxvKtKBHlkBsIl+VRLILcMxWCP+XIgsZ+DkxoDJKL/OA+n8kLC7OMab5EOqeF0xbbcTyX0BKpbVcwSEWqoWGlTZyeyju3FQxOByCHCyvtSTXYCC4j3M1FwkDrnHE4csPglm2EJa/aL3ek4tJrr6FGwO9tfHCvwV1Pany+Jn3LTocYybNb6tfSRQv+CMWva5PPLl9MoD0bZQaEKxCIkimfJ5tXNama5uc6gCRvHUh33YH09nQgG/uzHTSc5/WfRT71wfoLH4vlRt9cfCDxbbCI34Sepx+IPRPdx9/RdSZa5DsilsXu6hjoHikDLaoZ0K6gAe5oGtg7spZZi8qWVRXFLY/a0bc8Kitx2ym9Ag==&a=RZBRigYxCIPvMs8+jK1GPcsw97/GbJMfFgrBxC9gn+e1/3f5fVte9qduQV0G6janhu2j7vJ9/eYtzkOcpy0qyKXqUm25CWUoS6IJElARQlNyBSCAYguaLaWsQLNKZpOrIdC6pktTE+jhyigbHTKLLXOy8xfvBw==">
+            <img src="logic/hitpoints-2025-05-serbia-07.svg" alt="(Penpa link)"></a>
+    </figure>
+    </div></section>
+
+
+
+    <section><h3 id="hitpoints-2025-05-serbia-08" class="checkable"><span class="puzzle-id">[2025-05-Serbia-08]</span> Hit Points</h3>
+    <p class="subtitle">Part of <a href="logic.html#event-2025-serbia">Serbian Puzzle Championship 2024</a>.</p>
+    <div class="flex-area">
+    <div class="flex-main">
+        <div class="notecard rules">
+            <p>Standard <a href="logic-h.html#hitpoints">Hit Points</a> rules.</p>
+        </div>
+        <p>I think this slightly edges <a href="logic-h.html#hitpoints-2025-05-serbia-07"><span class="puzzle-id">[2025-05-Serbia-07]</span></a> above in terms of aesthetics, although both are pretty.</p>
+        <p>Why did I pick two 6&times;6 as my puzzles? I forgot. I definitely tried odd-size grids, because they have different properties (the middle number can be a fixed point for both directions), but I guess I didn't like any of them.</p>
+    </div>
+    <figure class="flex-right">
+        <a href="https://swaroopg92.github.io/penpa-edit/#m=solve&p=vZRtT+JKFMff8ynIvNqNY5wWCqWJL3gQb4xyYcVltWnIUIqtlI5OWyUlmvsd7je8n8Qz0yptQRM32ZtmTg6/U87DzPwbPsSUO1jHLawRTLACTx08jcCqa3IJLp6xF/mOUf3Li6pD5gVRiNtx5DJuVG2Xssizpx5dVk2VqNoh0Q4vHT7z6CHRLYzx3/0+XlA/dPDZ9V2nt2w/nbR/HWk3tdrVYHFw1xtd3c0nP5UR8Y44Gfh6cDHsdfyD0+Tmwm0/OidOYxgy2/UdOqfJzeRs7Qd9/dZdKN0zt6svaEDCB33ceuyMjo8rpirnUKyKiRSEkQpLQdZLMniRQLUqm+SHsUmmhmk94+Rq6+pb99LYgB0YG6Q2kGGib0r1v3/+rTa+I8iNdGRhVGuJAJEACmBUJ2WglIFaAg2Zo7kFuvyLngOyvLYFLV2AxhYoqlbKqqQ9F0hzh8g87wSmVeTM19L2pVWlHcOW4KQmbU9aIq0m7bl850TaibRdaevSNuQ7TbGplYqpyZPJnubv+3C2cIooZP40jPmC2s7UWVM7QkZ6zfKRAgvi1czhyIh4nBGfsXvfC/YleAsVoHcbMO7sDQnozG8/SiVCe1LNGJ+LlnKBJ+r7xVGkUAvI9rjtF1HEvcJvyjl7KpAVjdwCmNEIZB263n0xkxOU9jKixRbpkpaqrbbb8VxBaySXWcMgR6G4lpGMcHIKVy4nSpyMQHIXRjIQijMRXEa4mqvYh+8J8xmUzBjcsky84qq9uxMZF143hQoBf5D54F6Dm+7U9DwlQ8NMxhiJ2h35b+GiFXuE5tPexG+brWYwnolyG4RrEAjjOVvG2auKUE37axNAkrcJhJtOILw9E4jB/uwELes5PSzypY/i//CxWGf6ZvwTiW+DZfwm9CL9ROy56D7+ga5z0TLfEbFodlfHQPdIGWhZzYB2BQ1wR9PAPpC1yFpWtuiqLG5RakffolRe4qZVeQU=&a=RZBbCsQgEATvku/5cNR5nSXk/tcwqVlYEJqSrga970f+59IxZF7ypoqTUza5RMkt9qVqs84fL1nkbl+tPXV2TEGbTYuS9ZYZqjmLvrj03dQz7lQ80D3Rw6BwKhF4kXhRVHLgZTRlU1GpgV6KV/3Oqrfy/cVzAA==">
+            <img src="logic/hitpoints-2025-05-serbia-08.svg" alt="(Penpa link)"></a>
+    </figure>
+    </div></section>
+
+</section>
+
+
+
+
+</body>
+
+</html>

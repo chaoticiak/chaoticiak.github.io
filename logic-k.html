@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>My logic puzzles (K) - chaoticiak.github.io</title>
+    <meta charset="utf-8">
+    <meta name="viewport" content="initial-scale=1,width=device-width">
+    <meta property="og:title" content="My logic puzzles (K) - chaoticiak.github.io">
+    <meta property="og:description" content="Logic puzzles written by chaotic_iak / Ivan Koswara">
+    <link rel="icon" type="image/png" href="icon.png">
+    <link rel="stylesheet" type="text/css" href="style.css">
+    <link rel="stylesheet" type="text/css" href="subpage.css">
+    <link rel="stylesheet" type="text/css" href="style-logic.css">
+    <script src="script.js"></script>
+</head>
+
+<body>
+<header>
+    <h1 id="title">My logic puzzles (K)</h1>
+    <nav id="menu"><ul>
+        <li><a href="index.html">chaoticiak.github.io</a></li>
+        <li class="focus-start"><a href="logic.html">Back to logic archive</a></li>
+    </ul></nav>
+</header>
+
+<div id="changelog">
+<p><b>Page created <time datetime="2026-11-30">30 November 2026</time>.</b> Splitting logic archive.</p>
+</div>
+
+<div class="notecard accented">
+    <p>This page is part of <a href="logic.html">my logic archive</a>. Refer to the main page for instructions on navigating the archive, a listing of puzzle events featuring my puzzles, copyright information regarding my works, and so on.</p>
+</div>
+
+<section class="notecard callout"><h2 id="toc">Table of contents</h2>
+    <ul>
+        <li><a href="logic-k.html#kakuro">Kakuro</a></li>
+        <li><a href="logic-k.html#kropkiloop">Kropki Loop</a></li>
+        <li><a href="logic-k.html#kurodoko">Kurodoko</a></li>
+        <li><a href="logic-k.html#kurotto">Kurotto</a></li>
+    </ul>
+</section>
+
+
+
+<!-------------------------------- KAKURO -------------------------------->
+
+<section><h2 id="kakuro">Kakuro</h2>
+    <div class="notecard rules">
+        <p>Put a number in the range 1&ndash;9 into each white cell. The grid is made of "words" &mdash; contiguous line of white cells going right or down. For each word, all numbers in the word must be different. A clue at the beginning of a word (to the left of a horizontal word or above a vertical word) tells the sum of the numbers in the word. A bullet (&bullet;) means the sum is not given.</p>
+    </div>
+    <div class="notecard callout"><ul>
+        <li>Other variants<ul>
+            <li><a href="logic-k.html#kakurogue-2018-03-uspc-7"><span class="puzzle-id">[2018-03-USPC-7]</span> Kaku Rogue</a></li>
+        </ul></li>
+    </ul></div>
+
+
+
+    <section><h3 id="kakurogue-2018-03-uspc-7" class="checkable"><span class="puzzle-id">[2018-03-USPC-7]</span> Kaku Rogue</h3>
+    <p class="subtitle">Part of <a href="logic.html#event-uspc">Unusual and Strange Puzzle Collection</a>.</p>
+    <div class="flex-area">
+    <div class="flex-main">
+        <div class="notecard rules">
+            <p><strong>Variant rules:</strong> <a href="logic-k.html#kakuro">Kakuro</a> rules. However, in each row/column, exactly one white cell is marked negative. A digit in a negative cell counts as negative for any sum including it. Digits in a word still may not repeat, regardless of whether there's a negative cell.</p>
+            <p><strong>Penpa note:</strong> Indicate a negative cell by simply putting a hyphen (-) in front of the digit. You'll need to use Number &rarr; L (instead of Normal) so that you can put in a hyphen and a digit in the same cell.</p>
+        </div>
+        <p>Although this is part of a hunt puzzle, the individual logic puzzles were mostly constructed independently. That said, there may be some spoilers for the hunt puzzle, so my comments are hidden in a spoiler block.</p>
+        <details class="notecard warning"><summary>Thoughts about this logic puzzle (spoilers for the hunt puzzle)</summary>
+            <p>This genre comes from <a href="https://wpc.puzzles.com/uspc11/">US Puzzle Championship 2011</a>.</p>
+            <p>Like Sudoku, Kakuro is also very popular and it's quite flexible for variants. I'd say this variant is a "liar" variant, since one cell from each row/column doesn't behave as expected and you have to figure out which one that is, similar to many liar variant puzzles.</p>
+            <p>This puzzle is likely the most difficult of the bunch, although a couple others also have a very narrow solve path. It's so difficult that I claimed I needed a program to solve a part of the puzzle. (I have since tried it and managed to get a fully logical path with little lookahead. The solve path is extremely narrow, though.)</p>
+            <p>At the same time, it makes it truly rewarding. Like Kakuro puzzles, you'll have to add things up quite a bit here, but if you're fine with that, you'll find this wonderful gem of a puzzle if you're willing to tough it out. I'm proud of the amount of logical steps I managed to stuff into this puzzle, and you can try it yourself.</p>
+        </details>
+    </div>
+    <figure class="flex-right">
+        <a href="https://swaroopg92.github.io/penpa-edit/#m=solve&p=1VZdb5tIF773r0Bc7aqkYcDYmFUvnK9K2cZJ2mSzDbKiCRnb1JhJ+UjyErW/veecAduMaS9eqRcrzHie58ycL+ZwyL+WPBMWs/Hn2Rb8w+XBDG/HH9CNPF5XcZGIwPibL0vjo5yXwhqXxUJmgREtuCzi6C7mSyN0bObv2e7e9aeLw73h1LJwQyaNrExE/tY449nSkKkwIpEkRpwagkcLI5PP+5FMylVq8NxIxZwX8ZP4y4gLI5JlWmw4YyYzo1gIIy9XoO6Po3gegzgvYlC34v8zUlkYmXgUvEDt3HiW2cPbP63zkxNrxpNcWKefvxwcLcfPx+N/971b172ezN58Obq8/vJw8w+7tOP9zJ4kfnp2cXSQvHlf3Z4txk/iWAwuchktEsEfeHV7c/qSpCf+fDFjh6eLQ3/GUzv/6l+Nng4u373rhXXOpr3QZKZlOnAzc/q9mnwHwjYtZ9p7rT4Gr9VdEE6/WdX1Zupvpp+CVxgnNLLg1RzB1gAUgLr+1ALYR+g1yEfkjGroOAj7DRog2gNnCLq0c89tIG1lzdY+bXWaxQOG0G2g7yEcKsRsNqS9DezT4rVUqWo8ZvbQbYn90bbPzB61AmRM+Qljg5WxjVw53uhjHsnXyz2VkvVy5franGMTZo3zjk1ZWqtzVDCDBnrkfJMmwOTdevWQ4EbbUDm3xiNyrs45cyG/KIbTUGNKVf00mVsbWy8fUKpYI+/bGnZULIThvHyG8+JiNh3LXFIFmhaDhfAYg5BpHFrWOTSvcxigzqFZncM06nYxeH0dJkjnMCyN63fY9TA2nevQN+jYO+yId4g+a5zfEYffEYffYXfUkT9mdzjN6BDqJJX2Dtlhm9Gx2SG7rDsdbqoK00mq2h2yI0PM6yIHO2HCgTyh15hD4xW836zKpfGIRptGj8YPtOaYxhsaD2ns0zigNUN8Q/Z6oat6Vvvy/nscdApoCWYuk7u8zGY8EnfihUeFGaimtS1pcWm5uheZGRQZNGRiEikfkzjtUtCIWmQ8T2UmOkVIiof5z1ShqEPVPXRcdGlL8MyTpB0KfXq0qCjOoqRNFVncwjyDD4UWs+LFokXc8wI+U/JF/NjWJFItlwVvu8iXXLO22qTjW898MekOXXhcLrbvUVCNreq9an5Ni7eqS+jfZ0E1wfYdmlQRcKJpkQPT4830huQ4O1Qks2E+WfcIeIeH24VVXQRhdWWZaOWA9uLUXMkncFN5gTiSq3sIJDS3UqEkefkgl2W9Fit1VSbw3SYTCalQvkKBjbUA3E0AOK0DwKkKAGd6AOobR0Wgnuvdh98Qw6g7BvW07P/jE6tunNhcqvP6TVad/6a310td8DL7Rc1vhDrdVH6b/UX1b0m7+J8U+pZU53eqGp3dLWxgO2obWL28gdqtcCB3ihy4n9Q5atVLHb3Sqx1N7RQ8mtqu+XDa+wE=&a=RZJrqkMxCIT30t8GkviKayl3/9uoOsKFwrTGmW/OSb/fP/r/fM4+FB9KvaStTK9VyFuNuNVn79G6/SXolB4laTXq+XkIOAHD3bR64R6y1oDyRgAfEPjSagczklhnYZLZUUmmogiCRGn1ojgM8mCQQDXdIOjBM+oE6Zt5YG5zbhdzmyI2IBtQAquoWPdIaqUltEzDTNSqQ729qtwJCapDy1dS0+SVJXGVOrSE9C/DqvfQGWRHE1dM8byON+4If7vrPNzrwy3Ebl9Mq8Blh7Q/NGvU/+HvBw==">
+            <img src="logic/kakurogue-2018-03-uspc-7.svg" alt="(Penpa link)"></a>
+    </figure>
+    </div></section>
+
+</section>
+
+
+
+<!-------------------------------- KROPKI LOOP -------------------------------->
+
+<section><h2 id="kropkiloop">Kropki Loop</h2>
+    <div class="notecard rules">
+        <p>Draw a loop traveling orthogonally along the gridlines. The loop may not touch or cross itself. The loop must pass through all circles. This way, each circle has two loop segments emanating from it, each going until the loop makes a turn (ignoring other circles). Each black circle indicates the two loop segments have lengths that form a ratio of 2. Each white circle indicates the two loop segments have lengths that differ by 1. <strong>Note:</strong> Not all circles are necessarily given.</p>
+    </div>
+    <div class="notecard callout"><ul>
+        <li><a href="logic-k.html#kropkiloop-2023-04-24hpc10-18"><span class="puzzle-id">[2023-04-24HPC10-18]</span></a></li>
+    </ul></div>
+
+
+
+    <section><h3 id="kropkiloop-2023-04-24hpc10-18" class="checkable"><span class="puzzle-id">[2023-04-24HPC10-18]</span> Kropki Loop</h3>
+    <p class="subtitle">Part of <a href="logic.html#event-2023-24hpc">20th 24-Hour Puzzle Championship</a>.</p>
+    <div class="flex-area">
+    <div class="flex-main">
+        <div class="notecard rules">
+            <p>Standard <a href="logic-k.html#kropkiloop">Kropki Loop</a> rules.</p>
+        </div>
+        <p>Since part of the "hindsight" round is revisiting past genres, this is one of them. The genre originally appeared in 19th 24HPC Round 5, written by Matúš Demiger.</p>
+        <p>The original genre was actually a variation of Slitherlink (and named "Fences Kropki"), allowing for Slitherlink clues in addition to Kropki clues. I figured the Slitherlink clues weren't necessary. Since this puzzle doesn't have any Slitherlink clues remaining, I think it's unreasonable to call it a Slitherlink variant, so I just replace the name for this archive. There might have been another name for this genre; I couldn't remember.</p>
+        <p>That said, not using Slitherlink clues made this genre really hard, and this was one of the hardest puzzles in the round. The theme is striking: it's completely symmetrical except for a pair of swapped circles, and the solution completely diverges with no resemblance between the two halves. But the difficulty is certainly through the roof. That said, our set had plenty of puzzles at lower difficulties too, so a couple at this level were fine.</p>
+    </div>
+    <figure class="flex-right">
+        <a href="https://swaroopg92.github.io/penpa-edit/#m=solve&p=1VVtb9s2EP7uX0EQKNChTKsX25EF9INjJx2yJEvWZFkiGAYtURZjSUwpOfYUtL+9R8qpLYspsAH7MMg8n54j74Xicyy+LKlkxLbUr2sR+IenC5oajtfXQ+HqueZlynz0mxSPC47OhHgkw2WZCOmjMKGi5OGU0wUKHMtxD6zugdP99XJkWwe2NyFkLOkKUZTCKiRyNJc8SnnOCkTzCD3SouD5HNE0RSGXYcqK92hUK4jnEQ9pyVCZMJSyfF4mBRIxKleidlewecbyskAsozktlaNYigzxEiX0ib0k/LL07Syl4QK9cU6QhNlC+XLeOCO0SjhEUXjE45hJNPsb2b+8J7+fnJCYpgUjp3cPR+PFcHU8/OtD7951by7idw/jq5uH6PZP+8riH6R1kXr5+eX4KH33qbo/T4ZP7Jj1LwsRJimjEa3ub0/XaX7izZPYHp0mIy+muVV88a4HT0dXHz92gs1uTzoBdjDZjMk3HIpsxvG3ALNoztaYuJPOc/WH/1xN/WDylVQ3W9Xbqp/9Z5AXWtpa3vnP2LG72A8cguvNnn7GxJlAnK6C7TbcN8OHRrjnGn33zCF7PTOsQrbhvmMM2TdncqgyacOebYbNvgeWGTY7GQxMsGsZq3Rto2/XNhbv2qpKA+yZYXMmjsrEABs/seso3224ZwgJR+tEHzBHy2s4f6RytRxraWnZ0/JMzznW8lbLkZZdLft6zqE6wZ1O4NZdqfn0/n8YMBooiwuRTouljGnIpmxNwxL7dXPZtTSwfJnNmGxAqu+p9mnw8GJqgHyeC8mMJgWqlvKKK2XCfimXDU8zIaO9lFbQvJul6MulAdXnpQGVkjfeqZRi1UAyWiYNYEZLuIiKhD82PcEd0EygpM0U6YLuRcu2u/G1g9dYj8CFz6Xb68CvhqT65DdaMamuoL+e+9Wdaq8BxvBp1YkOsK3pAcf6h3qr7Uob1aBtgX6x0UG9A7VBrurSD6prglWcI71aqTgTT5CoXqbf69sAgJ3NqC3FMhKL5WYuhMDZMoWrWaQCNqPOFig21CVs3BjqcLd1KLWuQ2mGOlTWO3Wc1Y7+YR0/brW9CgbmCuqvZf3rK/A/6lbrDcGF/AnHt8Z92MB0QH9C9h2rCX+F1zvWfbzFYpVsm8iAGrgM6D6dAWozGsAWqQF7hdfK6z61VVb77FahWgRXoXY5Hkw63wE=&a=PZRRjgQhEELvst/z0Q3arWfZ7P2vsa9GNJmkiEGgOjK/v3+f+v3ovj+69bl/PgurB4tzBxvcght4czr4CX7Ab/ALHsEDPIMn+tfCTDmaeMrhiLvK3cLtDkanJafQ8dYBt+TkTC2aaMvJyVSLPj7q4aOtHg7a6tkFPfXsgp568rTS2RxwjyZnaptfmTefzE8y468nvvjrCb+XfjIUfnKXLHqzI1n05juQRW808dcbzYfdn3AKv/kOnJ0M+OuNL/4am4/mCAdPjdzFUyPZ8DxeaGskJ3qa0UFPM3z0NMJnasYXbc3cRVsz3xA9jY3Za2Z35tFH21c4k++zNcG+N3+AswvavtZ5TV9Lp6avxanpa+Ws6WvtXtPX2qWm84bL3wofTyt8urN9vzg9Mn1x+vLFedt15nSnpvOeTXec7nyxk5kze+uTwclAFnt9h8pi5y7+Tqcs9OnSwS1enJ089OhkKJxOlb956wvzrfL+y9958+V/fPF0+lU+Tn9rOu/cdO3oF07vTNeOV+H0rjyPF9qmJwsXJ3w0nM7WXHfXn1z9/v4B">
+            <img src="logic/kropkiloop-2023-04-24hpc10-18.svg" alt="(Penpa link)"></a>
+    </figure>
+    </div></section>
+
+</section>
+
+
+
+<!-------------------------------- KURODOKO -------------------------------->
+
+<section><h2 id="kurodoko">Kurodoko</h2>
+    <div class="notecard rules">
+        <p>Shade some cells black. Black cells form a "dynasty": black cells may not be orthogonally adjacent, and the remaining white cells must form an orthogonally contiguous area. Circles may not be shaded black. Each number indicates how cells can be "seen" from the number, including the cell itself. A cell can see another cell if it's in the same row/column and the line of sight doesn't cross any black square.</p>
+    </div>
+    <div class="notecard callout"><ul>
+        <li><a href="logic-k.html#kurodoko-2018-03-27"><span class="puzzle-id">[2018-03-27]</span></a></li>
+    </ul></div>
+
+
+
+    <section><h3 id="kurodoko-2018-03-27" class="checkable"><span class="puzzle-id">[2018-03-27]</span> Kurodoko</h3>
+    <div class="flex-area">
+    <div class="flex-main">
+        <div class="notecard rules">
+            <p>Standard <a href="logic-k.html#kurodoko">Kurodoko</a> rules.</p>
+        </div>
+        <p>As a big Shaymin fan, I do like to feature the number 492. That might have been the only reason I wrote this puzzle. I just found it laying around on my Twitter puzzle account with no other reason.</p>
+    </div>
+    <figure class="flex-right">
+        <a href="https://swaroopg92.github.io/penpa-edit/#m=solve&p=vZRbT+JAFMff+RRmXh1jL1DaJj5wNXGVlRWX1YaQoRRbGRidtkpK9LN7ZgrbC9Vkk91N6cnp7wznMp1/w+eYcA834WooWMEqXHVFkbchf/trFETUs4++xZzN2ZLhVhz5jNtHrk9YFLjTgCyPHE1RzRNFP9GaE4zx934fLwgNPXxx99juLluvvdav08a9rt8OFseP3eHt43z8Ux0qwSlXBtRcX1132/T4PLm/8lsvXs8zrkPm+tQjc5Lcjy82dN03H/yF2rnwO+aCrJXw2RxZL+3h2VnN2TU6qTlIRRhpcKto8p7cvDsIYXVS2yY/7G0ytZ3JG05uM9fM3Bt7C3Zgb5FWR7aDDIQNmQbyGQI0csAUoJmBhgT1DBiKAFYOaAJAZ3tgSZCrYsmyuSqWLPu7CnSnyh7vpO1Lq0k7ghFwokvblVaRtiHtpVzTk3YsbUfaurSGXNMUm1CrOVpdnoP91fj7T/CS4H2gkNFpGPMFcb2ptyFuhOz0vOQjyI54vEPreDXzeGEVZeyJBuuqBPtQAQYPa8a9ypCA3vzhs1QiVJFqxvi81NMrobQ4ipRZAbkBd2kRRTwoPBPO2WuBrEjkF8CMRCDL0A+eipm8dWkvI1JskSxJqdoq2463GtogeTs6vC5daMeykxZOzuEw5tSFkyGI58pOBkI7qc7EWZOLNHB7mTuWceF1Uqgq4A9S3wD3Dtx0V6aXaaJr20lGGIk6bflv4aIVe4FG0z7Es8tWMxjFQbnNSCNhDJ+qeLcWEqJVTOFbxSiDzUi7hcPfSke4qRhBz0YQbjqC8CpGEJP94xGs6hHS16X84Qeu+D37Dx+WzU7xjH8h+ixYxhXaB/qF/HPRKv6J0nPRMj+QtWj2UNlAK8QNtKxvQIcSB3igcmCfCF1kLWtddFWWuyh1oHhRKi96Z1L7AA==&a=VcbBCQAxCETRXubsIYlxxVrE/tvQ2Vvg8/iZOAaB+nA34Rnv+4nBdYhFFCX5VA0=">
+            <img src="logic/kurodoko-2018-03-27.svg" alt="(Penpa link)"></a>
+        <figcaption><a href="https://pzprxs.vercel.app/p?kurodoko/7/7/6g5g7w4g9g2w6g5g7">(pzprxs)</a></figcaption>
+    </figure>
+    </div></section>
+
+</section>
+
+
+
+<!-------------------------------- KUROTTO -------------------------------->
+
+<section><h2 id="kurotto">Kurotto</h2>
+    <div class="notecard rules">
+        <p>Shade some cells black, forming islands of orthogonally contiguous black cells. Circles may not be shaded black. Each number indicates the sum of sizes of black islands that are orthogonally adjacent to the number. (If an island is adjacent to a number from multiple sides, it only counts once.)</p>
+    </div>
+    <div class="notecard callout"><ul>
+        <li><a href="logic-k.html#kurotto-2018-05-24hpc-07"><span class="puzzle-id">[2018-05-24HPC-07]</span></a></li>
+        <li>Abacus<ul>
+            <li><a href="logic-k.html#kurottoabacus-2020-11-25y-13"><span class="puzzle-id">[2020-11-25Y-13]</span></a></li>
+            <li><a href="logic-k.html#kurottoabacus-2020-11-25y-14"><span class="puzzle-id">[2020-11-25Y-14]</span></a></li>
+        </ul></li>
+    </ul></div>
+
+
+
+    <section><h3 id="kurotto-2018-05-24hpc-07" class="checkable"><span class="puzzle-id">[2018-05-24HPC-07]</span> Kurotto</h3>
+    <p class="subtitle">Part of <a href="logic.html#event-2018-24hpc">18th 24-Hour Puzzle Championship</a>.</p>
+    <div class="flex-area">
+    <div class="flex-main">
+        <div class="notecard rules">
+            <p>Standard <a href="logic-k.html#kurotto">Kurotto</a> rules.</p>
+        </div>
+        <p>This puzzle has an incredibly unfortunate aesthetic theme.</p>
+        <p>Now, I'm very proud of the various increasing sequences here. Every triplet of clues is an increasing consecutive sequence, it's delightful.</p>
+        <p>However, the puzzle seems to promise more. For the left side, the sequences (from bottom to top, equivalently from left to right) are 3-4-5, 4-5-6, 5-6-7. So not only is each sequence increasing, but the three sequences together are also increasing. But what about the right side? It's 6-7-8, 6-7-8, 7-8-9. That bottom sequence just begs to be 5-6-7.</p>
+        <p>Of course, I'm very sure I've tried to make it work, and eventually gave up. It still feels imperfect, you know.</p>
+        <p>Mark Rosewater is one of the lead designers of <cite>Magic: The Gathering</cite>, and I learned a lot of game design from his various articles. In GDC 2016, he gave a talk called "Twenty Years, Twenty Lessons"; it's not just applicable to <cite>Magic</cite>, it's applicable to virtually all of game design. And what are puzzles if not single-player games? One of the lessons he gave was, <a href="https://magic.wizards.com/en/news/making-magic/twenty-years-twenty-lessons-part-1-2016-05-30#:~:text=Lesson%20%232">"aesthetics matter"</a>. Everything might line up so well, but just a single blemish is enough to draw attention to it, making it feel imperfect.</p>
+        <p>Now, not like the puzzle is bad; I'm still proud to have made the pattern, and the logic is nice and smooth. But I would try more to make 5-6-7 work. Alternately, I would scrap the second part of the pattern; I would just put six unrelated sequences, so that there's no greater "thing" that people would look for.</p>
+    </div>
+    <figure class="flex-right">
+        <a href="https://swaroopg92.github.io/penpa-edit/#m=solve&p=1VVtb9owEP7Or6j8ta4aJySESP3Aa6euZbDSsTZCyITQpATc5qVFQe1vr31hixPSStOkSVPIcTxnPz6f/RzRU0JDFxNFfOoK5t/8qXNPvKppwCtw8Yz9OHCto69JyOKY4VYSeyy0jhyPsth3Zj5dHdmqQswTRT9R61+GnROlMcUYf+v38ZIGkYsvbh/a3VXrpdf6earfadrNYHn80B3dPCwmP8hI8U9DZRCYm6thtx0cn6d3V17r2e25xjBijhe4dEHTu8nFNtj0zXtvSToXXsdc0o0SPZnj5nN7dHZWs/fZTms2Iggjlb8ETd/S6zcbIUymtV363dqlM8uevuL0JnfN3L22dtwOrB3SVGTZSEfYABqMNE0AhgTUBdCQgIYAzBxowJS6BMAUibShl0gbzRKpqZRITSKAZg4QAqyajACttDAhRmllogKxtDRRgVlam6hQBGlxoptlxIBZMo8Bs2QeAwrxexYvMYFC34Ltg1XBjvk54FQD2wWrgNXBXsKYHtgJ2A7YOlgDxjTESdZqtpbd6eKj/38Yv8/86qKIBbMoCZfUcWfuljoxsjJpyRFkxWGyhzbJeu6GhVEBY4+Bv6ki+BUqgP79hoVuZUiA7uL+IyoRqqCas3BRyumFBkFxK9CaCpDjh05QhOLQL/ymYcheCsiaxl4BmNOYt7HI8x+LTO6mVMuYFlOkK1pabZ2X47WGtgheW+PHpYk207TSFk7P+ZWXGhFOR7zPXFnpQLSZrCWJGw2DVO72cncCceF1MpAo3B9kvsHdW+5mVZldZkRDy07HGIl12jBbuGjNnnmiWR7it8PWc74VG0nFyCJRsmCrZD+WE6J1EvDmzgLGi5FlyyXWyrZwXbEFLd+CcLMtCK9iC2Jnf70FOKeK5JvVyWcHpfzRv8A/aFTbvbZZ+Im882AZrlA5Rz8RuhStwj/QtBQt4wcCFskeapijFTLmaFnJHDoUMwcP9MyxDyQtWMuqFlmVhS2WOtC2WEqWtz2tvQM=&a=VY7LDYUwDAR74cyBxJ+EWhD9t8GbuT0JjeL17prnOcY1jvPHkCk3HEvecLqd6nHJKdWjZEtT6TZtS/U0m7aVF0u9VNrOxm994LA2yAUm2xItuWFhYbauuFj8TrGwsNGaM01i8Vq+sGzGzbgZb7J3He/5/H3vBw==">
+            <img src="logic/kurotto-2018-05-24hpc-07.svg" alt="(Penpa link)"></a>
+        <figcaption><a href="https://pzprxs.vercel.app/p?kurotto/10/10/h567h8zi456i789z345i678zi8h678h">(pzprxs)</a></figcaption>
+    </figure>
+    </div></section>
+
+
+
+    <section><h3 id="kurottoabacus-2020-11-25y-13" class="checkable"><span class="puzzle-id">[2020-11-25Y-13]</span> Kurotto (Abacus)</h3>
+    <p class="subtitle">Part of <a href="logic.html#event-25y">25 Years</a>.</p>
+    <div class="flex-area">
+    <div class="flex-main">
+        <div class="notecard rules">
+            <p><strong>Variant rules:</strong> <a href="logic-k.html#kurotto">Kurotto</a> rules. In addition, there are <b>abacus lines</b> (thermometer shapes) on the grid. For each abacus line, look at the lengths of segments of black cells encountered along the line, starting from the bulb. (Any positive amount of white cells separate consecutive black segments. This is reminiscent of <a href="https://en.wikipedia.org/wiki/Nonogram">Nonogram</a> clues.) All abacus lines must read the same way.</p>
+        </div>
+        <p>The abacus variant debuted in <a href="logic.html#event-tga">The Great Abacus</a>, but I ultimately felt it could be executed better. In particular, the line didn't have to double back on itself, and giving the direction of the line helped reducing cases to keep track of. And so this particular variant ruleset was born.</p>
+        <p>In addition, the variant itself could be used for many kinds of shading puzzles. (Well, not dynasty ones.) So I decided to choose Kurotto for the test. The shading was particularly open without any structure to it.</p>
+        <p>One problem with the abacus variant in general, though, is that I haven't found a good way to typeset it. Right now I'm using thermometers, but they cover a good chunk of their cells. And on Penpa, shading goes below thermometer elements, so it becomes hard to read. I don't have a good idea here. Maybe construct the shapes using the Line and Shape elements (circles for the bulbs)? I also have since tried implementing abacus variants in other kinds, like in loop puzzles with <a href="logic-t.html#turnaroundabacus-2024-06-12"><span class="puzzle-id">[2024-06-12]</span> Turnaround (Abacus Circles)</a>, and thermometers work much better for loops.</p>
+        <p>This puzzle itself isn't too special, but it's fun to fill the whole grid with abacus lines and see what happens. Note that the "cyclone" patterns are different along the diagonal.</p>
+    </div>
+    <figure class="flex-right">
+        <a href="https://swaroopg92.github.io/penpa-edit/#m=solve&p=zVX7T9tIEP49f8VqpZNadWi9fj6k/hBelbjCwQHHgRWhjbOJDRsv9QOoEf3bO7uGEiehupPupMrZ0cw3O4919htXXxpeCojw8SywgOHjWZZZoat/GtXPSV5LEZPfm1LVtSJvhmOeNtVbGDZ1psqYpBlXdZ5e5vyaJLZlWxuMbdje+QZzRgDPYWUjRfWeHNe8rPNiRqalmpM6E2TcyPFv9hYRPM0IN7mJzAtBSsEnldlS8bkgB6pQs5LPSSobQd5IUczqrCJqSsaSp9ekErO5KOoKlRte8lpMyPgr4cVXcqOqvM5vBeFz1RS1DrnL8lqQVEhZvX0Pf+zuwpTLSsDe+dXm9vXwbmf49wfvwnFOD6bvrraPTq8mZ3+xIyv/UFoHMiz2D7c35btP7cV+NrwVO8I/rFSaSWyYtxdne/ey2A1n2ZRt7WVb4ZQXVvUlPIluN48+fhwkT+91NEgoo0BtXIyOvrXH3xJKgY0GD+2f8UN7GSejR2hPX9TwRT2OH1AexA/UtWmcUJ+Cb9IADV0NYOYfQKAB9wVgtqOR4BnBTMzkO9f5PPQxoGleplJcftYdAXXDdWjI1qHMttbD/iqMRXdNadvIkzhJXAccC+wI7HAEiYu30gXPA8/Xlg8Oum1wMGPioiMALwQv0lYAjguOB47ZGYFvg8/At9AKUUUgBD/QlgWRA5ELkactBwILAgaBrS0PohCiACKdJQwh8CBwIcCrnIQ+RBEwJAizdH3GtOXjCnDpbpmNNMIuGHbJHJ2P2WgxRJmO0n0y20afhwsjHd0PszGe6X0Yxboo7Q9xYQXXGo2gdfCPh3bbSMtIz8jP5sXtGHlm5JaRrpG+2RPoSzMYJDZmXHqwzq+EICnw/tNKycuqKac8FZfinqc1jTt+LnpoXJfNE1Q087Eoe7ukUjd6jqxJ8OzqgfmsUKVY69KgmMxeS6Vda1KNVTlZ6umOS9k/ipnCPaijRw+qy7xn87JUdz1kzuusB4x5jVO7yvKbfiackP0GcB73c1/zpWrzl9fxOKD31KzEAbzGelZFcTuE9lM3c56nGbRHOKz24/ZAz6purgGdNxI/FEoqLPmE4f01gXjr8RL/UM+MX2tbHciQxjjvusGG6jmqvfnSHsZJewJU19400Vqlc3WLzXe9aTtV8zEeL6ELLwiQ3LRqJuq6edpqBtOwO8HxPzwBJnk+gVa7E2htzQn0wf7fE0Sjx+7Psv7V52TxU7A6m/+TMXT/xG9V/oTiL85leA3TEf0J2Re86/BXeL3gXcZXSKybXeUxomuojOgymxFaJTSCK5xG7BVa66zLzNZdLZNbl1rhty61SPFkNPgO&a=VcvBDQAhCETRXjh7EEWRWoz9tyHfPW1CXiYD7C1alxRRbdj0+WV7jrRTWwdK82TMZFaIxEnOyWIRvIXLKfs35wI=">
+            <img src="logic/kurottoabacus-2020-11-25y-13.svg" alt="(Penpa link)"></a>
+    </figure>
+    </div></section>
+
+
+
+    <section><h3 id="kurottoabacus-2020-11-25y-14" class="checkable"><span class="puzzle-id">[2020-11-25Y-14]</span> Kurotto (Abacus)</h3>
+    <p class="subtitle">Part of <a href="logic.html#event-25y">25 Years</a>.</p>
+    <div class="flex-area">
+    <div class="flex-main">
+        <div class="notecard rules">
+            <p><strong>Variant rules:</strong> <a href="logic-k.html#kurotto">Kurotto</a> rules. In addition, there are <b>abacus lines</b> (thermometer shapes) on the grid. For each abacus line, look at the lengths of segments of black cells encountered along the line, starting from the bulb. (Any positive amount of white cells separate consecutive black segments. This is reminiscent of <a href="https://en.wikipedia.org/wiki/Nonogram">Nonogram</a> clues.) All abacus lines must read the same way.</p>
+            <p><strong>Note:</strong> Some of the abacus lines go through clues in the middle. Clues count as white cells, they separate black segments.</p>
+        </div>
+        <p><a href="logic-k.html#kurottoabacus-2020-11-25y-13"><span class="puzzle-id">[2020-11-25Y-13]</span></a> above have short abacus lines, so the abacus variant doesn't come online much. These ones are much longer, and they still wrap the entire grid in them, so it's of utmost importance to figure out what the abacus lines are, quickly. But where can you start? That's the delight of the puzzle.</p>
+    </div>
+    <figure class="flex-right">
+        <a href="https://swaroopg92.github.io/penpa-edit/#m=solve&p=7Zbdb9NIFMXf81dYllYCcYG5468PiYe0pUgsFLot2y1WVE1cNzF14uKPtriCv50zk5bESUC70u7bKvFocmb8m3OdnJnUn1tVZcRSv11BghgvTwpzOYFnLq3r13HeFFls/d5WZdOU1qPhWKVt/ZiGbTMtq9hKp6ps8vQsV5dWIoUUT5mfSu/0KbsjoofbqrbI6mfWUaOqJp9PrIuqnFnNNLPGbTH+Te5amUqnljJsq8jnmVVl6rw2U2o1y6yDcl5OKjWz0qLNrEdFNp8009oqL6xxodJLq84ms2ze1OhcqUo12bk1/mKp+RfrqqzzJr/OLDUr23mjb7mZ5k1mpVlR1I+f0bv9fbpQRZ3R69NPO3uXw5uXw7+eex8d58PBxZNPe4cfPp2f/MmHIn9eiYMinL99v7dTPHnVfXw7HV5nLzP/fV2m0wKGVffx5PVtMd8PJ9ML3n093Q0v1FzUn8Pj6Hrn8MWLQXL/XEeDxGabbImL7dG37uhbYtvEo8Fd90d8153FyegrdR+W3XDZPYrv0B7Ed7bj2nFiuzb5BkO242vBWQqu0IK/IkgtYO0fgmGES4E50oq3okhvbR12DHdlIV4sHS0Vyc4aR7LhrCwuF2utkKXk3hxUyqbeU11viDEmO82rtMjO3ugnpiH6li1ysCkDtG9w0rTHcZJIRgQilzgIiX3EwvUJ9RGzS1FIoSTfJ0+MKHE88pj8gEKHoggTPExEetwANzoAQIs8TJQ6XREwITA+0C7QDjSGJgSFLvkh8qaZAXkO+RGFgAnAGDAHMBcwH1oILQoMFCAYYjhiWGIPcAcaQxOSQp8ChBi5S5yIPI8CphAwARgDBvcM+wz/jAI4igzUJwlHDEsMT+wB7gCOvYCFS2FIgSTPx1QXu0RAgUMhYAIwCRjsM/wzCmBUIAWePKAhegDBEsMTe4A7gEtowqdIUOCSF2qoQ15E2HAiwARgEjDYZ/hnFMCoQApHQ+FIwhHDEsMTe4Bj/2IJTYQUSQp88vX35HrkMwUBRYAJwCRgsM/wzyiAUYEU3mhEnYNIUbdnWmFaz7RvzM/jpWlPTLtrWte0vpkT6DgOBon+Dra+sOr/ut7UEuxrdl0WZ3VbXag0O8tuVdrY8WLfXR2x46Zq76V5OxtnVW9WUZZX+nzYAngY6on5ZF5W2dYhLWbnk5+h9NAW1Lisztc83aii6JdiTtietNiCelJT5b3PqqrKm54yU820J4xVg9O4nuZXfRJOvr4BnLN99qVaW222fBxfB/atba7EIeRKn0FR3A2pe7XYiB9OKeoOcQi9jbsDfQYtziuyZ22BPwBlUWLJew3pMTdif0OEfnRPzLju7S5ERlhxji12e3RP0e3t4d37OOmOydZr75i7ddeeldcwv/CmP6flbIzyEnvlARH2DLtuz8vL9n6q2fyHiwqO/mYFgDxUoLuLCnRvSwW6sP+2gmj0dfFliX/0N2H1CN08/7p3/8o2eHuf8LL6RciXg+vylqxD/UXcV0a36T9J9srour4RY212M8lQt4QZ6nqeIW1GGuJGqqH9JNiaup5t7Wo93nqpjYTrpVZDnowG3wE=&a=VY9BDsUgCETv4roLRUE4i+n9r9E/z9VPmgnCG5ie00b39vx0Swf1CPR2UmoDNXRJJ+SEmSVdHcW7cDkdx+X0gzpuDRN4N/v3ROkn3oRPLiau4m7dmuulDda1wbp4449sUJOfmKRxYa47LohULiQ0DU1DMLFItcVt9VI2UiRP2UpI6VJpWtne5/x97wc=">
+            <img src="logic/kurottoabacus-2020-11-25y-14.svg" alt="(Penpa link)"></a>
+    </figure>
+    </div></section>
+
+</section>
+
+
+
+
+</body>
+
+</html>

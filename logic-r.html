@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>My logic puzzles (R) - chaoticiak.github.io</title>
+    <meta charset="utf-8">
+    <meta name="viewport" content="initial-scale=1,width=device-width">
+    <meta property="og:title" content="My logic puzzles (R) - chaoticiak.github.io">
+    <meta property="og:description" content="Logic puzzles written by chaotic_iak / Ivan Koswara">
+    <link rel="icon" type="image/png" href="icon.png">
+    <link rel="stylesheet" type="text/css" href="style.css">
+    <link rel="stylesheet" type="text/css" href="subpage.css">
+    <link rel="stylesheet" type="text/css" href="style-logic.css">
+    <script src="script.js"></script>
+</head>
+
+<body>
+<header>
+    <h1 id="title">My logic puzzles (R)</h1>
+    <nav id="menu"><ul>
+        <li><a href="index.html">chaoticiak.github.io</a></li>
+        <li class="focus-start"><a href="logic.html">Back to logic archive</a></li>
+    </ul></nav>
+</header>
+
+<div id="changelog">
+<p><b>Page created <time datetime="2026-11-30">30 November 2026</time>.</b> Splitting logic archive.</p>
+</div>
+
+<div class="notecard accented">
+    <p>This page is part of <a href="logic.html">my logic archive</a>. Refer to the main page for instructions on navigating the archive, a listing of puzzle events featuring my puzzles, copyright information regarding my works, and so on.</p>
+</div>
+
+<section class="notecard callout"><h2 id="toc">Table of contents</h2>
+    <ul>
+        <li><a href="logic-r.html#rampage">Rampage</a></li>
+        <li><a href="logic-r.html#remaze">Remaze</a></li>
+        <li><a href="logic-r.html#route">Route</a></li>
+    </ul>
+</section>
+
+
+
+<!-------------------------------- RAMPAGE -------------------------------->
+
+<section><h2 id="rampage">Rampage</h2>
+    <div class="notecard rules">
+        <p>Divide the grid into dominoes. Each number represents a rampaging bull, which behaves as follows. The bull first moves to the other cell of the domino it's in, and then moves one extra space (thus breaking through the opposite short edge into a new domino). It then repeats this procedure with the new domino it's in, and so on. The number indicates how many dominoes the bull passes through, including the initial one. As a special case, if the bull never leaves the grid, the number is infinity (&infin;).</p>
+        <p><strong>Example:</strong> Below is an example puzzle and its unique solution (ignore the gray symbols). The gray symbols indicate the trajectory of the top-left bull: it charges at the indicated direction and stops at a circle to get a new direction. It takes 5 steps for the bull to exit the grid.</p>
+        <figure class="bg-white">
+            <img style="width: min(500px, 100%);" src="logic/example-rampage.svg" alt="Rampage example puzzle and solution">
+        </figure>
+    </div>
+    <p>This genre was inspired by a mathematical problem about a bull that behaved the same way as described above. The problem was to prove that, on any rectangular grid of even area, the bull would always leave the grid. (In other words, on rectangular grids, there would never be infinity clues. But if there were holes, or the grid was not rectangular, all bets were off.) One reference for the problem is from <a href="https://sites.math.washington.edu/~mathcircle/olympiad/archive/olympiad_2018/">Math Hour Olympiad 2018</a> (Grade 6&ndash;7) at the University of Washington, although I don't know if it is known before then.</p>
+    <div class="notecard callout"><ul>
+        <li><a href="logic-r.html#rampage-2023-11-26"><span class="puzzle-id">[2023-11-26]</span></a></li>
+    </ul></div>
+
+
+
+    <section><h3 id="rampage-2023-11-26" class="checkable"><span class="puzzle-id">[2023-11-26]</span> Rampage</h3>
+    <div class="flex-area">
+    <div class="flex-main">
+        <div class="notecard rules">
+            <p>Standard <a href="logic-r.html#rampage">Rampage</a> rules.</p>
+        </div>
+        <p>After bringing <a href="logic-c.html#contact">Contact</a> to more people, I decided to try making another genre that's interesting and simple. Then I remembered this math problem; see the text under <a href="logic-r.html#rampage">Rampage</a> above for more about this problem. So I was curious about turning it into a logic puzzle genre, and here we are.</p>
+        <p>Somewhere along the way, I definitely dropped the "simple" condition since the ruleset is pretty tricky to write about, although arguably it's still pretty intuitive. Not just that, the solve was absolutely not simple at all. The genre brings so many wonderful theorems to discover, but you kinda have to figure them out before you can reasonably solve puzzles in this genre. And I'm not yet sure about the depth of the genre after those fundamental theorems.</p>
+        <p>I haven't tried my hand in writing another Rampage puzzle; the complexity of the ruleset does make me nervous. But perhaps one day, and perhaps I'll also learn how to write Rampage puzzles with aesthetics.</p>
+    </div>
+    <figure class="flex-right">
+        <a href="https://swaroopg92.github.io/penpa-edit/#m=solve&p=1ZRbT+JAFMff+RRmXh1jSwFLEx+4mhhlRXFZbUgzlEIrA6O9KCnRz+45U9heqCb7sJtsSg9/fqc9M2eG/wQvEfMdqir4qSkUvuGqgcK7qjfkjRyvkRdyxzi6ZatntnBoKwpd4RtHtstE6NmWx5ZHZlWpaieqelJtTCilP/p9Omc8cOjlw1O7u2y99Vq/TuuPmnY/mB8/dYf3T7PxT3WoeKe+MuD6+vqm2+bHF/Hjtdt6dXpO4yYQtssdNmPx4/hyw9d9feHO1c6l29HnbK0EL/qo+doenp9XzN08JxWTVAmVt0omH3HvwwRBtUllG98a29gyzMk7je9TqafyzthCHBhbop8RwyQagRXBOhDUBpJaluhIYKTfpNZEcpYhjbp8BmaQICivykEeZOzLWJVxBHOgsSZjV0ZFxrqMV/KZnoxjGTsy1mRsyGfOsItKxdSSrcxf9f+PwWbCtpFAcCuI/DmzHcvZMDskRvK/ymZybB2tpo6fQ1yIZ+6tyyrsUznoLdbCd0pTCJ3Z4qtSmCJG6Ee5SlPhz3BKKX9jnOc7kYbMIdvzbZ5Hoe/lfjPfF285smKhmwNTFoJ5A9d7zldy1oWlDFl+0diSFUZbpYvxXiEbIm9TA+s10WFNI27R+CKxxd6ENB6Cxa6N+A4dZhJC6/IPLY1ZBdlL5VjmUXUSqCqgBzsN8gFksirWVUJuDDMeUYLjtOXbKMlKvMJE5Wvyty1WU2jFJJnFSDJBNBPLaPcsFCSriMORJriAxcB6Krq2lbTQ27cAR9y+BS1tAWXSAqqyFlBjD3LbrIHV/gtNNMubSDZM+aOD8B+cV5udxYX/jcvTZBGXeB3oN3bPZMv4F87OZIv8wMg42UMvAy2xM9CiowEdmhrgga+BfWFtrFp0N86qaHAc6sDjOFTW5uak8gk=&a=RZVBisQwDAT/succEsmOnbcs+/9vbPWkpYGAisaWy4bR/P7+Hfp+4sojYh3XzwFP+DGvI/IyP3C+HFpzm+/vXvE4zeyN/eXhPmTdnxpZ6+Hh/mR9LjUyvjymOb4+1Mjx5WEfskivxyum1+ASwz3Fs9bQsxzE03cki1F76VkO4uk7ksWo9XoHO4hv35EsRq3nHYbfQXzbZ3JWeVLbTXx7L1nc3otjTJ8lXj6LrN2oMWs9vOos3rzcqHH7zcXLDmTtRo3lO+ISu3L61Lni7Tcki+We4u2eZO0g3r4jWazayzuUg3j7jmSxaj3vUD7i7TuSxfL6rf4+i9pu1HhqDT0fvxUusd1T/LgnWTtQY9f6deTpO5K1A5xnncubPH4fOE87kMXjvY/O8rnUdoPz8l6y9qS2G5yXzyLLs9bD/LbFysrzw9f7tsqS3/zLAb8Ocsyz1sDMgpcHea2Hr9dHjnm5vzi8l6zcVNNzQ17puSGX9KyQSzuIPSuUtYPYc0NZelbIJT0rMtTfDtRkZr2snu4vTvcnax+x55iydhN7jilrN7HnibL0DJFjem7Isd3EniHK0nPsw54hmbqXz6W2JzWZER/GMT0r5JWeFXJJzy65tIPYs0JZO1DT80Hn52cmvH8O+v7+AQ==">
+            <img src="logic/rampage-2023-11-26.svg" alt="(Penpa link)"></a>
+    </figure>
+    </div></section>
+
+</section>
+
+
+
+<!-------------------------------- REMAZE -------------------------------->
+
+<section><h2 id="remaze">Remaze</h2>
+    <div class="notecard rules">
+        <p>Draw some borders to form a proper maze. That is, all cells must be connected and reachable, but there may not be any cycle, so that there is exactly one path connecting any two cells. There is no 4-way intersection anywhere in the maze. All 3-way intersections are marked with an O. All dead ends are marked with an X.</p>
+        <p>From each 3-way intersection (O), exactly one of the branches must lead to a dead end (X). The other two branches must not lead to a dead end; either they lead to other 3-way intersections, or one of the exits of the maze. An equivalent condition is that the solution path from one exit to the other must pass through all 3-way intersections.</p>
+    </div>
+    <div class="notecard callout"><ul>
+        <li><a href="logic-r.html#remaze-2024-04-24hpc12-02"><span class="puzzle-id">[2024-04-24HPC12-02]</span></a></li>
+    </ul></div>
+
+
+
+    <section><h3 id="remaze-2024-04-24hpc12-02" class="checkable"><span class="puzzle-id">[2024-04-24HPC12-02]</span> Remaze</h3>
+    <p class="subtitle">Part of <a href="logic.html#event-2024-24hpc">21st 24-Hour Puzzle Championship</a>.</p>
+    <div class="flex-area">
+    <div class="flex-main">
+        <div class="notecard rules">
+            <p>Draw some borders to form a proper maze. That is, all cells must be connected and reachable, but there may not be any cycle, so that there is exactly one path connecting any two cells. There is no 4-way intersection anywhere in the maze. All 3-way intersections are marked with an O. All dead ends are marked with an X.</p>
+            <p>From each 3-way intersection (O), exactly one of the branches must lead to a dead end (X). The other two branches must not lead to a dead end; either they lead to other 3-way intersections, or one of the exits of the maze. An equivalent condition is that the solution path from one exit to the other must pass through all 3-way intersections.</p>
+        </div>
+        <p>In the Zodiac round, every puzzle is themed after either one of the animals in the Chinese/Eastern zodiac, or one of the constellations in the astrological/western zodiac. We were having trouble figuring out what would fit "Ox". It's just not an animal that naturally appears in puzzles. The <em>name</em> is fun, though: it's made of two letters, O and X, resembling a circle and a cross. Those are some common symbols in logic puzzles. Maybe we could theme the genre after something using O and X.</p>
+        <p>Whenever you're not sure what genre to write for, always look at <a href="http://inabapuzzle.com">Naoki Inaba</a>. There's just an insane output, of both puzzles and the variety of genres. It's a good inspiration for some incredibly obscure genres that might be under-explored.</p>
+        <p>I skimmed through all the various genres. (Someone on Puzzlers Club kindly compiled a PDF full of Inaba's puzzles; it's much easier looking through the book instead of navigating the Japanese website.) One genre that caught my attention was <a href="http://inabapuzzle.com/honkaku/maiz.pdf">リメイズ</a>, which seems to be transliterated as "Remaze". Not only it has O and X clues, but it's themed after a maze. I recall the tale of Minotaur, very closely related to mazes. And the Minotaur is a bull. Well, a bull is not an ox, but sure looks pretty close that I decided to call it so. I decided the genre was a perfect fit.</p>
+        <p>Then I tried to write a puzzle. I was having some trouble getting deductions. I went back to the puzzles on the page and tried a couple of them. I had all sorts of ambiguities. What?</p>
+        <p>Turns out, when I machine-translated the rules (with both Google Translate and DeepL), I missed the key rule about an O only having one branch to X. Some of my O's led to two X's (and some others not to any X at all). Well, of course I was having ambiguities. After someone pointed out that rule to me, I was able to solve the puzzles, so I went back to write a puzzle.</p>
+        <p>A lot of the puzzle was actually based on deductions I got before the key rule; for example, I realized a deduction based on parity that didn't rely on that rule. I kept most of it in the puzzle, although I added various parts based on the rule that helped drive the puzzle better.</p>
+    </div>
+    <figure class="flex-right">
+        <a href="https://swaroopg92.github.io/penpa-edit/#m=solve&p=1VZtb9s4DP6eXyEYOGDD1M6SbCcxsA9puu5QrG+79vpiBIGTqI1Xx+pku+lcbL99pKyusZPugH47OJYePxQpkgKp5N/KWEvKXPx5LoUZHg8QvrwXmBd5fE6TIpUh+SIXcXUl6aAs5kqHZDqPVZFMx0l8SyLucm/L9ba49/fxkPEtl48o3dXxksTkTqs7qYnRJm/iNCVTmaY50TIGG5NU/sWHJFMkVeru7TY5VMTbWsbfSZIVUudyWiQq2yYD0BNrfE4gEDCtb+WMLJNiTo7qpTMZz4jMZusLLrbJUUZwb3KEO6tMkrsYBCmo5KRQJFcLSS5QVswlUTDo3EhRmKkCTbwZpOBFFhfJvUy/P601doq5VuUNzrgxBr0o8wJkOTgDrh1tv6VHe3v0Ok5zSfcvv+7s3g6WHwcX7/0rIc4Or9993T05+zo7/5eduMl77R6mvezgeHcnffepujqYD+7lRxkc52o6R6dgh/P9hzTb693Mr9lwfz7sXceZm3/rnfbvd04+fOhE9iRHncjhDrXv6KczVYtJ4vyMHDm7kXk5Ad4ZdR6rL+FjNQ6j0Q9anT3D3jP8J3yE8dCMzIyX4aMjuBNGjDrqYbzjUDaijtcDxltlfNZe44s200U7Da2u12aYi4aaFOu3LTGODjQpb91W4K6tClqrIMQ9Eyg34ynkgVbCjLtmdM3om/GzWfMRUsIZo5z7Tsgh5dynXICPiEWfcowcsS8oD7o1DrpQexAa4h7o9q1u36fCrXVhpoLXujBTIWpdmKnA/CL2GWDIo8EcsF0PewkfYjPYA1zbhxlwYHEA2Nr00SYk0eAeYOuDDz5g2hB7sCaw+wqw71ldBmuE3dcF+3g+JhbwzbVxdSHevo03gDx0bR48yE9g8yMgb57V5ZAT8ZRP6FXc6sJe8G1xj8K3xWCf1f5zBn2NWfsMbLI6Xs48wNYmAx9YnR/OOGD0AQ7z3Bzp0IyeGQNz1F0siE4nEnUPbT7+/4+DHgEdwMlVOs5LfR1P5Vg+xNPCCet2tSppcFm5mEjdoLChp0m2ycKTqEEmN5nScqMISWxSL5hCkRMWumxYmig9a7m0hAbcDMVchQ1qmuhp2qQKnTS+Y63VssEsoPM3iElcwLWZz5O7piWZtXJZxE0X49u4tdviORs/Os6DY95IwHEJ7Nb9sBrQ6lPYaO60OoF2fRBWl9itI8e0NWhMkcMcCpczdKff8NzIEQ1rkrmADy0GeAnwd2+sjsOoOsWbglY7RhOhs1D34KRRMd/13QLESiJqSV7O1G1p12KzXZQp/JFQqYJE1J5CeQ2M+9bMhhjEcwwI6xgQbYgBQ8MY6pMdf35VHKt3ZCuI/uYg6sNyX32hvu7O+c9m9WDrW+k/lPizsE1vKHRg/1DrK9JN/AtlvSJt82tFjM6u1zGwG0oZ2HY1A7Ve0ECu1TRwL5Q1Wm1XNnrVLm7caq2+cavVEo9GnV8=&a=RVPbjcRADOol3/nImHnWstr+2zg446wUCWTZYEfM5/O99V3Rxh1x7nbdV4T4NJ/ky3zf0cP8kCM5njvQfrx388a6+4mB6ge5e7r6PSs+qs7Z8qLPqyk+vE/nnt17ig/v3xfr+8en9akd0/Whfs+KT8+y9uoTY9Usby99YizfMrlz6RNjDXPeO6tHO9iXPrGeH9/uoU8s3yu+rUOfWL5dfHs3+sTy/uLbu236lqb4cQ9rcTy7+R9KnxinZnl76RPx+K7N21/9w7r1D28/7qEPmu+iTxzfS0TzXfTBkz1CtLxLPniyR4iWO8sHT/V01lNTPmjpKwTzmlyzuZsQzi2YbTjb0karOm90bqUNZxVBL9iL2vBbEIIZTc5ZvofknC19cedWNfA9/HMinGF5gnlNzp2dYXkC1iG+XkT4jYD5h/MpDTiT0gCz2K580Pq+fw==">
+            <img src="logic/remaze-2024-04-24hpc12-02.svg" alt="(Penpa link)"></a>
+    </figure>
+    </div></section>
+
+</section>
+
+
+
+<!-------------------------------- ROUTE -------------------------------->
+
+<section><h2 id="route">Route</h2>
+    <div class="notecard rules">
+        <p>Draw a directed path traveling orthogonally connecting cell centers. The path must visit all white cells exactly once. The cells of the path are numbered 1, 2, 3, ... in order from the start. Each clue means that number must be found on one of the cells touching the clue.</p>
+        <p><strong>Penpa note:</strong> You may draw the line, or enter the number going to each cell. Either will be accepted.</p>
+    </div>
+    <div class="notecard callout"><ul>
+        <li><a href="logic-r.html#route-2018-03-uspc-9"><span class="puzzle-id">[2018-03-USPC-9]</span></a></li>
+    </ul></div>
+
+
+
+    <section><h3 id="route-2018-03-uspc-9" class="checkable"><span class="puzzle-id">[2018-03-USPC-9]</span> Route</h3>
+    <p class="subtitle">Part of <a href="logic.html#event-uspc">Unusual and Strange Puzzle Collection</a>.</p>
+    <div class="flex-area">
+    <div class="flex-main">
+        <div class="notecard rules">
+            <p>Standard <a href="logic-r.html#route">Route</a> rules.</p>
+        </div>
+        <p>Although this is part of a hunt puzzle, the individual logic puzzles were mostly constructed independently. That said, there may be some spoilers for the hunt puzzle, so my comments are hidden in a spoiler block.</p>
+        <details class="notecard warning"><summary>Thoughts about this logic puzzle (spoilers for the hunt puzzle)</summary>
+            <p>This genre comes from <a href="https://wpc.puzzles.com/uspc10/">US Puzzle Championship 2010</a>. It feels quite a lot like <a href="logic-h.html#hidoku">Hidoku</a>, except moving only orthogonally imposes a lot more deductions which you can figure out here. Overall, though, it also has some flavor of Snake.</p>
+        </details>
+    </div>
+    <figure class="flex-right">
+        <a href="https://swaroopg92.github.io/penpa-edit/#m=solve&p=zVVbb+I4FH7nV1iW5mlcJpdCQ6R5oEBHqqYszNDtthFCbmJIiok7TlK6qWZ++xzbMCRcRtqHXa2Mjw7fufgc25+TfSuoZKQDo2URi9gwWpalp3eufgpVY5LknPnoiyhyRrpFHgvpozCmIk/CWUKXKHAs2zuz3LPbr6PeWWdKSF/SNaIoSiQLcxahZ5rHaCGSdIGEhAQLkVLO/0Z5LEWxiFHIOM+aaBIz4/qSZEmeIfAxJsReaZhDgEhD1kTDYvXIJESzjdl+5/QcmC7MZrOJBjSEpLxgKMnQXBRphJIUClLeKBdFGKtSdDw4Nd85ffh102wNWcOYhUsfDRIwSxSpTpQjT1IG2aF+xNJ8s3qqC8ma5I+rK5LLgpHr+6fL/rK7HnT/+tB6cN3b4fz9U398+xTd/WmPreSDtIbcS29G/Uv+/lP5cBN3X9iAtUeZCGPOaETLh7vrV55eeYt4bveu4543p6mVffMmnZfL8cePjWBzMNNGgG1MsAPTxtMf5fCHBpxp46384r+VMz+Yfifl7U71dupX/w3k0H/Djm1jHyLPMWlDJgtPIafd1phVxVyNtS+q2LmObXlVrGUwKKWC6Vi3U8UuzBpVyDOhvyAo0daF3mt5paWj5QT6IKWrZV9LS8uWlp+1z0DLOy17Wp5r2dY+F2onGo3A8fTtr47W/wuBo4ZDxZngs6yQcxqymWYE9ueUZ4xULTXMXNAaxIV4Vpf5SIatqQYmi1RIdtSkQBYtTqVSpiOpHoWM9mpaA9PrvejXqQaFiQx5HcplUvtPpRTrGrKC16QGPNIcXrMsTp7rmYDT9QJyWi+RLuneaqvddnxv4FesZ+DCebmKgR2/7JLyk7nhW5KScgwUvPHLoWJggDGcrbqsG+KqG/tLvdN2pfUMaFugD7e0BP0edLMts88m08gPygnBaqFLHa5UvBIvUKkpRP0PxeoReglwZTeMJSsisSw2vpAQrwoOz7zgAnbDlAv06Z7uwd31oFTTg9IOejCt/cstwMfoWAvmvKx/9E7+B0/R64bjQv6G5jvjPrwlu/4QbcHf0L1iPRJ0gtgV6z5+wGJV6iGRAT3CZUD36QzQIaMBPCA1YCd4rbLuU1tVtc9utdQBwdVSVY4H08ZP&a=NZRNmgMhCETvknUtWvGvzzJf7n+NeQVmRbVCofGRv79Pex7F+xGiKU6KpVUrW6NWjlrGV92xUZOxaWTsmhlD40kxdLKivdq50h+NnYKalaJrZFWnKm360EjfPjWyUV8a6dO3TvpE186VCO3MiaGdVTG10yeWdjrH1s5ecbSze3CevNJ4tH3JftTt17ma7eJRt1s0dZvRr9uLdt1WdOt2olm3Eb26fQb5PuDoas4foeb6MdTsN6aa/cdSc7+x1TL/KPL7Vfh7km+/Sb77TR7D9XNruX4eLefPV8v565HTF4/n7dUVTl/Y+3iLl/NxF+k+zn40vb+bZn7zcq7fIafvofDp91R4+zxaLj9Ny6c5Xcv7JzTd7gzN/J6arj/88g5bkelczt9vaHn75YHd7SXdh3+Xpi/zbk3nv0cz8znt56ui02AWfWgIK+2f8b2au4JXae4LpT9aTWpx6Nrr4wixpfEDstL89HD249aoFXvUQm1pIuCWJsJuaftQfzE2waX97Nff3mBX9FILUj+SDXFp43JrHcGrNBGaSxMBujQRpksTr7+prlUUaF7CgduKAN6pjE0pg1MqePtSpqEUPNRJCKCaxBqhUkxy1aIMbvFv9GsCDH/NgPGvKfAA1ByAcCpOep3NeCoamOSaB7NcE8EwXAXXqQDo7oLQXWPU6240gO9UcHzX+B+pU9HgOmMG4FaMCRNyFbCnagL3VF0An4qxqRsxOdcPBf9WTA+DcxUzkAqX6oEt/KcaYgJSTTEDqZaYglT89d01w12GdvMM1FDlCJRktFJhdLf3z9J+yf33+w8=">
+            <img src="logic/route-2018-03-uspc-9.svg" alt="(Penpa link)"></a>
+    </figure>
+    </div></section>
+
+</section>
+
+
+
+</body>
+
+</html>
