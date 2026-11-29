@@ -977,6 +977,25 @@
 
 
 
+<dialog id="dialog-redirect" closedby="any">
+    <p class="no-indent">You seem to be linking to a puzzle. My logic archive has been split into subpages.</p>
+    <p class="no-indent">The puzzle might now be found at: <a id="dialog-redirect-target"></a></p>
+    <p class="no-indent">Click anywhere outside this dialog to dismiss it.</p>
+    <p class="no-indent">Or: <button command="close" commandfor="dialog-redirect">close this dialog</button></p>
+</dialog>
+<script>
+    const fragment = window.location.hash;
+    if ((fragment != "") && (fragment != "#") && ("a".charCodeAt(0) <= fragment.charCodeAt(1)) && ("z".charCodeAt(0) >= fragment.charCodeAt(1)) && !document.getElementById(fragment.slice(1))) {
+        const dialog = document.getElementById("dialog-redirect");
+        const dialogTarget = document.getElementById("dialog-redirect-target");
+        const gotoLink = "logic-" + fragment.slice(1, 2) + ".html" + fragment;
+        dialogTarget.setAttribute("href", gotoLink);
+        dialogTarget.innerHTML = "<b>" + gotoLink + "</b>";
+        dialog.showModal();
+    }
+</script>
+
+
 </body>
 
 </html>
