@@ -1,5 +1,3 @@
-my killer example is cute
-
 gridlines: solid for loop to make the cells clearer. in general dashed is pretty rare. region borders use thicker lines.
 grid size: 50 for small grids, 40 for large grids. +10 if number placement.
 export image: white border no, image quality high (doesn't matter), format svg. author should contain puzzle id.
