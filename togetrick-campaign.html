@@ -49,6 +49,7 @@
 </header>
 
 <div id="changelog">
+<p><b>v0.2g, <time datetime="2026-12-02">02 December 2026</time>.</b> Startia revision again, some tweaks on Altrik, some task ID changes on Selvar.</p>
 <p><b>v0.2f, <time datetime="2026-11-29">29 November 2026</time>.</b> Startia revision, with design notes. Also Trumphit revision.</p>
 <p><b>v0.2e, <time datetime="2026-11-28">28 November 2026</time>.</b> Lots of Altrik tasks, not tested yet though.</p>
 <p><b>v0.2d, <time datetime="2026-11-27">27 November 2026</time>.</b> An extra Nunik moon, and a few bugfixes.</p>
@@ -208,7 +209,9 @@
 <p class="subtitle">Everyone has to start somewhere.</p>
     
     <div class="notecard accented">
-        <p>Welcome to Togetrick! Startia is the first world of your Togetrick campaign. If you haven't already, read about <a href="togetrick.html#starting-campaign">starting your campaign</a>.</p>
+        <p>Welcome to Togetrick! Startia is the first world of your Togetrick campaign.</p>
+        <p>If you haven't, open the page about <a href="togetrick.html#starting-campaign">starting your campaign</a> on a new tab and keep it handy. Follow its instructions; refer here only when instructed.</p>
+        <hr>
         <p><strong>Regular world.</strong> Succeed on each of the following tasks. You may retry tasks freely.</p>
     </div>
     
@@ -218,14 +221,16 @@
         <tr> <th scope="row"><label class="render-after no-outline">A <input type="checkbox" class="remember-checkbox" id="togetrick-startia-a"></label></td>
             <td>Every player must win at least 1 trick.</td> </tr>
         <tr> <th scope="row"><label class="render-after no-outline">B <input type="checkbox" class="remember-checkbox" id="togetrick-startia-b"></label></td>
-            <td>The unplayed card in the pool must be 1&hearts; (Ace of Hearts).</td> </tr>
+            <td>The unplayed card in the pool must be 7&diamondsuit; (7 of Diamonds).</td> </tr>
         <tr> <th scope="row"><label class="render-after no-outline">C <input type="checkbox" class="remember-checkbox" id="togetrick-startia-c"></label></td>
-            <td>Every card with rank 7 must be played and must win its trick.</td> </tr>
+            <td>Every card with rank 9 must be played and must win its trick.</td> </tr>
     </table>
     
     
     <details class="notecard objective remember-details" id="togetrick-startia-done"><summary><strong>Objective:</strong> Succeed on all 3 tasks</summary>
-        <p>Congratulations! You have now begun your campaign in earnest. First read <a href="#about-campaign">about the campaign</a> to learn how the campaign works in general. Once you're ready, head to your newly unlocked world <a href="#world-altrik">Altrik</a>.</p>
+        <p>Congratulations! You are ready to explore the rest of the campaign.</p>
+        <p>You have unlocked world <a href="#world-altrik">Altrik</a>!</p>
+        <p>Make sure to also read <a href="#about-campaign">about the campaign</a> to learn how the campaign works in general.</p>
     </details>
     
     
@@ -236,7 +241,7 @@
         <ul>
             <li>Task A must be winnable with virtually any pool, because new players need to first see the pool in action.</li>
             <li>Task B must require something specific in the pool, but it's fine to be explicit about it, to teach about how to seed the pool.</li>
-            <li>Task C should be a bit more challenging, but the approach can be more open-ended.</li>
+            <li>Task C must have something that needs to be tracked during the deal (or that it's unwieldy to check at the end). It should also be more challenging, but relatively open-ended.</li>
         </ul>
         <p>Designing easy tasks is actually not an easy task at all. When you're used to the mechanics, something might sound easy for you, but is actually pretty difficult for new players. So there's quite some effort about this.</p>
     </details>
@@ -285,7 +290,7 @@
                 <td>The 1st trick must contain some card with rank 1 (i.e. Ace); the 2nd trick must contain a 2; the 3rd trick must contain a 3; and so on until the 8th trick.</td> </tr>
         </table>
         <details><summary>Clarifications for certain tasks</summary>
-            <p><strong>C:</strong> Trumps are not number ranks and have no parity, so they never contribute to this task's condition.</p>
+            <p><strong>C:</strong> Trumps are not number ranks and have no parity, so they never contribute to this task's condition. In particular, if some trick contains all three trumps, then it only has one number rank in it, so it definitely fails this task.</p>
         </details>
     </div>
     <details class="notecard envelope remember-details" id="togetrick-altrik-tasks1">
@@ -326,17 +331,18 @@
     
     
     <div class="notecard objective">
-        <p>Some Altrik objectives care about "simultaneous task pairs". You need to figure out how to open Envelope AM in order to learn about them.</p>
-        
         <details class="notecard objective remember-details" id="togetrick-altrik-total3">
-            <summary><strong>Objective:</strong> Succeed on 3 Altrik tasks</summary>
+            <summary><strong>Objective:</strong> Succeed on 3 tasks</summary>
             <p>You have unlocked world <a href="#world-selvar">Selvar</a>!</p>
             <p>You may also now open <b>Task Envelope 1</b>!</p>
         </details>
-        <details class="notecard objective remember-details" id="togetrick-altrik-total6">
-            <summary><strong>Objective:</strong> Succeed on 6 Altrik tasks, including at least 1 task from Task Envelope 1</summary>
-            <p>Additionally, you have unlocked <b>Altrik Matchmaker</b>! It is a special game mode in Altrik. Open <b>Envelope AM</b> for the full rules.</p>
+        <details class="notecard objective remember-details" id="togetrick-altrik-total5">
+            <summary><strong>Objective:</strong> Succeed on 1 task from Task Envelope 1, or on 5 tasks total</summary>
+            <p>You may now open <b>Envelope AM</b>! This envelope contains the rules for <b>Altrik Matchmaker</b>, a special game mode in Altrik.</p>
         </details>
+        
+        <p>The following objectives are about "simultaneous task pairs". You need to complete the previous objective in order to learn about them.</p>
+        
         <details class="notecard objective remember-details" id="togetrick-altrik-taskpair2">
             <summary><strong>Objective:</strong> Have 2 simultaneous task pairs</summary>
             <p>You may now open <b>Task Envelope 2</b>!</p>
@@ -389,7 +395,7 @@
             <li>Calculate your loadout's total difficulty, by adding up all the difficulties of the tasks you claimed. If this number is less than your promised minimum, <strong>the deal is void and immediately fails</strong>.</li>
             <li>If your loadout's total difficulty meets the promised minimum, you may begin to play. As with usual regular worlds, you only mark the tasks as completed if you succeed on all claimed tasks.</li>
         </ol>
-        <p>As an example, the "P" group of tasks below all have threshold 2 and difficulty 1. By promising a minimum of 2, these tasks become claimable. Then, starting from the captain and going clockwise, you will have to claim tasks to that your loadout's total difficulty is at least the promised minimum, in this case 2. Because all claimable tasks have difficulty 1, that means at least 2 players must each claim a task.</p>
+        <p>As an example, the first group of tasks below (A&ndash;F) all have threshold 2 and difficulty 1. By promising a minimum of 2, these tasks become claimable. Then, starting from the captain and going clockwise, you will have to claim tasks to that your loadout's total difficulty is at least the promised minimum, in this case 2. Because all claimable tasks have difficulty 1, that means at least 2 players must each claim a task.</p>
         <p>As usual, you may not discuss once cards have been distributed. This means <strong>you may not discuss why you take or don't take a certain task</strong>. You are free to make plans before distributing cards though.</p>
         <p>Note that <strong>you may claim any claimable task, even if you have succeeded on it before</strong>. Perhaps your hand doesn't fit any of the remaining incomplete tasks. Doing this will still count its difficulty, so it can help you meet a threshold.</p>
     </details>
@@ -401,17 +407,17 @@
             <tr> <th scope="col"><abbr title="Threshold">Thr</abbr></th> <th scope="col"><abbr title="Difficulty">Diff</abbr></th> <th scope="col">ID</th> <th scope="col">Task</th> </tr>
             
             <tr> <th scope="row" rowspan=6 style="font-size: 125%;">2</th> <th scope="row" rowspan=6 style="font-size: 125%;">1</th>
-                 <th scope="row"><label class="render-after no-outline">Pa <input type="checkbox" class="remember-checkbox" id="togetrick-selvar-pa"></label></td>
+                 <th scope="row"><label class="render-after no-outline">A <input type="checkbox" class="remember-checkbox" id="togetrick-selvar-a"></label></td>
                 <td>You must win exactly two tricks.</td> </tr>
-            <tr> <th scope="row"><label class="render-after no-outline">Pb <input type="checkbox" class="remember-checkbox" id="togetrick-selvar-pb"></label></td>
+            <tr> <th scope="row"><label class="render-after no-outline">B <input type="checkbox" class="remember-checkbox" id="togetrick-selvar-b"></label></td>
                 <td>You must win the last trick.</td> </tr>
-            <tr> <th scope="row"><label class="render-after no-outline">Pc <input type="checkbox" class="remember-checkbox" id="togetrick-selvar-pc"></label></td>
+            <tr> <th scope="row"><label class="render-after no-outline">C <input type="checkbox" class="remember-checkbox" id="togetrick-selvar-c"></label></td>
                 <td>You must win the three cards of rank 7.</td> </tr>
-            <tr> <th scope="row"><label class="render-after no-outline">Pd <input type="checkbox" class="remember-checkbox" id="togetrick-selvar-pd"></label></td>
+            <tr> <th scope="row"><label class="render-after no-outline">D <input type="checkbox" class="remember-checkbox" id="togetrick-selvar-d"></label></td>
                 <td>You must win at least seven &clubs; clubs cards.</td> </tr>
-            <tr> <th scope="row"><label class="render-after no-outline">Pe <input type="checkbox" class="remember-checkbox" id="togetrick-selvar-pe"></label></td>
+            <tr> <th scope="row"><label class="render-after no-outline">E <input type="checkbox" class="remember-checkbox" id="togetrick-selvar-e"></label></td>
                 <td>You must win some trick using a card of rank 1.</td> </tr>
-            <tr> <th scope="row"><label class="render-after no-outline">Pf <input type="checkbox" class="remember-checkbox" id="togetrick-selvar-pf"></label></td>
+            <tr> <th scope="row"><label class="render-after no-outline">F <input type="checkbox" class="remember-checkbox" id="togetrick-selvar-f"></label></td>
                 <td>You must win some trick containing two cards of the same rank.</td> </tr>
         </table>
     </div>
@@ -422,33 +428,33 @@
             <tr> <th scope="col"><abbr title="Threshold">Thr</abbr></th> <th scope="col"><abbr title="Difficulty">Diff</abbr></th> <th scope="col">ID</th> <th scope="col">Task</th> </tr>
             
             <tr> <th scope="row" rowspan=4 style="font-size: 125%;">5</th> <th scope="row" rowspan=4 style="font-size: 125%;">2</th>
-                 <th scope="row"><label class="render-after no-outline">Qa <input type="checkbox" class="remember-checkbox" id="togetrick-selvar-qa"></label></td>
+                 <th scope="row"><label class="render-after no-outline">G <input type="checkbox" class="remember-checkbox" id="togetrick-selvar-g"></label></td>
                 <td>You must play exactly two cards from the pool this deal, and both of them must be trumps.</td> </tr>
-            <tr> <th scope="row"><label class="render-after no-outline">Qb <input type="checkbox" class="remember-checkbox" id="togetrick-selvar-qb"></label></td>
+            <tr> <th scope="row"><label class="render-after no-outline">H <input type="checkbox" class="remember-checkbox" id="togetrick-selvar-h"></label></td>
                 <td>You must play the 8&diamondsuit; (8 of Diamonds) as the third card of some trick.</td> </tr>
-            <tr> <th scope="row"><label class="render-after no-outline">Qc <input type="checkbox" class="remember-checkbox" id="togetrick-selvar-qc"></label></td>
+            <tr> <th scope="row"><label class="render-after no-outline">I <input type="checkbox" class="remember-checkbox" id="togetrick-selvar-i"></label></td>
                 <td>You must win a different number of cards in each of the four suits.</td> </tr>
-            <tr> <th scope="row"><label class="render-after no-outline">Qd <input type="checkbox" class="remember-checkbox" id="togetrick-selvar-qd"></label></td>
+            <tr> <th scope="row"><label class="render-after no-outline">J <input type="checkbox" class="remember-checkbox" id="togetrick-selvar-j"></label></td>
                 <td>At the end of the deal, you must have won the two cards with the same number rank as the leftover card in the pool. (The leftover card cannot be trump.)</td> </tr>
             
             <tr> <th scope="row" rowspan=4 style="font-size: 125%;">8</th> <th scope="row" rowspan=4 style="font-size: 125%;">3</th>
-                 <th scope="row"><label class="render-after no-outline">Ra <input type="checkbox" class="remember-checkbox" id="togetrick-selvar-ra"></label></td>
+                 <th scope="row"><label class="render-after no-outline">K <input type="checkbox" class="remember-checkbox" id="togetrick-selvar-k"></label></td>
                 <td>You must win exactly 3 tricks, all in a row.</td> </tr>
-            <tr> <th scope="row"><label class="render-after no-outline">Rb <input type="checkbox" class="remember-checkbox" id="togetrick-selvar-rb"></label></td>
+            <tr> <th scope="row"><label class="render-after no-outline">L <input type="checkbox" class="remember-checkbox" id="togetrick-selvar-l"></label></td>
                 <td>Every card you play from your hand must have a number rank that is lowest in its trick.</td> </tr>
-            <tr> <th scope="row"><label class="render-after no-outline">Rc <input type="checkbox" class="remember-checkbox" id="togetrick-selvar-rc"></label></td>
+            <tr> <th scope="row"><label class="render-after no-outline">M <input type="checkbox" class="remember-checkbox" id="togetrick-selvar-m"></label></td>
                 <td>You must win the same number of cards in each of the three basic suits, at least one of each.</td> </tr>
-            <tr> <th scope="row"><label class="render-after no-outline">Rd <input type="checkbox" class="remember-checkbox" id="togetrick-selvar-rd"></label></td>
+            <tr> <th scope="row"><label class="render-after no-outline">N <input type="checkbox" class="remember-checkbox" id="togetrick-selvar-n"></label></td>
                 <td>You may <em>not</em> play a card off-suit.</td> </tr>
         </table>
         
         <details><summary>Clarifications for certain tasks</summary>
-            <p><strong>Qa:</strong> <span class="boxedtext player">In 4p, the "exactly two cards" is automatic. You just need them to be trumps.</span></p>
-            <p><strong>Qc:</strong> For example, if you win three &clubs; clubs cards, you may not win exactly three &diamondsuit; diamonds cards, nor exactly three &hearts; hearts cards, nor all three &spadesuit; spades cards. One of the numbers may be zero.</p>
-            <p><strong>Qd:</strong> The leftover card is not determined until the end of the deal. At the end of the deal, check the leftover card, then check all cards you won from earlier in the deal; you must have the two necessary cards. Once you distribute cards, you may not discuss, including deciding as a group what the leftover card should be. You may plan before distributing cards if it helps, but the cards might not always agree.</p>
-            <p><strong>Rb:</strong> Only cards played from your hand matters for this task; cards played from the pool can be anything. Every card played from your hand must have a number rank (and so cannot be a trump), and its rank must be the lowest (or tied for lowest) among cards in its trick. It doesn't necessarily mean the card must lose the trick.</p>
-            <p><strong>Rc:</strong> For example, if you win five &clubs; clubs cards, you must win exactly five &diamondsuit; diamonds cards and exactly five &hearts; hearts cards. The number of &spadesuit; spades cards you win doesn't matter. You may not simply win no basic suit card at all, you must win at least one.</p>
-            <p><strong>Rd:</strong> Every card you play must either lead its trick or follow suit. This applies to all cards you play, including from your hand and from the pool.</p>
+            <p><strong>G:</strong> <span class="boxedtext player">In 4p, the "exactly two cards" is automatic. You just need them to be trumps.</span></p>
+            <p><strong>I:</strong> For example, if you win three &clubs; clubs cards, you may not win exactly three &diamondsuit; diamonds cards, nor exactly three &hearts; hearts cards, nor all three &spadesuit; spades cards. One of the numbers may be zero.</p>
+            <p><strong>J:</strong> The leftover card is not determined until the end of the deal. At the end of the deal, check the leftover card, then check all cards you won from earlier in the deal; you must have the two necessary cards. Once you distribute cards, you may not discuss, including deciding as a group what the leftover card should be. You may plan before distributing cards if it helps, but the cards might not always agree.</p>
+            <p><strong>L:</strong> Only cards played from your hand matters for this task; cards played from the pool can be anything. Every card played from your hand must have a number rank (and so cannot be a trump), and its rank must be the lowest (or tied for lowest) among cards in its trick. It doesn't necessarily mean the card must lose the trick.</p>
+            <p><strong>M:</strong> For example, if you win five &clubs; clubs cards, you must win exactly five &diamondsuit; diamonds cards and exactly five &hearts; hearts cards. The number of &spadesuit; spades cards you win doesn't matter. You may not simply win no basic suit card at all, you must win at least one.</p>
+            <p><strong>N:</strong> Every card you play must either lead its trick or follow suit. This applies to all cards you play, including from your hand and from the pool.</p>
         </details>
     </details>
     
@@ -456,7 +462,7 @@
     <div class="notecard objective">
         <p>Selvar's objectives are concerned with the total difficulty of Selvar tasks you have succeeded. This counts all tasks overall, not just tasks in a single deal.</p>
         <details class="notecard objective remember-details" id="togetrick-selvar-total4">
-            <summary><strong>Objective:</strong> Succeed on Selvar tasks with a total difficulty of 4</summary>
+            <summary><strong>Objective:</strong> Succeed on tasks with a total difficulty of 4</summary>
             <p>You have unlocked world <a href="#world-nunik">Nunik</a> and its moons!</p>
             <p>You may also now open <b>Task Envelope 1</b>!</p>
         </details>
@@ -491,7 +497,7 @@
         </ul>
     </div>
     
-    <details class="notecard accented remember-details" id="togetrick-nunik-gilder">
+    <details class="notecard accented remember-details" id="togetrick-nunik-spectacle">
         <summary><strong>Nunik Spectacle:</strong> Click to read the rules</summary>
         <p>A game in Nunik is a <b>spectacle</b> (written "<abbr>Spec.</abbr>" below) consisting of several deals. Your goal is to perform <b>stunts</b> at the right trick numbers. However, stunts are closely-guarded secrets; you have to explore Nunik's many <b>moons</b> to learn what stunts you may perform.</p>
         
