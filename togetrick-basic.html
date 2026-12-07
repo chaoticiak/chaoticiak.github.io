@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Togetrick: Basic Mode - chaoticiak.github.io</title>
+    <meta charset="utf-8">
+    <meta name="viewport" content="initial-scale=1,width=device-width">
+    <meta property="og:title" content="Togetrick: Basic Mode">
+    <meta property="og:description" content="Cooperative trick-taking game, designed by chaotic_iak / Ivan Koswara">
+    <link rel="icon" type="image/png" href="icon.png">
+    <link rel="stylesheet" type="text/css" href="style.css">
+    <link rel="stylesheet" type="text/css" href="subpage.css">
+    <style>
+        /* Special colors for boxes */
+        .objective { background-color: #ddf; border-color: #66c; } /* blue */
+        .envelope  { background-color: #fff; border-color: #999; } /* white */
+        .player    { background-color: #cfc; border-color: #6c6; } /* green */
+        .solo      { background-color: #efc; border-color: #ac6; } /* lime */
+        .design    { background-color: #ddd; border-color: #999; } /* gray */
+        
+        /* Task tables are often full width, but not too large */
+        table.task-table {
+            width: min(100%, 50em);
+            margin-left: auto;
+            margin-right: auto;
+        }
+    </style>
+    <script src="script.js"></script>
+</head>
+
+<body>
+<header>
+    <h1 id="title">Togetrick: Basic Mode</h1>
+    <nav id="menu"><ul>
+        <li><a href="index.html">chaoticiak.github.io</a></li>
+        <li class="focus-start"><a href="togetrick.html">Back to Togetrick</a></li>
+        <li><a href="works.html">Other works</a></li>
+    </ul></nav>
+</header>
+
+<div id="changelog">
+<p><b>v0.3, <time datetime="2026-12-07">07 December 2026</time>.</b> Massive overhaul of the new player experience, splitting the original content. This is "Basic Mode", a self-contained game with a simple "ladder" objective.</p>
+</div>
+
+
+
+<p>This page is for the <b>Basic Mode</b> of <b>Togetrick</b>, my cooperative trick-taking game.</p>
+
+<div class="notecard warning">
+    <p class="no-indent">This game is still a work in progress. I believe the mechanics are close to final, but the task table is not yet set in stone.</p>
+</div>
+
+
+
+<section class="notecard callout"><h2 id="toc">Table of contents</h2>
+    <details><summary>Click to show the table of contents</summary><ul>
+        <li><a href="#overview">Overview</a></li>
+        <li><a href="#components">Components</a></li>
+        <li><a href="#playing-deal">Playing a deal</a><ul>
+            <li><a href="#select-tasks">Select tasks</a></li>
+            <li><a href="#prepare-deal">Prepare deal</a></li>
+            <li><a href="#seed-pool">Seed the pool</a></li>
+            <li><a href="#play-trick">Play tricks</a></li>
+            <li><a href="#about-pool">About the pool</a></li>
+            <li><a href="#check-victory">Check for victory</a></li>
+        </ul></li>
+        <li><a href="#solo-mode">Solo mode</a></li>
+        <li><a href="#variants">Variants</a><ul>
+            <li><a href="#random-tasks">Random tasks</a></li>
+            <li><a href="#adventure-mode">Adventure Mode</a></li>
+            <li><a href="#3p-solo-mode">"3p" solo mode</a></li>
+        </ul></li>
+    </ul></details>
+</section>
+
+
+
+<section><h2 id="overview">Overview</h2>
+    <p>Togetrick is a trick-taking game. Each player will play a card from their hand, following suit if able, to form a "trick". Based on the cards played, one player wins a trick and starts the next trick.</p>
+    <p>However, Togetrick is also a cooperative game. All players win or lose together. There are several tasks that the group must complete; the tasks care about the right person winning the right trick at the right time.</p>
+    <p>Togetrick features a novel mechanism called the "pool": a shared public hand that everyone can play from. In each trick, exactly one player must play from the pool. Furthermore, the pool is seeded by the players: before play begins, each player puts some cards from their hand into the pool. By making clever use of the pool, you will be able to complete tricky combinations of tasks.</p>
+    <p>Togetrick can be played with 3 players (3p) and with 4 players (4p). Some rules are different depending on the player count; they are highlighted in <span class="boxedtext player">green boxes</span>. Togetrick also has a <a href="#solo-mode">solo mode</a>.</p>
+</section>
+
+
+
+<section><h2 id="components">Components</h2>
+    <ul>
+        <li>A <b>deck</b> of 33 cards; see below</li>
+        <li><span class="boxedtext player">(3p) 9 / (4p) 8</span> <b>pool tokens</b> (small objects, such as coins or dice)</li>
+        <li>A <b>captain figure</b> (something with table presence, such as an action figure or the deckbox)</li>
+    </ul>
+
+    <section><h4>The deck</h4>
+        <p>The 33-card deck is obtained from a standard 52-card deck. Keep the following cards:</p>
+        <ul>
+            <li>In &clubs; clubs, &diamondsuit; diamonds, and &hearts; hearts: Aces and 2&ndash;10</li>
+            <li>In &spadesuit; spades: Jack, Queen, King</li>
+        </ul>
+        <p>The <b>basic</b> suits are &clubs; clubs, &diamondsuit; diamonds, and &hearts; hearts. Each basic suit has 10 cards, ranked 1 (lowest) to 10 (highest). (In Togetrick, always treat Aces as rank 1. They are the lowest rank.)</p>
+        <p>The <b>trump</b> suit is &spadesuit; spades. It has 3 cards, ranked Jack (lowest), Queen, King (highest).</p>
+        <p>A "number rank" means a rank in one of the basic suits. The trump ranks are not number ranks.</p>
+    </section>
+</section>
+
+
+
+<section><h2 id="playing-deal">Playing a deal</h2>
+    <p>In the Basic Mode, a game is called a <b>deal</b>. You will select tasks to accomplish, and you must play one game of trick-taking to complete all the chosen tasks. A deal consists of 5 steps:</p>
+    <ol>
+        <li><a href="#select-tasks">Select tasks</a></li>
+        <li><a href="#prepare-deal">Prepare deal</a></li>
+        <li><a href="#seed-pool">Seed the pool</a></li>
+        <li><a href="#play-trick">Play tricks</a> (requires learning <a href="#about-pool">about the pool</a> as well)</li>
+        <li><a href="#check-victory">Check for victory</a></li>
+    </ol>
+    
+    
+    <section><h3 id="select-tasks">Select tasks</h3>
+        <p>In the Basic Mode, you will choose a <b>difficulty level</b> between 1 and 5; this is the number of tasks you will complete at once. Refer to the task table below, and look at tasks numbered 1 up until your chosen number. You must complete all of these tasks simultaneously. (Some terminology on the task tables will only become clear after you read the rest of the rules.)</p>
+        <p>For your first game, I recommend a difficulty level between 1 and 3, depending on how familiar you are with cooperative trick-taking games such as <cite>The Crew</cite> series. Feel free to adjust your difficulty level afterward.</p>
+        
+        <table class="task-table">
+            <colgroup> <col style="width: 2em;"> <col style="width: auto;"> </colgroup>
+            <tr> <th scope="row">1</th> <td>Every player must win at least 1 trick.</td> </tr>
+            <tr> <th scope="row">2</th> <td>The unplayed card in the pool must be 7&diamondsuit; (7 of Diamonds).</td> </tr>
+            <tr> <th scope="row">3</th> <td>Every card with rank 8 must be played and must win its trick.</td> </tr>
+            <tr> <th scope="row">4</th> <td>Some player must win all 3 trumps.</td> </tr>
+            <tr> <th scope="row">5</th> <td>No trick may be won by the player who led it.</td> </tr>
+        </table>
+    </section>
+    
+    
+    <section><h3 id="prepare-deal">Prepare the deal</h3>
+        <ol>
+            <li>Choose one player to be the <b>lead player</b> for the first trick. They take the captain figure.</li>
+            <li>Each player takes <span class="boxedtext player">(3p) 3 pool tokens / (4p) 2 pool tokens</span>.</li>
+            <li>Shuffle all 33 cards.</li>
+            <li>Prepare an area of the table to become the <b>pool</b>. Put <span class="boxedtext player">(3p) 3 cards / (4p) 1 card</span> face-up into the pool.</li>
+            <li>Distribute the remaining cards to the players, so each player gets <span class="boxedtext player">(3p) 10 cards / (4p) 8 cards</span> to form their <b>hand</b>.</li>
+        </ol>
+        
+        <p>Your hand is private information. You may look at it, but do not show it to any other player, or talk about anything in your hand.</p>
+    </section>
+    
+    
+    <section><h3 id="seed-pool">Seed the pool</h3>
+        <ol>
+            <li>Each player simultaneously chooses 2 cards from their hand.</li>
+            <li>Reveal all the chosen cards face-up, then put them into the pool.</li>
+            <li>You may organize the pool however you see fit, such as by suit.</li>
+        </ol>
+        <p>There should now be 9 cards in the pool, and each player should have <span class="boxedtext player">(3p) 8 cards / (4p) 6 cards</span> left in their hand.</p>
+    </section>
+    
+    
+    <section><h3 id="play-trick">Play tricks</h3>
+        <p>Each deal consists of 8 tricks. For each trick:</p>
+        <ol>
+            <li>The <b>lead player</b>, holding the lead player marker, plays one card from their hand face-up.</li>
+            <li>In clockwise order, each other player plays one card from their hand face-up, <b>following suit</b> if able.</li>
+            <li>Determine the <b>winner</b> of the trick. The winner becomes the lead player for the next trick.</li>
+        </ol>
+        <p>However, the <b>pool</b> modifies this basic structure. In each trick, <strong>exactly one player must play from the pool</strong>. In 4p, one player will play from the pool <strong>instead</strong> of from their hand. In 3p, one player will play from the pool <strong>in addition to</strong> from their hand. Read <a href="#about-pool">about the pool</a> further below.</p>
+        <p>In addition, if you are not familiar with trick-taking rules, first read about following suit and determining the winner of a trick below.</p>
+        
+        <section><h4>Following suit</h4>
+            <p>If you're not leading the trick (i.e. playing the first card of the trick), you must <b>follow suit</b> if able. From your hand (or the pool, if you're playing from there), if there is any card of the same suit as the lead card, you must play one of them. However, if there is none, you may play any card.</p>
+            <div class="notecard callout">
+                <p>The above is the <em>only</em> requirement in playing cards. Many traditional trick-taking games have additional rules; none of them apply here. For instance, you don't have to play a high card that beats everything. If you can't follow suit, you don't have to play a trump even if you have one. You don't have to "break trumps", you may lead with a trump (though then all players must follow suit by playing trumps if possible).</p>
+            </div>
+        </section>
+        
+        <section><h4>Determining winner</h4>
+            <p>Each trick will contain 4 cards. (In 3p, this is because one player plays 2 cards.) The winning card is determined as follows:</p>
+            <ol>
+                <li>If the trick contains any trump (&spadesuit; spades), the highest trump card wins the trick.</li>
+                <li>Otherwise, among the cards of the lead suit (including the lead card), the highest card wins the trick. Remember that Ace is rank 1 and thus is the lowest rank.</li>
+            </ol>
+            <p>The player who played the winning card is the winner of the trick. They gather the cards face-up in front of them, and they become the lead player for the next trick.</p>
+            <p>In the Basic Mode, the captain figure is irrelevant after the first trick. You may use it as a <b>lead player figure</b>, marking who is the lead player for the current trick. In this case, the winner of a trick also takes the figure.</p>
+            
+            <hr>
+            <p>Tricks that are won do <em>not</em> go into your hand. Make sure not to confuse your hand or the card you're playing this trick, from your previously-won tricks.</p>
+            <p>Some players prefer to play with won tricks turned face-down. You may do so if you prefer, though I recommend keeping cards relevant for tasks face-up.</p>
+        </section>
+    </section>
+    
+    
+    <section><h3 id="about-pool">About the pool</h3>
+        <p>The pool is a communal public hand that all players have access to. As explained above, in each trick, <strong>exactly one player must play from the pool</strong>.</p>
+        <p>The decision on who plays from the pool is determined in turn order: when it's your turn to play a card, you may spend one of your <b>pool tokens</b> to play from the pool. You have a limited supply of pool tokens; if you don't have any remaining, you may no longer play from the pool.</p>
+        <p>The details of how to play from the pool differ depending on the player count:</p>
+        
+        <section class="notecard player"><h4>4-player game</h4>
+            <p>In 4p, you play from the pool <strong>instead of</strong> from your hand. If you choose to play from the pool, you will not play any card from your hand this trick.</p>
+            <p><strong>Note:</strong> When you're following suit, you only look at where you're playing: your hand or the pool. You decide whether you play from the pool <em>before</em> checking whether you can follow suit. For example, even if you can follow suit from your hand, you may decide to play from the pool anyway. And if you cannot follow suit from the pool, you may then play any card from the pool.</p>
+        </section>
+        
+        <section class="notecard player"><h4>3-player game</h4>
+            <p>In 3p, you play from the pool <strong>in addition to</strong> from your hand. If you choose to play from the pool, first play a card from the pool, then play a card from your hand. Thus you play two cards this trick.</p>
+            <p><strong>Note:</strong> If you play from the pool, you must play from the pool <strong>before</strong> you play from your hand. This order is important. For example, if you are the lead player and you want to play from the pool, the pool card will be the lead card. Then your hand card must follow suit if able.</p>
+        </section>
+        
+        <p>To repeat, in each trick, <strong>exactly one player must play from the pool</strong>. Therefore:</p>
+        <ol>
+            <li>If someone has already played from the pool this trick, then you may not play from the pool.</li>
+            <li>If nobody has played from the pool this trick yet, and all players after you have no pool tokens (probably because you are the last player and there is no "player after you"), then you must play from the pool.</li>
+        </ol>
+        <p>Item #2 above is very easy to forget. If you catch it before starting the next trick, simply undo and try again. If you forget, and this causes some players to have the wrong number of cards and/or pool tokens, you must call the deal void and retry the deal.</p>
+    </section>
+    
+    <section><h3 id="check-victory">Check for victory</h3>
+        <p>The deal ends after 8 tricks have been played. The pool has one card remaining, unplayed. Everyone is out of cards in their hand and also out of pool tokens. (In 3p, one player has one pool token remaining.) Now check if all the chosen tasks have been completed.</p>
+        <p>If any of the tasks is not complete, you lose. Try again! Feel free to adjust the difficulty level if you prefer.</p>
+        <p>If all of them are complete, you win! Can you beat a higher difficulty level?</p>
+        <p>You can explore <a href="#variants">the variants section</a> below. If you want more, you'll want to look at the <a href="#adventure-mode">Adventure Mode</a> specifically.</p>
+    </section>
+    
+</section>
+
+
+
+<section><h2 id="solo-mode">Solo mode</h2>
+    <p>In the solo mode, all cards are open, but it is difficult to play the right card at the right time. Thus instead of a game of limited communication, it now becomes a puzzle of ordering and planning. Note that the solo mode is generally more difficult than the standard game.</p>
+    <p>The solo mode follows the 4p version with some changes. Instead of 4 players, you have 4 <b>bots</b>, each bot with its own hand. There are two rule changes:</p>
+    <ul>
+        <li><strong>While preparing deal:</strong> After dealing each hand, flip each hand face-up, but <strong>do not change the order of the cards</strong>. The order of cards in the hand must be clear, from first to last. It is recommended to splay each hand so you can see all the cards.</li>
+        <li><strong>While playing tricks:</strong> Each hand is a "queue". If a bot plays a card from its hand, it must play <strong>the first legal card</strong> in its hand. If it needs to follow suit, it will play the first card of that suit. Otherwise (when leading or when unable to follow suit), it will simply play the first card in its hand.</li>
+    </ul>
+    <p><strong>You control all other decisions.</strong> These include:</p>
+    <ul>
+        <li>Which bot will take the lead player marker at the beginning of the deal</li>
+        <li>Which cards are seeded from each bot<ul>
+            <li>You may choose any two cards from each hand. The rule about first legal card only applies when playing a card, not while seeding.</li>
+        </ul></li>
+        <li>Whether a bot uses a pool token, and if so, which card is played from the pool<ul>
+            <li>You may choose any card from the pool. The rule about first legal card only applies when playing from a bot's hand, not from the pool.</li>
+        </ul></li>
+    </ul>
+</section>
+
+
+
+<section><h2 id="variants">Variants</h2>
+    <p>Want to spice up the game? Try these variants.</p>
+    
+    
+    <section><h3 id="random-tasks">Random tasks</h3>
+        <p>Write each task of the task table on a separate card, then shuffle them. When you choose a difficulty level, you reveal that many tasks. Play with the revealed tasks. This will lead to different combinations of tasks.</p>
+        <p>Due to the interactions of tasks, some combinations may be easier or harder than others.</p>
+    </section>
+    
+    
+    <section><h3 id="adventure-mode">Adventure Mode</h3>
+        <p>The Adventure Mode features many <b>zones</b>. Each zone focuses on a specific way to play. Each zone is an independent mini-campaign, with progression to unlock additional tasks and challenges. (One of the zones, Basicon, is an extension of the Basic Mode.)</p>
+        <p>Adventure Mode can be accessed on its own <a href="togetrick-adventure.html">Adventure Mode page</a>. I recommend that you can beat difficulty level 3 consistently before going to Adventure Mode.</p>
+    </section>
+    
+    
+    <section><h3 id="3p-solo-mode">"3p" solo mode</h3>
+        <p>The <a href="#solo-mode">solo mode</a> normally follows the 4p version, but it is possible to follow the 3p version instead. Simply have 3 bots instead of 4, and follow the 3p rules (e.g. playing from the pool in addition to from the hand). The 3p solo mode is more difficult than the 4p solo mode.</p>
+    </section>
+    
+    
+</section>
+
+
+
+</body>
+
+</html>

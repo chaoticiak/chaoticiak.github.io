@@ -35,381 +35,91 @@
 </header>
 
 <div id="changelog">
+<p><b>v0.3, <time datetime="2026-12-07">07 December 2026</time>.</b> Massive overhaul of the new player experience, splitting the original content. "Basic Mode" is a self-contained game with a simple "ladder" objective. "Adventure Mode" is the old campaign, though it's now split into completely independent zones.</p>
+<details><summary>Previous versions</summary>
 <p><b>v0.2g1, <time datetime="2026-12-03">03 December 2026</time>.</b> Minor update, moved the "about the campaign" section from the campaign page to here.</p>
 <p><b>v0.2g, <time datetime="2026-12-02">02 December 2026</time>.</b> Startia revision requires me to also revise the "starting the campaign" section.</p>
 <p><b>v0.2b, <time datetime="2026-11-24">24 November 2026</time>.</b> Just some formatting/styling changes.</p>
 <p><b>v0.2, <time datetime="2026-10-05">05 October 2026</time>.</b> Settled in on the main ruleset, now primarily designing the campaign. Lots of ideas, but very few actually penned down, and they might not even stay.</p>
 <p><b>v0.1d, <time datetime="2026-09-25">25 September 2026</time>.</b> Extensive redesign of the game.</p>
+</details>
 </div>
 
 
 
-<div class="notecard accented flex-area" style="align-items: center;">
-    <div class="flex-right" style="margin: 0.5em; font-size: 150%; width: auto;">
-        <p style="text-indent: 0; margin: 0;"><a href="togetrick-campaign.html">[Campaign&nbsp;page]</a></p>
-    </div>
-    <div class="flex-main" style="margin: 0.5em;">
-        <p style="text-indent: 0; margin: 0;">Togetrick is campaign-based. The worlds of the campaign can be found following this link.</p>
-    </div>
-</div>
-
-<p><b>Togetrick</b>, designed by me (chaotic_iak / Ivan Koswara), is a campaign-based cooperative trick-taking game for 3&ndash;4 players, with a solo variant. It is designed to be playable using a standard deck of cards plus some common components.</p>
-
-<div class="notecard warning">
-    <p>This game is still a work in progress. Nothing is set in stone.</p>
-</div>
+<p><b>Togetrick</b> is a cooperative trick-taking game, designed by me: chaotic_iak / Ivan Koswara. It is for 3&ndash;4 players, with a solo mode included. It is playable using a standard deck of cards and a few other common components. Its distinctive mechanism is the "pool", a shared public hand that everyone can play from. It is designed to be flexible, with many different possible objectives to pursue.</p>
+<p>It has two modes of play:</p>
+<ul>
+    <li><a href="togetrick-basic.html">Basic Mode</a> is a lightweight self-contained version of the game.</li>
+    <li><a href="togetrick-adventure.html">Adventure Mode</a> expands the objectives dramatically, presenting multiple zones focusing in distinct ways to play. It requires familiarity with the basic rules from the Basic Mode.</li>
+</ul>
+<p>The rest of this page is for additional content that is not necessary for learning the game: credits and design notes.</p>
 
 
 
 <section class="notecard callout"><h2 id="toc">Table of contents</h2>
     <details><summary>Click to show the table of contents</summary><ul>
-        <li><a href="#overview">Overview</a><ul>
-            <li><a href="#navigating-this-page">Navigating this page</a></li>
-        </ul></li>
-        <li><a href="#starting-campaign">Starting your campaign</a></li>
-        <li><a href="#components">Components</a></li>
-        <li><a href="#playing-deal">Playing a deal</a><ul>
-            <li><a href="#preparing-deal">Preparing the deal</a></li>
-            <li><a href="#seeding-pool">Seeding the pool</a></li>
-            <li><a href="#playing-trick">Playing out a trick</a></li>
-            <li><a href="#about-pool">About the pool</a></li>
-            <li><a href="#misc-rules">Miscellaneous rules</a></li>
-        </ul></li>
-        <li><a href="#solo-variant">Solo variant</a></li>
-        <li><a href="#about-campaign">About the campaign</a><ul>
-            <li><a href="#regular-world">Regular world</a></li>
-            <li><a href="#record-campaign">Recording the campaign</a></li>
-            <li><a href="#player-count">Player count</a></li>
-        </ul></li>
+        <li><a href="#credits">Credits</a></li>
         <li><a href="#design-thoughts">Design thoughts</a></li>
     </ul></details>
 </section>
 
 
 
-<section><h2 id="overview">Overview</h2>
-    <p>Togetrick is a trick-taking game. It is a class of games often found in traditional card games: each player plays one card from their hand, following suit if possible, and the player who played the highest card "wins" the trick. However, unlike traditional games such as contract bridge and Hearts, Togetrick is a cooperative game. You win or lose together as a group, and you need to help each other if you want to succeed.</p>
-    <p>Togetrick is presented as a campaign, divided into numerous worlds. Worlds have tasks and objectives that you can complete by playing rounds of trick-taking gameplay. Completing objectives in worlds gives rewards, including access to other worlds.</p>
-    <p>The main mechanism in Togetrick, which distinguishes it from other trick-taking games, is the "pool": an additional communal hand which all players may play from, following certain rules. Thus, you don't always play from your hand; you will sometimes play from the pool as well.</p>
-    <p>Togetrick is also designed to be played with components that are easy to come by: a standard deck of cards, plus several tokens of any kind. Together with the campaign page (and a way to record your progress), you have everything you need to play.</p>
-    <p>The idea of "campaign-based cooperative trick-taking game" was originally inspired by <cite>The Crew</cite> series, with some influence from <cite>The Lords of the Rings: Trick-Taking Game</cite> series. However, Togetrick has since diverged from <cite>The Crew</cite> enough that it is essentially its own game.</p>
-    
-    <section><h3 id="navigating-this-page">Navigating this page</h3>
-        <p>Togetrick has two modes: one for 3 players ("3p"), and one for 4 players ("4p"). Although the rules for 3p and 4p share many similarities, there are significant differences between them, such as how to make use of the pool. <span class="boxedtext player">Green boxes</span> indicate rules that apply only for a specific number of players.</p>
-        <p>Togetrick also has a solo variant. <span class="boxedtext solo">Lime boxes</span> indicate rules that apply only for the solo variant.</p>
-        <p><span class="boxedtext accented">Brown boxes</span> indicate important rules. <span class="boxedtext objective">Blue boxes</span> indicate rules that are less important, such as rare edge cases.</p>
-        <p>I am a big fan of describing my thoughts about design. <span class="boxedtext design">Gray boxes</span> indicate design thoughts. They are not required to understand the rules of the game.</p>
-    </section>
-</section>
-
-
-
-<section><h2 id="starting-campaign">Starting your campaign</h2>
-    <div class="notecard accented">
-        <p>If you're new to Togetrick, start by reading this section.</p>
-    </div>
-    
-    <p>Togetrick is a cooperative game. That means, <strong>you win or lose together</strong>. Remember that! You want to work with your fellow players to accomplish various objectives.</p>
-    <p>Togetrick is presented as a campaign, divided into numerous worlds. Worlds have tasks that you can complete by playing rounds of trick-taking gameplay, called <b>deals</b>.</p>
-    <p>At the beginning, you only have access to the world <a href="togetrick-campaign.html#world-startia">Startia</a>. Open that link on a separate tab, but keep reading here.</p>
-    <p>Startia is a "regular world", which means it comprises of several tasks &mdash; in this case, 3 tasks. You will attempt them one by one. Start with task A. Read the text for task A in the above link; this is your objective. You will play a deal and try to succeed on this task.</p>
-    <hr>
-    <p>First, collect the <a href="#components">components</a>, if you haven't already. You need a standard deck of playing cards, but leaving some cards out. You also need a number of small objects, as well as a figure to serve as the captain figure.</p>
-    <div class="boxedtext solo"><p>If you're playing solo, now you need to open the page about <a href="#solo-variant">the solo variant</a>. All the following steps have some modifications to them.</p></div>
-    <p>Once you have the components, you need to <a href="#preparing-deal">prepare the deal</a>. Follow the instructions according to your player count. You will select a captain, distribute cards to each player, and leave some cards face-up on the table to be the <b>pool</b>.</p>
-    <p>You will then need to <a href="#seeding-pool">seed the pool</a>. This means to put two cards from your hand into the pool, so that the pool grows in size. Each player will do this at the same time.</p>
-    <div class="notecard accented">
-        <p>Learning how to seed the pool is crucial to succeed in Togetrick. However, this first task A has been designed to be playable with virtually any pool. For now, you may choose any two cards you like from your hand. You will understand how the pool works after you play your first deal.</p>
-    </div>
-    <p>Once the pool has been seeded, you will <a href="#playing-trick">play out 8 tricks</a>. In each trick, each player plays a card, and someone "wins" the trick; the winner will lead (i.e. play the first card) of the next trick. The core mechanism in Togetrick is, <strong>exactly one player will play from the pool</strong> by using one of their pool tokens. Whether this player plays from the pool <em>instead</em> of their hand or <em>in addition</em> to their hand, depends on the player count. Follow the instructions to play a trick according to your player count.</p>
-    <p>Remember, Togetrick is a cooperative game, and you win or lose the whole game together. Although only one player "wins" each trick, it should not be confused with winning the game.</p>
-    
-    <hr>
-    <p>You will play a total of 8 tricks. At the end of the deal, everyone should be out of cards, and the pool should have one card remaining. The deal is over. Did you succeed on the task?</p>
-    <p>If you failed, that's okay. You've learned a lot by playing your first deal. Simply try again, this time with a much better idea of how the game will work.</p>
-    
-    <details class="notecard accented"><summary>Open once you succeed on task A</summary>
-        <p>Congratulations! You now understand how to play Togetrick better.</p>
-        <p>For the next one, do the same steps, but your goal now is to succeed on task B. (You may ignore task A, it no longer applies.) Again, check the page on Startia for the task text. This task requires you to think carefully on what you should seed into the pool.</p>
-        <p>If you succeed on task B, you can move on to task C. You will need to pay attention to its progress during the deal.</p>
-        <p>If at any point you fail a task, don't worry. Just retry the task. There is no penalty, you don't have to start over from task A again.</p>
-        <hr>
-        <p>Once you succeed on all 3 tasks, check the page on Startia. There is an <b>objective</b> (presented in a <span class="boxedtext objective">blue box</span>) that says, "Succeed on all 3 tasks". Well, you did exactly that!</p>
-        <p>Since you have met the objective, you may open the message box. Read and follow its instructions, which will lead you to the rest of the campaign. Good luck!</p>
-    </details>
-</section>
-
-
-
-<section><h2 id="components">Components</h2>
-    <p>The following components are used in all Togetrick games. Some paths require additional components.</p>
+<section><h2 id="credits">Credits</h2>
     <ul>
-        <li>A <b>deck</b> of 33 cards; see below</li>
-        <li><span class="boxedtext player">(3p) 9 / (4p) 8</span> <b>pool tokens</b> (small objects, such as coins or dice)</li>
-        <li>A <b>captain figure</b> (something with table presence, such as an action figure or the deckbox)</li>
+        <li>Hempuli, pinchazumos, qp from the "I wanna boardgame" community, for helping playtesting and providing feedback. They were concerned with having to begin a campaign to play, and they also identified my introductory game was way too easy. This led to the development of a separate Basic Mode.</li>
+        <li>Members of the NUS Board Game club, for helping playtesting. The very first version, with individual reserve cards that could be exchanged with others, was quickly seen to be difficult to explain. This led to the development of the pool. It was also useful to see if the game vibed with them.</li>
+        <li>Thomas Sing for designing <cite>The Crew</cite> series, the direct inspiration that led to this game.</li>
+        <li>Tom Scutt for designing the Solo Running variant for <cite>The Crew</cite>, the direct inspiration for the solo mode.</li>
     </ul>
-
-    <section><h4>The deck</h4>
-        <p>The 33-card deck is obtained from a standard 52-card deck. Keep the following cards:</p>
-        <ul>
-            <li>In &clubs; clubs, &diamondsuit; diamonds, and &hearts; hearts: Aces and 2&ndash;10</li>
-            <li>In &spadesuit; spades: Jack, Queen, King</li>
-        </ul>
-        <p>The <b>basic</b> suits are &clubs; clubs, &diamondsuit; diamonds, and &hearts; hearts. Each basic suit has 10 cards, ranked 1 (lowest) to 10 (highest). (In Togetrick, always treat Aces as rank 1. They are the lowest rank.)</p>
-        <p>The <b>trump</b> suit is &spadesuit; spades. It has 3 cards, ranked Jack (lowest), Queen, King (highest).</p>
-        <p>A "number rank" means a rank in one of the basic suits. The trump ranks are not number ranks.</p>
-        <div class="notecard objective">
-            <p>The remaining cards are not part of the deck. However, keep them handy, because some worlds in the campaign might make use of them.</p>
-        </div>
-    </section>
-</section>
-
-
-
-<section><h2 id="playing-deal">Playing a deal</h2>
-    <p>Objectives will require you to play one or more deals. Each deal follows this basic structure unless otherwise instructed. Each deal consists of three phases: <a href="#preparing-deal">preparing the deal</a>, then <a href="#seeding-pool">seeding the pool</a>, and finally <a href="#playing-trick">playing out tricks</a>.</p>
-    
-    <section><h3 id="preparing-deal">Preparing the deal</h3>
-        <ol>
-            <li>Choose one player to be the <b>captain</b>. They take the captain figure.</li>
-            <li>Each player takes <span class="boxedtext player">(3p) 3 pool tokens / (4p) 2 pool tokens</span>.</li>
-            <li>Shuffle all 33 cards.</li>
-            <li>Prepare an area of the table to become the <b>pool</b>. Put <span class="boxedtext player">(3p) 3 cards / (4p) 1 card</span> face-up into the pool.</li>
-            <li>Distribute the remaining cards to the players, so each player gets <span class="boxedtext player">(3p) 10 cards / (4p) 8 cards</span> to form their <b>hand</b>.</li>
-            <li>You might have some instructions to do "after distributing cards". Do them now. (In particular, this happens after you look at your hand, but before you seed the pool below.)</li>
-        </ol>
-        
-        <p>Your hand is private information. You may look at it, but do not show it to any other player or talk about anything in your hand.</p>
-    </section>
-    
-    
-    <section><h3 id="seeding-pool">Seeding the pool</h3>
-        <p>Before play properly begins, you need to make a major decision: to seed the pool.</p>
-        <ol>
-            <li>Each player simultaneously chooses 2 cards from their hand and puts them face-down on the table.</li>
-            <li>Once everyone is ready, each player reveals their chosen cards face-up, then places them into the pool.</li>
-            <li>Organize the pool by suit.</li>
-        </ol>
-        <p>There are 9 cards in the pool, and each player has <span class="boxedtext player">(3p) 8 cards / (4p) 6 cards</span> left in their hand.</p>
-        
-        <div class="notecard objective">
-            <p>Seeding the pool serves multiple purposes. Most obviously, it lets you adjust your hand. It is also possible to use it to communicate certain key facts to other players, although doing this is far more difficult and requires practice and experience.</p>
-            <p>You may look at who seeds what cards. You may also ask for a reminder of who seeded a particular card in the pool.</p>
-        </div>
-    </section>
-    
-    
-    <section><h3 id="playing-trick">Playing out a trick</h3>
-        <p>Each deal consists of 8 tricks. In each trick, the lead player will play a card, then in clockwise order, each other player will play a card. In the 1st trick of a deal, the lead player is the captain. Afterward, the lead player is the player who won the previous trick.</p>
-        <p>To play a card, place it face-up in front of you. Typically you will play from your hand; however, in each trick, exactly one player will play from the pool. The main difference between 3p and 4p is whether you play from the pool <em>in addition to</em> or <em>instead of</em> your hand. Read <a href="#about-pool">about the pool</a> for more information about how to play from the pool.</p>
-        <p>Regardless of player count, you are playing a card from somewhere: your hand or the pool. This is called your "set". Except for the lead card (i.e. the first card played in the trick), when you play a card from a set, you must <b>follow suit</b> if able. If the set contains any card matching the suit of the lead card, you must play one of them. If not, you may play any card from the set.</p>
-        <p>Once all players have had a turn, the trick is over. Regardless of player count, there will be 4 cards in the trick. The winning card is determined as follows:</p>
-        <ol>
-            <li>If the trick contains any trump (&spadesuit; spades), the highest trump card wins the trick.</li>
-            <li>Otherwise, among the cards of the lead suit, the highest card wins the trick. (Note that Aces are always rank 1 and thus are the lowest rank.)</li>
-        </ol>
-        <p>The player who played the winning card gathers the played cards face-up in front of themself. They become the lead player for the next trick.</p>
-        <p>A deal ends after 8 tricks. All players are out of cards, and the pool has one card remaining. The campaign will tell you what to do with the result of the deal.</p>
-        
-        <div class="notecard objective">
-            <p>When playing a card, the only requirement is that you must follow suit if able. There are no other requirements. In some traditional trick-taking games, you might find rules such as, you can only lead trumps if someone has played it before ("breaking trumps"), or that you must play a higher card if possible, etc. Those rules do not apply in Togetrick.</p>
-            <p>In traditional trick-taking games, once a trick is won, its cards are turned face-down and nobody may inspect them any more. I personally don't like the memory aspect, so the default rules is that won tricks are left face-up. However, you may choose to turn won tricks face-down for an additional challenge.</p>
-            <p>You may end a deal early if you can be sure that nothing will change from the rest of the deal. For example, perhaps the only thing that matters from this deal is whether you succeed on a certain task or not, and you can guarantee you will never fail this task any more; then you may end the deal early. However, figuring out "nothing will change" might be tricky; if you're unsure, just play out the deal.</p>
-        </div>
-    </section>
-    
-    
-    <section><h3 id="about-pool">About the pool</h3>
-        <p>The pool is an additional communal hand. After seeding the pool, the pool should have 9 cards. All players have access to the pool, but playing from the pool requires pool tokens and is governed by some special rules. Read these rules carefully.</p>
-        
-        <section class="notecard player"><h4>3-player game</h4>
-            <p>In 3p, you play from the pool <strong>in addition to</strong> from your hand.</p>
-            <p>Before you play a card from your hand, you may first play a card from the pool. (Thus you play two cards this trick.) Put one of your pool tokens on top of the card from the pool. If you have no pool token remaining, you cannot play from the pool.</p>
-            <p><strong>Note:</strong> You may only play from the pool <em>before</em> you play from your hand. If you are the lead player and you play from the pool, the lead card must be the one played from the pool; it cannot be the one played from your hand.</p>
-        </section>
-        
-        <section class="notecard player"><h4>4-player game</h4>
-            <p>In 4p, you play from the pool <strong>instead of</strong> from your hand.</p>
-            <p>When it's your turn to play a card, instead of playing from your hand, you may play a card from the pool. Put one of your pool tokens on top of the card. If you have no pool token remaining, you cannot play from the pool.</p>
-            <p><strong>Note:</strong> Even though you must follow suit if able, you first choose your set, i.e. where you're playing from, before you determine if you can follow suit. For example, even if you can follow suit from your hand and not from the pool, you may choose to play from the pool. (Then since you cannot follow suit from the pool, you may play any card from the pool.)</p>
-        </section>
-        
-        <p>Regardless of player count, there is one rule that governs playing from the pool:</p>
-        <p style="text-align: center;"><strong>in each trick, exactly one player must play from the pool.</strong></p>
-        <p>This implies the following:</p>
-        <ul>
-            <li>If someone has already played from the pool this trick, then you may not play from the pool.</li>
-            <li>If nobody has played from the pool this trick yet, and you are the last player with any pool token remaining (usually because you are the last player of the trick), then you must play from the pool.</li>
-        </ul>
-        
-        <div class="notecard objective">
-            <p>If you follow the above two implications (in particular the second one), you should never get into a position where it's impossible to follow the rule. If you don't play from the pool when you should have, you should undo your turn and retry it. (The other players should help catch onto this.)</p>
-            <p>It is possible that the entire group is inattentive, so that you botched up the rule and nobody else caught onto it. A mistake like this will usually become clear later in the deal, when your card counts are wrong. In this case, you have to declare the deal void.</p>
-        </div>
-    </section>
-    
-    
-    <section><h3 id="misc-rules">Miscellaneous rules</h3>
-        <p>The following rules govern communication:</p>
-        <ul>
-            <li>Sharing private information (e.g. what cards are in your hand) goes against the spirit of the game and is strictly prohibited. Similarly, talking about anything that you can only conclude from private information (e.g. "I can win the trick if you lead hearts") is also prohibited.</li>
-            <li>Talking about strategy during a deal is less clear-cut, and your playgroup may decide how you want to play. I typically allow small reminders, e.g. "I still need to win a trick for the task".</li>
-            <li>Talking or reminding public information, such as the number of cards in your hand, or who seeded what card in the pool, is allowed. Your group may decide otherwise.</li>
-            <li>Outside a deal, you may always communicate freely unless otherwise stated. For example, if you need to play several related deals in sequence; you may talk between deals to adjust the expectations for future deals.</li>
-            <li>Strictly speaking, it is possible to devise artificial conventions, similar to that of <a href="https://en.wikipedia.org/wiki/Bridge_convention">contract bridge</a> or <a href="https://hanabi.wiki/en/conventions"><cite>Hanabi</cite></a>. Devising conventions to apply broadly is discouraged, and is unlikely to be worth the effort anyway. However, some conventions to tackle particularly difficult challenges are acceptable; they are called strategy.</li>
-        </ul>
-    </section>
-    
-</section>
-
-
-
-<section><h2 id="solo-variant">Solo variant</h2><div class="notecard solo">
-    <p>The solo variant changes the game: instead of a game of limited communication, it is now a puzzle of ordering and planning.</p>
-    <p>The solo variant follows the 4p mode with some changes. You are joined with 4 <b>bots</b>, each bot handling one hand. Apply the following rule changes:</p>
-    <ul>
-        <li><strong>During preparation:</strong> After dealing each hand, flip each hand face-up, but <strong>do not change the order of the cards</strong>. The order of cards in the hand must be clear, from first to last. (You may splay each hand so you can see all the cards.)</li>
-        <li><strong>When playing a card:</strong> If a bot plays a card <em>from its hand</em>, it will play <strong>the first legal card</strong> in its hand. If the bot can follow suit, it plays the first card of that suit in its hand. If the bot cannot follow suit (or if it leads), it simply plays the first card in its hand.</li>
-    </ul>
-    <p>All other decisions are controlled by you. In particular, these include:</p>
-    <ul>
-        <li>Which bot will be the captain</li>
-        <li>Which cards are seeded from each hand<ul>
-            <li>You may choose any two cards from each hand. The rule about first legal card only applies when playing a card, not while seeding.</li>
-        </ul></li>
-        <li>Whether a bot uses a pool token, and if so, which card is played from the pool<ul>
-            <li><strong>This is important.</strong> This decision is the primary way for you to change how the bots play.</li>
-            <li>You may choose any card from the pool. The rule about first legal card only applies when playing a card from a bot's hand.</li>
-        </ul></li>
-        <li>Any other choices called for by the campaign</li>
-    </ul>
-    <p>In the solo variant, whenever the rules or campaign refer to a "player", it means a bot.</p>
-    <p>Some parts of the campaign are not available in solo. (These usually involve a player making a secret choice.)</p>
-    <div class="notecard objective">
-        <p>Although the above rules state the solo variant is played with the 4p mode, it is actually fully functional with the 3p mode as well. (The main reason 4p is the default is because it is slightly easier for solo.) If you want, you may choose to play using the 3p mode rules instead. This means having 3 bots instead of 4, and following the 3p rules and campaign.</p>
-        <p>In addition, in regular worlds in the campaign, you may choose tasks <em>after</em> distributing cards rather than before, if you prefer. The idea here is, you cannot do this in multiplayer, because your preference leaks information. But in solo, you know all the cards, so there is nothing being leaked. On the contrary, this saves you time from redealing if the cards are not helpful for a task; you may use the deal for a different task if you want to do so.</p>
-    </div>
-</div></section>
-
-
-
-<section><h2 id="about-campaign">About the campaign</h2>
-    <p>Togetrick is presented as a campaign, divided into numerous <b>worlds</b>. Most worlds are <a href="#regular-world"><b>regular worlds</b></a>, which follows some general rules as explaind below. Regular worlds are typically collections of tasks, usually related in theme, and sometimes with a world-wide mechanic. However, <b>special worlds</b> defy categorization; each one is a new surprise. The worlds can be found on the <a href="togetrick-campaign.html">separate campaign page</a>; make sure to read how to <a href="togetrick-campaign.html#navigating-this-page">navigate the page</a>. As explained in <a href="#starting-your-campaign">starting your campaign</a>, initially you only have access to one world, <a href="togetrick-campaign.html#world-startia">Startia</a>.</p>
-    <p>Most of the content in a world are initially inaccessible, locked behind <b>envelopes</b> represented as <span class="boxedtext envelope">white boxes</span>. Do not open these until instructed! Once you are allowed to open an envelope, click/tap it and read its text. Envelopes typically add new tasks to a regular world, but some envelopes introduce major mechanics that change the world quite drastically.</p>
-    <p>Each world has one or more <b>objectives</b>. Each objective is given in a <span class="boxedtext objective">blue box</span>. When you complete the objective, click/tap the box to reveal a reward, which typically lets you open an envelope or gives you access to new worlds. The campaign has <i>meta-progression</i>, so sometimes a reward lets you open an envelope in another world. Therefore, some advanced objectives in a world may require you to explore other worlds first.</p>
-    <p>Worlds vary wildly in size. Some worlds are small enough that they can be fully completed in a single game session. Others may require multiple hours to go through. The entire campaign will undoubtedly take a while to play, so you are recommended to <a href="#record-campaign">keep a record your campaign</a> so you can pause playing and pick it up another time.</p>
-    
-    <div class="notecard design">
-        <p>Togetrick is presented as a campaign, but I always think of the campaign to be a loose thread to connect a variety of different ways to play using the same basic rules.</p>
-        <p>If you don't like the campaign, don't let it restrain you. If you don't like the unlock system, feel free to open everything. If you have your own ideas inspired by this campaign, go ahead and play them. In fact, feel free to send me your suggestions; I love to see people iterating on a design, and maybe your ideas might end up being part of the campaign.</p>
-    </div>
-    
-    
-    <section><h3 id="regular-world">Regular world</h3>
-        <p>A <b>regular world</b> is a collection of <b>tasks</b>. Each task only cares about a single deal. This means, when playing in a regular world, each deal is independent; you don't have to record progress inside a task.</p>
-        <p>There are two kinds of tasks: binary tasks and score tasks.</p>
-        <p><b>Binary tasks</b> are yes/no. You either succeed or fail, there is no in-between.</p>
-        <p><b>Score tasks</b> award some number of points depending on your performance on the deal. Some score tasks have <b>fail conditions</b>; meeting the fail condition means you fail the task and get no score.</p>
-        <p>In general, your records &mdash; which tasks you have succeeded, what your high scores are &mdash; will not be reset. Once you record a success on a binary task, it won't later become failed. Once you record a certain high score, that number won't later be reduced.</p>
-        <p>Some regular worlds have additional rules applicable only for that world. If they conflict with these general rules, the specific world-wide rules take precedence.</p>
-        
-        <div class="notecard accented"><h4>Playing in a regular world</h4>
-            <p><strong>Before distributing cards:</strong> If you play in a regular world, first choose <strong>one or more tasks</strong> to attempt. Usually you choose only one task, but it's legal to choose more.</p>
-            <p>In order for a deal to be successful, you must succeed on <strong>all</strong> chosen tasks. (A binary task either succeeds or fails. A score task typically automatically succeeds, but it may fail if there is a fail condition.) If any of the tasks is failed, the entire deal also fails and you don't record anything from the deal.</p>
-            <p>If the deal is successful, you get to record the deal. Mark all chosen binary tasks as succeeded if not yet already, and record the score (if it's a new high score) for each score task.</p>
-        </div>
-        
-        <div class="notecard design">
-            <p>The main reason you might want to attempt multiple tasks at once is because some special rule encourages or forces you to do so. However, I also recognize the early campaign is easy and experts might want a challenge already, so attempting multiple tasks at once is offered as an optional rule to spice up your campaign. Perhaps you want to "speedrun" by playing as few deals as possible.</p>
-            <p>Technically, binary tasks are simply score tasks that read: "score 1 point (i.e. a success) if you don't meet the fail condition". But it's much easier for people to understand binary tasks as their own thing.</p>
-        </div>
-    </section>
-    
-    
-    <section><h3 id="record-campaign">Recording your campaign</h3>
-        <p>To record your campaign so that you can continue it another time, I strongly recommend having an external way to do so, such as pen and paper or a spreadsheet. You will need to record these items:</p>
-        <ul>
-            <li>Which binary tasks you have completed, and what high score you have on each score task</li>
-            <li>Which objectives you have completed</li>
-            <li>Which worlds you have unlocked</li>
-            <li>Any other information you are instructed to record</li>
-        </ul>
-        
-        <p>The campaign page offers you some convenience functionality to record some aspects of the campaign. Read more about <a href="togetrick-campaign.html#browser-saving">browser saving</a>.
-        
-        <div class="notecard design">
-            <p>By default, the above rules only allow you to record progress as a group. However, if you have a rotating group and don't expect to play with the same group regularly, you can improvise your own rules for recording progress individually. As someone who plays in rotating groups, this is something that comes to my mind.</p>
-            <p>As an example, when players play in a group, each player separately records the progress gained from that group. If players with different progression meet, use the lowest progress. A binary task is succeeded only if all players have it succeeded. A score task has a high score equal to the lowest among all players. An envelope is opened, and a world is accessible, only if all players do so.</p>
-            <p>However, because this is improvisation, you are free to play as you wish. This is just my recommendation.</p>
-        </div>
-        
-    </section>
-    
-    
-    <section><h3 id="player-count">Player count</h3>
-        <p>Togetrick supports 3p and 4p modes, and the campaign is largely similar in both modes. However, there are occasional differences to allow both modes to have similar difficulty. Most of these differences are in task details, but some worlds may be accessible only to 3p and others only to 4p.</p>
-        
-        <div class="notecard solo">
-            <p>The solo variant follows the 4p campaign, with some changes specific to <a href="togetrick.html#solo-variant">the solo variant</a>.</p>
-            <p>Some parts of the campaign are not available in solo. (These usually involve a player making a secret choice.)</p>
-        </div>
-        
-        <div class="notecard design">
-            <p>Switching between 3p and 4p in the campaign is untested, but I imagine it should be possible with minimal disruption to the campaign. Similarly, the solo variant may follow the 3p rules rather than the 4p rules if so desired.</p>
-        </div>
-    </section>
-    
 </section>
 
 
 
 <section><h2 id="design-thoughts">Design thoughts</h2>
     
-    <section><h4>Acknowledgements</h4><ul>
-        <li>Several members of the NUS Board Game club for helping playtesting. I brought this game to the regular sessions, always trying to rope in some players to try the game. It was useful to learn whether the rules and the game itself vibed with the players, and it's always exciting to see people appreciating your creation.</li>
-        <li>qp on Discord for giving me the idea of setting an initial separate introductory scenario/world. It was originally part of a bigger scenario, but I realized the value of having it as its own thing.</li>
-        <li>Thomas Sing for designing <cite>The Crew</cite> series, since that's the direct inspiration that led me to this game.</li>
-        <li>Tom Scutt for designing the Solo Running variant for <cite>The Crew</cite>, since that's the direct inspiration for the solo variant.</li>
-    </ul></section>
-    
     <section><h4>Why this game was developed</h4>
-        <details class="notecard design"><summary>Click to read</summary>
-            <p>In 2019, a game called <cite>The Crew: The Quest for Planet Nine</cite>. I don't remember when I was introduced to this game, but when I picked it up, I was impressed. Using the classic trick-taking formula but implementing it in a fully cooperative game was awesome. (Contract bridge had partnerships, but it was still competitive 2v2.) I particularly loved the variety of missions, and I loved how it encouraged people to design <a href="https://boardgamegeek.com/boardgame/284083/the-crew-the-quest-for-planet-nine/forums/69">their own custom missions</a>.</p>
-            <p>Later on, <cite>The Crew: Mission Deep Sea</cite> and <cite>The Crew: Journey to the Ends of the Earth</cite> were released. They used the same cooperative trick-taking base, but put it in different contexts, with even more variety in mission formats. In addition, two games with mouthful titles, <cite>The Lords of the Rings: The Fellowship of the Ring &mdash; Trick-Taking Game</cite> and its sequel, also took the cooperative trick-taking base but implemented the win conditions differently. <cite>The Crew: Family Adventure</cite> was a spin-off, based on following suit/number (as in Crazy Eights and <cite>UNO</cite>), but otherwise was still cooperative with a variety of tasks.</p>
-            <p>I loved the creativity you could express through the missions. In particular, I loved the missions that did <em>not</em> involve task cards; I think those were the most fascinating and novel. When <cite>Ends of the Earth</cite> introduced tasks that had variable scoring, I was also enamored with them. <cite>Ends of the Earth</cite> also brought the possibility of a mission spanning multiple deals, something that I haven't considered before.</p>
-            <p>At first, I set out to develop a variant for <cite>The Crew</cite>. The goal was to introduce more of these kinds of wacky missions; I remember one of my ideas was that you could score positive or negative points, and your goal was to balance your running score so it wasn't too high or too low.</p>
-            <p>But then I realized, I didn't have to be bound to the structure of <cite>The Crew</cite>. I could develop my own game. I could put in my own unique twist that made it feel pretty different from the other cooperative trick-taking games.</p>
-            <p>I focused on making it playable using a standard deck of cards, but still keeping it intuitive. This led to the unusual stripped deck; the honors <em>are</em> the trump suit and vice versa, so it's easier to spot which cards are trumps. (Though &diamondsuit; diamonds and &hearts; hearts having the same color is a bit annoying. I recommend playing with a <a href="https://en.wikipedia.org/wiki/Four-color_deck">four-color deck</a>.) I experimented with a few mechanics involving "stashing" a card out of your hand, and it led to the pool mechanic; see another design note below for a more thorough explanation.</p>
-            <p>Right from the outset, I always wanted my game to be very extensible. Using the same core basic rules, you could set a variety of different goals. However, I learned this was not a good way to present your game. It took many iterations to figure out how to best write the various scenarios. At the time of this writing, it's a campaign with several worlds, each world being mostly its own thing; we'll see if that sticks.</p>
-            <p>The name "Togetrick" comes from "together" and "trick". The name is coincidentally very similar to <a href="https://bulbapedia.bulbagarden.net/wiki/Togetic_(Pok%C3%A9mon)">Togetic</a>, a Pokémon species known for happiness and joy. However, the game has no theme whatsoever, since I'm horrible at coming up with themes.</p>
-        </details>
+        <p>In 2024, I learned about <cite>The Crew</cite> series. I immediately fell in love with it, because it was a fascinating idea for a cooperative game. I got the first two games quickly one after another.</p>
+        <p>One main reason I like the games was because they were very open to fan content. People were encouraged to design <a href="https://boardgamegeek.com/boardgame/284083/the-crew-the-quest-for-planet-nine/forums/69">their own custom missions</a>, and I actually browsed through the forums collecting all the missions I could find.</p>
+        <p>Later in 2026, <cite>The Crew: Journey to the Ends of the Earth</cite> was released, and I got it as well. Looking through its tasks finally opened the flood gates: I was interested in designing my own take in cooperative trick-taking.</p>
+        <p>Originally I made a variant of <cite>The Crew</cite>, making use of its deck. However, I later realized I didn't have to do that. If it was my own game, I could just use a standard deck. So I did. I detached the game from <cite>The Crew</cite>; although it was still very much inspired by the series, it is now its own thing.</p>
+    </section>
+    
+    <section><h4>Core values of the game I've always kept</h4>
+        <p>I wanted to make sure the game was very easy to read. It was possible to replicate <cite>The Crew</cite> deck using a standard deck of cards, but it was difficult to remember. That led to me using only 3 basic suits rather than 4. That was why the trumps occupy different ranks from the basic cards: they are J&ndash;K instead of A&ndash;3. I had to make a little concession of treating Ace as 1, but it was common enough that I took it.</p>
+        <p>I wanted the game to be playable using entirely common components. Anything besides the deck didn't need any special preparation: the pool tokens were just any small object, and the captain figure was virtually anything.</p>
+        <p>I wanted the game to be very flexible with respect to the objectives. Using the same basic rules, changing the objectives would lead to different ways to play the game. This gave rise to numerous different terms of the same thing: different scenarios, different worlds, different zones. Each one was a way to play the game.</p>
+    </section>
+    
+    <section><h4>Why the game was named Togetrick</h4>
+        <p>Honestly, I'm just terrible at coming up with names. I smashed together the words "together" and "trick". The name is coincidentally very similar to <a href="https://bulbapedia.bulbagarden.net/wiki/Togetic_(Pok%C3%A9mon)">Togetic</a>, a Pokémon species known for happiness and joy.</p>
+    </section>
+        
+        <p>Later on, <cite>The Crew: Mission Deep Sea</cite> and <cite>The Crew: Journey to the Ends of the Earth</cite> were released. They used the same cooperative trick-taking base, but put it in different contexts, with even more variety in mission formats. In addition, two games with mouthful titles, <cite>The Lords of the Rings: The Fellowship of the Ring &mdash; Trick-Taking Game</cite> and its sequel, also took the cooperative trick-taking base but implemented the win conditions differently. <cite>The Crew: Family Adventure</cite> was a spin-off, based on following suit/number (as in Crazy Eights and <cite>UNO</cite>), but otherwise was still cooperative with a variety of tasks.</p>
+        <p>I loved the creativity you could express through the missions. In particular, I loved the missions that did <em>not</em> involve task cards; I think those were the most fascinating and novel. When <cite>Ends of the Earth</cite> introduced tasks that had variable scoring, I was also enamored with them. <cite>Ends of the Earth</cite> also brought the possibility of a mission spanning multiple deals, something that I haven't considered before.</p>
+        <p>At first, I set out to develop a variant for <cite>The Crew</cite>. The goal was to introduce more of these kinds of wacky missions; I remember one of my ideas was that you could score positive or negative points, and your goal was to balance your running score so it wasn't too high or too low.</p>
+        <p>But then I realized, I didn't have to be bound to the structure of <cite>The Crew</cite>. I could develop my own game. I could put in my own unique twist that made it feel pretty different from the other cooperative trick-taking games.</p>
+        <p>I focused on making it playable using a standard deck of cards, but still keeping it intuitive. This led to the unusual stripped deck; the honors <em>are</em> the trump suit and vice versa, so it's easier to spot which cards are trumps. (Though &diamondsuit; diamonds and &hearts; hearts having the same color is a bit annoying. I recommend playing with a <a href="https://en.wikipedia.org/wiki/Four-color_deck">four-color deck</a>.) I experimented with a few mechanics involving "stashing" a card out of your hand, and it led to the pool mechanic; see another design note below for a more thorough explanation.</p>
+        <p>Right from the outset, I always wanted my game to be very extensible. Using the same core basic rules, you could set a variety of different goals. However, I learned this was not a good way to present your game. It took many iterations to figure out how to best write the various scenarios. At the time of this writing, it's a campaign with several worlds, each world being mostly its own thing; we'll see if that sticks.</p>
+        <p>The name "Togetrick" comes from "together" and "trick". The name is coincidentally very similar to <a href="https://bulbapedia.bulbagarden.net/wiki/Togetic_(Pok%C3%A9mon)">Togetic</a>, a Pokémon species known for happiness and joy. However, the game has no theme whatsoever, since I'm horrible at coming up with themes.</p>
     </section>
     
     <section><h4>How I arrived at the pool mechanic</h4>
-        <details class="notecard design"><summary>Click to read</summary>
-            <p>The initial design of Togetrick had aimed to be extremely flexible. This included player count: although it was designed primarily for 4 players (the 3p mode didn't come until way later), I included rules to add a 5th player. This 5th player, called "ghost" at the time, wasn't a player for the game purposes. However, in each trick, exactly one player must pass from playing a card from their hand, and the ghost played a card on their behalf instead. This is already very close to the pool mechanic!</p>
-            <p>I don't know exactly how the ghost mechanic came to mind. I believe I once read an interesting rule for trick-taking games somewhere, where one player could pass from playing a card. In order to make sure the trick had exactly 4 cards, I substituted it with the ghost playing a card on their behalf instead.</p>
-            <p>At the time, each player had an individual "reserve" card. This was how players communicated back then; they revealed their reserve card face-up, and it was not counted as part of their hand for the purpose of following suit. There were additional rules about how players could exchange cards; basically, one card was reserved in the middle of the table, and players could either take it as their reserve (and put another card from their hand as the central reserve), or simply reserve one of the cards from their hand. This was bogging down the gameplay, and I struck the individual reserve idea; instead, all reserve cards were pooled together.</p>
-            <p>Finally, I realized playing a card from the common reserve was exactly how the ghost worked. I merged the two rules, and it ended up being the pool mechanic.</p>
-        </details>
+        <p>The initial design of Togetrick was very flexible, including player count. The base game was for 4 players, but I added support for 5 players. I wanted to figure out a way to play the game with passing, where a player could refrain from playing a card. I decided the 5th player would play as a "ghost": they wouldn't count as a normal player in the game, but they could play a card on behalf of a passing player.</p>
+        <p>The initial design also had "reserve" cards: each player chose a card from their hand to become their individual reserve, which was not part of their hand, but they could play it any time. It was pretty hard to understand, so I pooled the reserves together.</p>
+        <p>Then I made the connection: a pooled reserve was exactly how the ghost played. When I overhauled the rules and focused on 3&ndash;4p, I retained the ghost mechanic, now named the pool, and made a few additional adjustments.</p>
     </section>
     
-    <section><h4>How I came up with the solo variant</h4>
-        <details class="notecard design"><summary>Click to read</summary>
-            <p>The initial design of Togetrick had aimed to be extremely flexible. This included player count: although it was designed primarily for 4 players (the 3p mode didn't come until way later), I included rules to subtract player counts by substituting them with artificial players.</p>
-            <p>At the time, I had two kinds of artificial players. One was a "puppet". A puppet only revealed a few (I think 4) cards from its hand, but the group may play any face-up card from the puppet. This was directly lifted from the solo rules for <cite>LOTR Trick-Taking Game</cite>.</p>
-            <p>The other was a "bot". This was inspired by a fan-made solo variant for <cite>The Crew</cite>, called <a href="https://boardgamegeek.com/thread/2305592/solo-running">Solo Running</a>, invented by Tom Scutt. In this variant, you play a standard 4p game, but you only directly control one hand. The other three hands are controlled by bots with different behaviors: playing the first legal card, playing the highest legal card, and playing the lowest legal card. For me, the "first legal card" bot was the most fascinating, and I directly stole it for the bot. You could replace a player with the bot, and while the group could see its cards, it would play the first legal card each time, so it wasn't easy to get it to play the right card at the right time.</p>
-            <p>In the original design for Togetrick, there was no specific solo variant; solo simply meant all other hands were controlled by bots. This was very difficult; you had so little control over anything. However, I found out that combining this with the ghost player (see above) gave you just enough control to be able to plan things.</p>
-            <p>When I moved to the pool mechanic, I also dropped the artificial players; I wanted the core game to work good enough before I wanted to support anything else. However, as a primarily-solo player, I wanted to keep the solo variant. I loved how the "everyone are bots except you control the pool" rule felt like, so I put it in again.</p>
-            <p>As an aside, I knew the solo variant would never replicate the feel of the real game (with multiple players). The real game relies on limited communication and hidden information, something that is impossible solo. So I instead went for a planning puzzle: you have full information, the goal is to execute it. This is somewhat reminiscent of <cite>Space Alert</cite>, a real-time cooperative game; the full game with multiple players relies on the chaotic communication, but the solo game gives you full agency, and the challenge becomes to keep everything straight and sorted out in your head alone.</p>
-        </details>
+    <section><h4>How I came up with the solo mode</h4>
+        <p>As a solo player, I knew I wanted to have a solo mode so I could play my own game.</p>
+        <p>Initially, the solo variant had two possible rules. A hand could be a "puppet": you could play any card from it, but it only had a few cards, to draw one after every trick. (This was lifted from <cite>LOTR Trick-Taking Games</cite>.) Or, a hand could be a "bot": you knew all its cards, but it would only play the first legal card. This was taken from <a href="https://boardgamegeek.com/thread/2305592/solo-running">Solo Running</a>, invented by Tom Scutt; specifically, this is the behavior of the Dewey bot.</p>
+        <p>I found out that a game with 4 bots was very difficult, but once I had control over the ghost hand (later to become the pool), it started being doable. To streamline the rules, I dropped the puppet rules; the solo variant would now simply have 4 bots.</p>
+        <p>As an aside, I know that trick-taking games rely on the hidden information to work. But it's impossible to do that in solo, so I made peace with that. Instead, I made the solo mode its own thing: a puzzle of ordering. This is somewhat reminiscent of <cite>Space Alert</cite>: in high player count, it's a game of communication; while in solo, you have all the cards you want but you have to keep everything straight in your head, without any help.</p>
     </section>
     
     <section><h4>Why there is no 2p mode</h4>
-        <details class="notecard design"><summary>Click to read</summary>
-            <p>The reason is very simple: I haven't figured out how to make a 2p mode work well. I used to have one, but I decided it's better to focus on my main offering, 3&ndash;4p modes, first.</p>
-            <p>On the other hand, I have a solo variant because I primarily play solo board games. Also, needing only me means I can very easily test it, instead of having to schedule a game with others.</p>
-        </details>
+        <p>The reason is very simple: I haven't figured out a good 2p mode. I'm sure I will add one if I come up with something.</p>
     </section>
 </section>
 
