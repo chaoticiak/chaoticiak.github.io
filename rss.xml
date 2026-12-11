@@ -8,6 +8,14 @@
 </channel>
 
 <item>
+    <title>Styling, plus logic</title>
+    <link>https://chaoticiak.github.io/updates.html#2026-12-11-styling-plus-logic</link>
+    <guid>https://chaoticiak.github.io/updates.html#2026-12-11-styling-plus-logic</guid>
+    <pubDate>11 Dec 2026 23:00:00 +0800</pubDate>
+    <description>Some styling changes, mainly containing all body content in a new div. Also new logic puzzles ported from blog.</description>
+</item>
+
+<item>
     <title>Logic subpages</title>
     <link>https://chaoticiak.github.io/updates.html#2026-11-30-logic-subpages</link>
     <guid>https://chaoticiak.github.io/updates.html#2026-11-30-logic-subpages</guid>
