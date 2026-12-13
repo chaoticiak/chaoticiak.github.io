@@ -8,6 +8,14 @@
 </channel>
 
 <item>
+    <title>Second blog ported</title>
+    <link>https://chaoticiak.github.io/updates.html#2026-12-13-second-blog-ported</link>
+    <guid>https://chaoticiak.github.io/updates.html#2026-12-13-second-blog-ported</guid>
+    <pubDate>13 Dec 2026 11:00:00 +0800</pubDate>
+    <description>Second blog is now fully ported. (This extends the puzzle ports from the previous update.)</description>
+</item>
+
+<item>
     <title>Styling, plus logic</title>
     <link>https://chaoticiak.github.io/updates.html#2026-12-11-styling-plus-logic</link>
     <guid>https://chaoticiak.github.io/updates.html#2026-12-11-styling-plus-logic</guid>
