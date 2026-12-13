@@ -30,7 +30,8 @@ html {
     font-family: "Roboto", sans-serif;
 }
 body {
-    padding: 1px;
+    margin: 0;
+    padding-bottom: 1px;
 }
 #contents {
     max-width: 62em;
